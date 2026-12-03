@@ -1,2 +1,2 @@
 # Roh-Kudus
-Website Paroki Roh Kudud Tomohon
+Website Paroki Roh Kudus Tomohon
