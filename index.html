@@ -741,7 +741,7 @@
 
     <div class="container">
 
-        <!-- 2. WINDOW / HALAMAN 1: BERANDA (DAPAT DIEDIT DARI ADMIN) -->
+        <!-- 2. WINDOW / HALAMAN 1: BERANDA (DAPAT DIEDIT & DISIMPAN KE GITHUB) -->
         <div id="beranda" class="page-window">
             <div id="beranda-hero-box" class="hero-box" data-bg-src="Picture1.jpg">
                 <span id="beranda-hero-badge" class="hero-badge sans">Selamat Datang di Rumah Tuhan • Matani, Kota Tomohon</span>
@@ -795,13 +795,13 @@
                     </tr>
                 </tbody></table>
 
-                <!-- Konfigurasi Publik GitHub untuk Galeri -->
+                <!-- Konfigurasi Publik GitHub untuk Seluruh Data Paroki -->
                 <div id="konfigurasi-github-galeri" style="display: none;"
                      data-owner=""
                      data-repo=""
                      data-branch="main"
                      data-folder="galeri"
-                     data-json-path="galeri.json">
+                     data-json-path="data-paroki.json">
                 </div>
 
                 <!-- Daftar Data Slide HTML Bawaan / Cadangan -->
@@ -1232,7 +1232,7 @@
                     <tbody><tr>
                         <td>
                             <strong style="font-size: 18px;">Panel Admin Paroki Roh Kudus Tomohon</strong><br>
-                            <span style="font-size: 12px; color: rgb(243, 211, 122);">Pengelolaan Beranda, Jadwal Misa, Warta Paroki &amp; Galeri Foto GitHub</span>
+                            <span style="font-size: 12px; color: rgb(243, 211, 122);">Semua Perubahan Otomatis Tersimpan &amp; Tersinkronisasi ke GitHub</span>
                         </td>
                         <td style="text-align: right; vertical-align: top;">
                             <button type="button" class="btn-small" style="background-color: rgb(255, 255, 255); color: rgb(139, 30, 36);" onclick="tutupPanelAdmin()">
@@ -1248,7 +1248,7 @@
                 <div id="admin-login-box" class="admin-card" style="display: none;">
                     <h3 style="margin: 0pt 0pt 8px; color: rgb(139, 30, 36);">Masuk Akses Pengurus / Sekretariat Paroki</h3>
                     <div class="admin-notice">
-                        <strong>Panduan Akses:</strong> Masukkan PIN Admin untuk mengubah konten beranda, jadwal misa, warta paroki, atau mengelola foto galeri GitHub.<br>
+                        <strong>Panduan Akses:</strong> Masukkan PIN Admin untuk mengubah konten beranda, jadwal misa, warta paroki, atau galeri foto.<br>
                         PIN Default Paroki: <strong>123456</strong> (atau klik tombol <em>Masuk Langsung (Mode Demo)</em> di bawah).
                     </div>
                     <div class="form-group">
@@ -1262,13 +1262,68 @@
 
                 <!-- DASHBOARD UTAMA ADMIN -->
                 <div id="admin-dashboard-box" style="display: block;">
-                    <div class="admin-notice">
-                        <strong>Status Penyimpanan:</strong> Perubahan tersimpan di browser (<em>localStorage</em>). Gunakan tombol <strong>Unduh File index.html Terbaru</strong> agar perubahan konten beranda, jadwal, dan warta tersimpan permanen ke dalam file HTML.
+                    <!-- PENGATURAN KONEKSI GITHUB GLOBAL UNTUK SEMUA TAB -->
+                    <div class="github-box">
+                        <table style="width: 100%; border-collapse: collapse;">
+                            <tbody><tr>
+                                <td>
+                                    <strong style="font-size: 14px; color: #24292E;">☁ Koneksi Penyimpanan Otomatis ke GitHub</strong>
+                                </td>
+                                <td style="text-align: right;">
+                                    <button type="button" class="btn-small btn-secondary" onclick="toggleFormGithubGlobal()">⚙ Tampilkan / Sembunyikan Pengaturan GitHub</button>
+                                </td>
+                            </tr>
+                        </tbody></table>
+                        <p style="font-size: 12px; color: #444444; margin: 4px 0 8px 0;">
+                            Jika koneksi GitHub sudah diisi, <strong>semua tombol Simpan Perubahan</strong> di setiap tab (Beranda, Jadwal Misa, Warta, Galeri) akan otomatis mengirim dan menyimpan perubahan ke file <code>data-paroki.json</code> di GitHub.
+                        </p>
+
+                        <div id="github-global-form-wrap">
+                            <table class="two-col">
+                                <tbody><tr>
+                                    <td class="col">
+                                        <label style="font-size: 12px; font-weight: bold;">Username / Organisasi GitHub:</label>
+                                        <input id="gh-owner" class="form-control" placeholder="Contoh: parokirohkudustomohon" type="text">
+                                    </td>
+                                    <td class="col">
+                                        <label style="font-size: 12px; font-weight: bold;">Nama Repositori:</label>
+                                        <input id="gh-repo" class="form-control" placeholder="Contoh: website-paroki" type="text">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="col">
+                                        <label style="font-size: 12px; font-weight: bold;">Branch (Cabang):</label>
+                                        <input id="gh-branch" class="form-control" value="main" placeholder="main" type="text">
+                                    </td>
+                                    <td class="col">
+                                        <label style="font-size: 12px; font-weight: bold;">Folder Foto Galeri:</label>
+                                        <input id="gh-folder" class="form-control" value="galeri" placeholder="galeri" type="text">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="col">
+                                        <label style="font-size: 12px; font-weight: bold;">File Database JSON di GitHub:</label>
+                                        <input id="gh-json-path" class="form-control" value="data-paroki.json" placeholder="data-paroki.json" type="text">
+                                    </td>
+                                    <td class="col">
+                                        <label style="font-size: 12px; font-weight: bold;">GitHub Personal Access Token (PAT):</label>
+                                        <input id="gh-token" class="form-control" placeholder="ghp_xxxxxxxxxxxx (izin repo / contents)" type="password">
+                                    </td>
+                                </tr>
+                            </tbody></table>
+                        </div>
+
+                        <div style="margin-top: 8px;">
+                            <button type="button" class="btn-github" onclick="simpanPengaturanGithub()">💾 Simpan Pengaturan GitHub</button>
+                            <button type="button" class="btn-gold" onclick="simpanSemuaDataKeGithub('Sinkronisasi manual')">☁ Simpan Semua Perubahan ke GitHub Sekarang</button>
+                            <button type="button" class="btn-secondary" onclick="muatSemuaDataDariGithub(true)">⬇ Ambil Data Terbaru dari GitHub</button>
+                        </div>
+                        <p id="github-status-msg" style="margin: 8px 0 0 0; font-size: 12px; font-weight: bold; color: #1B5E20;"></p>
                     </div>
 
                     <div style="margin-bottom: 14px;">
-                        <button type="button" class="btn-gold" onclick="unduhHtmlTerbaru()">⬇ Unduh File index.html Terbaru</button>
-                        <button type="button" class="btn-secondary" onclick="salinKodeHtmlTerbaru()">📋 Salin Kode HTML Terbaru</button>
+                        <button type="button" class="btn-secondary" onclick="unduhHtmlTerbaru()">⬇ Unduh Cadangan index.html</button>
+                        <button type="button" class="btn-secondary" onclick="salinKodeHtmlTerbaru()">📋 Salin Kode HTML</button>
                         <button type="button" class="btn-secondary" onclick="resetDataAwalHtml()">↺ Reset ke Data Awal HTML</button>
                         <button type="button" class="btn-small btn-delete" style="padding: 9px 12px;" onclick="keluarAdmin()">Keluar Admin</button>
                     </div>
@@ -1280,7 +1335,7 @@
                         <button type="button" id="tab-btn-harian" class="admin-tab-btn" onclick="pilihTabAdmin('harian')">3. Misa Harian</button>
                         <button type="button" id="tab-btn-khusus" class="admin-tab-btn" onclick="pilihTabAdmin('khusus')">4. Jumat Pertama</button>
                         <button type="button" id="tab-btn-warta" class="admin-tab-btn" onclick="pilihTabAdmin('warta')">5. Warta Paroki</button>
-                        <button type="button" id="tab-btn-galeri" class="admin-tab-btn" onclick="pilihTabAdmin('galeri')">6. Slide Galeri &amp; GitHub</button>
+                        <button type="button" id="tab-btn-galeri" class="admin-tab-btn" onclick="pilihTabAdmin('galeri')">6. Slide Galeri</button>
                         <button type="button" id="tab-btn-pin" class="admin-tab-btn" onclick="pilihTabAdmin('pin')">7. Ganti PIN</button>
                     </div>
 
@@ -1381,7 +1436,7 @@
                         </div>
 
                         <div style="margin-top: 10px;">
-                            <button type="button" class="btn-submit" onclick="simpanKontenBeranda()">✔ Simpan Perubahan Konten Beranda</button>
+                            <button type="button" class="btn-submit" onclick="simpanKontenBeranda()">✔ Simpan Perubahan Konten Beranda &amp; GitHub</button>
                             <button type="button" class="btn-secondary" onclick="isiFormKontenBeranda()">↺ Muat Ulang Form</button>
                         </div>
                     </div>
@@ -1413,7 +1468,7 @@
                             </tr>
                         </tbody></table>
                         <div style="margin: 8px 0pt 14px;">
-                            <button type="button" class="btn-submit" onclick="simpanMisaMingguan()">Simpan Jadwal Mingguan</button>
+                            <button type="button" class="btn-submit" onclick="simpanMisaMingguan()">✔ Simpan Jadwal Mingguan &amp; GitHub</button>
                             <button type="button" class="btn-secondary" onclick="batalEditMisa('mingguan')">Batal / Bersihkan Form</button>
                         </div>
                         <table class="data-table">
@@ -1457,7 +1512,7 @@
                             </tr>
                         </tbody></table>
                         <div style="margin: 8px 0pt 14px;">
-                            <button type="button" class="btn-submit" onclick="simpanMisaHarian()">Simpan Jadwal Harian</button>
+                            <button type="button" class="btn-submit" onclick="simpanMisaHarian()">✔ Simpan Jadwal Harian &amp; GitHub</button>
                             <button type="button" class="btn-secondary" onclick="batalEditMisa('harian')">Batal / Bersihkan Form</button>
                         </div>
                         <table class="data-table">
@@ -1491,7 +1546,7 @@
                             <input id="in-khusus-ket" class="form-control" placeholder="Contoh: Dilanjutkan Adorasi Sakramen Mahakudus" type="text">
                         </div>
                         <div style="margin: 8px 0pt 14px;">
-                            <button type="button" class="btn-submit" onclick="simpanMisaKhusus()">Simpan Jadwal Khusus</button>
+                            <button type="button" class="btn-submit" onclick="simpanMisaKhusus()">✔ Simpan Jadwal Khusus &amp; GitHub</button>
                             <button type="button" class="btn-secondary" onclick="batalEditMisa('khusus')">Batal / Bersihkan Form</button>
                         </div>
                         <table class="data-table">
@@ -1532,62 +1587,15 @@
                             <textarea id="in-warta-isi" rows="3" class="form-control" placeholder="Tuliskan isi pengumuman paroki secara lengkap..."></textarea>
                         </div>
                         <div style="margin: 8px 0pt 14px;">
-                            <button type="button" class="btn-submit" onclick="simpanWartaParoki()">Simpan Warta Paroki</button>
+                            <button type="button" class="btn-submit" onclick="simpanWartaParoki()">✔ Simpan Warta Paroki &amp; GitHub</button>
                             <button type="button" class="btn-secondary" onclick="batalEditWarta()">Batal / Bersihkan Form</button>
                         </div>
                         <div id="admin-list-warta"></div>
                     </div>
 
-                    <!-- TAB 6: KELOLA SLIDE GALERI BERANDA & INTEGRASI GITHUB -->
+                    <!-- TAB 6: KELOLA SLIDE GALERI BERANDA -->
                     <div id="tab-panel-galeri" class="admin-card" style="display: none;">
-                        <h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Kelola Slide Foto Galeri Beranda (Integrasi GitHub)</h3>
-
-                        <div class="github-box">
-                            <strong style="font-size: 14px; color: #24292E;">1. Pengaturan Repositori GitHub</strong>
-                            <p style="font-size: 12px; color: #444444; margin: 4px 0 10px 0;">
-                                Hubungkan ke repositori GitHub publik Anda agar foto dapat diunggah langsung dari browser dan otomatis dimuat oleh semua pengunjung. Token akses hanya disimpan di browser ini (tidak ikut diekspor ke HTML).
-                            </p>
-                            <table class="two-col">
-                                <tbody><tr>
-                                    <td class="col">
-                                        <label style="font-size: 12px; font-weight: bold;">Username / Organisasi GitHub:</label>
-                                        <input id="gh-owner" class="form-control" placeholder="Contoh: parokirohkudustomohon" type="text">
-                                    </td>
-                                    <td class="col">
-                                        <label style="font-size: 12px; font-weight: bold;">Nama Repositori:</label>
-                                        <input id="gh-repo" class="form-control" placeholder="Contoh: website-paroki" type="text">
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td class="col">
-                                        <label style="font-size: 12px; font-weight: bold;">Branch (Cabang):</label>
-                                        <input id="gh-branch" class="form-control" value="main" placeholder="main" type="text">
-                                    </td>
-                                    <td class="col">
-                                        <label style="font-size: 12px; font-weight: bold;">Folder Penyimpanan Foto:</label>
-                                        <input id="gh-folder" class="form-control" value="galeri" placeholder="galeri" type="text">
-                                    </td>
-                                </tr>
-                                <tr>
-                                    <td class="col">
-                                        <label style="font-size: 12px; font-weight: bold;">File Daftar Galeri (JSON):</label>
-                                        <input id="gh-json-path" class="form-control" value="galeri.json" placeholder="galeri.json" type="text">
-                                    </td>
-                                    <td class="col">
-                                        <label style="font-size: 12px; font-weight: bold;">GitHub Personal Access Token (PAT):</label>
-                                        <input id="gh-token" class="form-control" placeholder="ghp_xxxxxxxxxxxx (izin repo / contents)" type="password">
-                                    </td>
-                                </tr>
-                            </tbody></table>
-                            <div style="margin-top: 8px;">
-                                <button type="button" class="btn-github" onclick="simpanPengaturanGithub()">💾 Simpan Pengaturan GitHub</button>
-                                <button type="button" class="btn-secondary" onclick="muatGaleriDariGithub(true)">⬇ Ambil Galeri dari GitHub</button>
-                                <button type="button" class="btn-gold" onclick="simpanGaleriKeGithub()">⬆ Simpan Daftar Galeri ke GitHub (galeri.json)</button>
-                            </div>
-                            <p id="github-status-msg" style="margin: 8px 0 0 0; font-size: 12px; font-weight: bold; color: #1B5E20;"></p>
-                        </div>
-
-                        <h4 style="margin: 14px 0 8px 0; color: #8B1E24;">2. Tambah / Unggah Foto ke Galeri</h4>
+                        <h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Kelola Slide Foto Galeri Beranda</h3>
                         <input id="edit-idx-galeri" value="-1" type="hidden">
 
                         <div class="form-group" style="background-color: #FBF7EC; padding: 10px; border-radius: 6px; border: 1px dashed #C59B27;">
@@ -1610,7 +1618,7 @@
                             <input id="in-galeri-ket" class="form-control" placeholder="Contoh: Suasana perayaan misa bersama umat di Gereja Pusat Matani." type="text">
                         </div>
                         <div style="margin: 8px 0pt 14px;">
-                            <button type="button" class="btn-submit" onclick="simpanSlideGaleri()">Simpan Slide Galeri</button>
+                            <button type="button" class="btn-submit" onclick="simpanSlideGaleri()">✔ Simpan Slide Galeri &amp; GitHub</button>
                             <button type="button" class="btn-secondary" onclick="batalEditGaleri()">Batal / Bersihkan Form</button>
                         </div>
 
@@ -1645,10 +1653,10 @@
     </div>
 
     <!-- =====================================================================
-         SCRIPT PENGELOLA WINDOW TAB, BERANDA, SLIDE GALERI, GITHUB API & ADMIN
+         SCRIPT PENGELOLA WINDOW TAB, BERANDA, JADWAL, WARTA, GALERI & GITHUB
          ===================================================================== -->
     <script type="text/javascript">
-        var STORAGE_KEY_DATA = "paroki_roh_kudus_tomohon_data_v3";
+        var STORAGE_KEY_DATA = "paroki_roh_kudus_tomohon_data_v4";
         var STORAGE_KEY_PIN = "paroki_roh_kudus_tomohon_pin_v1";
         var STORAGE_KEY_GH_CFG = "paroki_roh_kudus_gh_cfg_v1";
         var STORAGE_KEY_GH_TOKEN = "paroki_roh_kudus_gh_token_v1";
@@ -1684,7 +1692,7 @@
                 repo: "",
                 branch: "main",
                 folder: "galeri",
-                jsonPath: "galeri.json",
+                jsonPath: "data-paroki.json",
                 token: ""
             };
 
@@ -1694,7 +1702,7 @@
                 cfg.repo = elCfg.getAttribute("data-repo") || "";
                 cfg.branch = elCfg.getAttribute("data-branch") || "main";
                 cfg.folder = elCfg.getAttribute("data-folder") || "galeri";
-                cfg.jsonPath = elCfg.getAttribute("data-json-path") || "galeri.json";
+                cfg.jsonPath = elCfg.getAttribute("data-json-path") || "data-paroki.json";
             }
 
             try {
@@ -1711,6 +1719,13 @@
             } catch (e) {}
 
             return cfg;
+        }
+
+        function toggleFormGithubGlobal() {
+            var wrap = document.getElementById("github-global-form-wrap");
+            if (wrap) {
+                wrap.style.display = (wrap.style.display === "none") ? "block" : "none";
+            }
         }
 
         function isiFormPengaturanGithub() {
@@ -1738,7 +1753,7 @@
             var repo = document.getElementById("gh-repo").value.trim();
             var branch = document.getElementById("gh-branch").value.trim() || "main";
             var folder = document.getElementById("gh-folder").value.trim().replace(/^\/+|\/+$/g, "") || "galeri";
-            var jsonPath = document.getElementById("gh-json-path").value.trim().replace(/^\/+/, "") || "galeri.json";
+            var jsonPath = document.getElementById("gh-json-path").value.trim().replace(/^\/+/, "") || "data-paroki.json";
             var token = document.getElementById("gh-token").value.trim();
 
             var cfg = {
@@ -1767,14 +1782,14 @@
                 elCfg.setAttribute("data-json-path", jsonPath);
             }
 
-            setStatusGithub("✔ Pengaturan GitHub berhasil disimpan.", false);
+            setStatusGithub("✔ Pengaturan GitHub berhasil disimpan. Semua tombol simpan kini terhubung ke GitHub.", false);
             tampilkanStatusAdmin("Pengaturan koneksi GitHub berhasil disimpan.");
         }
 
         // =====================================================================
-        // MENGAMBIL DAFTAR FOTO GALERI DARI GITHUB (galeri.json)
+        // MENGAMBIL SELURUH DATA PAROKI DARI GITHUB (data-paroki.json)
         // =====================================================================
-        function muatGaleriDariGithub(dariAdmin) {
+        function muatSemuaDataDariGithub(dariAdmin) {
             var cfg = ambilKonfigurasiGithub();
             var badge = document.getElementById("galeri-sync-badge");
 
@@ -1785,8 +1800,8 @@
                 return;
             }
 
-            if (badge) badge.innerHTML = "Memuat galeri dari GitHub...";
-            if (dariAdmin) setStatusGithub("⏳ Mengambil daftar foto dari GitHub...", false);
+            if (badge) badge.innerHTML = "Memuat data terbaru dari GitHub...";
+            if (dariAdmin) setStatusGithub("⏳ Mengambil seluruh data paroki dari GitHub...", false);
 
             var rawUrl = "https://raw.githubusercontent.com/" +
                 encodeURIComponent(cfg.owner) + "/" +
@@ -1797,35 +1812,118 @@
             fetch(rawUrl)
                 .then(function(response) {
                     if (!response.ok) {
-                        throw new Error("File " + cfg.jsonPath + " belum ditemukan di GitHub (HTTP " + response.status + ")");
+                        throw new Error("File " + cfg.jsonPath + " belum ada di GitHub (HTTP " + response.status + ")");
                     }
                     return response.json();
                 })
                 .then(function(jsonData) {
                     if (Array.isArray(jsonData) && jsonData.length > 0) {
+                        // Kompatibilitas mundur jika file di GitHub masih berupa array galeri lama
                         dataAktif.galeri = jsonData;
-                        try {
-                            localStorage.setItem(STORAGE_KEY_DATA, JSON.stringify(dataAktif));
-                        } catch (e) {}
-                        renderHalamanPublik();
-                        if (sudahLoginAdmin) renderDaftarAdmin();
-                        if (badge) badge.innerHTML = "☁ Tersinkron dengan GitHub";
-                        if (dariAdmin) {
-                            setStatusGithub("✔ Berhasil memuat " + jsonData.length + " foto galeri dari GitHub.", false);
-                        }
-                    } else {
-                        if (badge) badge.innerHTML = "";
-                        if (dariAdmin) {
-                            setStatusGithub("⚠ File galeri.json di GitHub masih kosong.", true);
-                        }
+                    } else if (jsonData && typeof jsonData === "object") {
+                        if (jsonData.beranda) dataAktif.beranda = jsonData.beranda;
+                        if (Array.isArray(jsonData.mingguan)) dataAktif.mingguan = jsonData.mingguan;
+                        if (Array.isArray(jsonData.harian)) dataAktif.harian = jsonData.harian;
+                        if (Array.isArray(jsonData.khusus)) dataAktif.khusus = jsonData.khusus;
+                        if (Array.isArray(jsonData.warta)) dataAktif.warta = jsonData.warta;
+                        if (Array.isArray(jsonData.galeri) && jsonData.galeri.length > 0) dataAktif.galeri = jsonData.galeri;
+                    }
+
+                    try {
+                        localStorage.setItem(STORAGE_KEY_DATA, JSON.stringify(dataAktif));
+                    } catch (e) {}
+
+                    renderHalamanPublik();
+                    if (sudahLoginAdmin) {
+                        isiFormKontenBeranda();
+                        renderDaftarAdmin();
+                    }
+                    if (badge) badge.innerHTML = "☁ Tersinkron dengan GitHub";
+                    if (dariAdmin) {
+                        setStatusGithub("✔ Berhasil memuat seluruh data terbaru (Beranda, Misa, Warta & Galeri) dari GitHub.", false);
                     }
                 })
                 .catch(function(err) {
                     if (badge) badge.innerHTML = "";
                     if (dariAdmin) {
-                        setStatusGithub("⚠ Gagal memuat dari GitHub: " + escapeHtml(err.message), true);
+                        setStatusGithub("⚠ Info GitHub: " + escapeHtml(err.message), true);
                     }
                 });
+        }
+
+        // =====================================================================
+        // MENYIMPAN SELURUH DATA PAROKI KE GITHUB (OTOMATIS DARI SEMUA TOMBOL SIMPAN)
+        // =====================================================================
+        function simpanSemuaDataKeGithub(konteksPerubahan) {
+            var cfg = ambilKonfigurasiGithub();
+            if (!cfg.owner || !cfg.repo || !cfg.token) {
+                setStatusGithub("ℹ Tersimpan di browser lokal. Isi Username, Nama Repo & Token GitHub di atas agar otomatis tersimpan ke GitHub.", true);
+                return;
+            }
+
+            setStatusGithub("⏳ Menyimpan perubahan (" + escapeHtml(konteksPerubahan) + ") ke GitHub...", false);
+
+            var apiUrl = "https://api.github.com/repos/" +
+                encodeURIComponent(cfg.owner) + "/" +
+                encodeURIComponent(cfg.repo) + "/contents/" + cfg.jsonPath;
+
+            fetch(apiUrl + "?ref=" + encodeURIComponent(cfg.branch), {
+                headers: {
+                    "Authorization": "Bearer " + cfg.token,
+                    "Accept": "application/vnd.github+json"
+                }
+            })
+            .then(function(res) {
+                if (res.status === 404) return null;
+                if (!res.ok) throw new Error("Gagal memeriksa file di GitHub (HTTP " + res.status + ")");
+                return res.json();
+            })
+            .then(function(existingFile) {
+                var paketData = {
+                    updatedAt: new Date().toISOString(),
+                    beranda: dataAktif.beranda,
+                    mingguan: dataAktif.mingguan,
+                    harian: dataAktif.harian,
+                    khusus: dataAktif.khusus,
+                    warta: dataAktif.warta,
+                    galeri: dataAktif.galeri
+                };
+                var jsonString = JSON.stringify(paketData, null, 2);
+                var payload = {
+                    message: "Perbarui data paroki (" + konteksPerubahan + ")",
+                    content: utf8ToBase64(jsonString),
+                    branch: cfg.branch
+                };
+                if (existingFile && existingFile.sha) {
+                    payload.sha = existingFile.sha;
+                }
+
+                return fetch(apiUrl, {
+                    method: "PUT",
+                    headers: {
+                        "Authorization": "Bearer " + cfg.token,
+                        "Accept": "application/vnd.github+json",
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify(payload)
+                });
+            })
+            .then(function(res) {
+                return res.json().then(function(data) {
+                    if (!res.ok) {
+                        throw new Error(data.message || "Gagal menyimpan ke GitHub");
+                    }
+                    return data;
+                });
+            })
+            .then(function() {
+                setStatusGithub("✔ Perubahan (" + escapeHtml(konteksPerubahan) + ") berhasil disimpan ke GitHub (" + escapeHtml(cfg.jsonPath) + ")!", false);
+                var badge = document.getElementById("galeri-sync-badge");
+                if (badge) badge.innerHTML = "☁ Tersinkron dengan GitHub";
+            })
+            .catch(function(err) {
+                setStatusGithub("✖ Gagal menyimpan ke GitHub: " + escapeHtml(err.message), true);
+            });
         }
 
         // =====================================================================
@@ -1904,7 +2002,7 @@
                     }
 
                     statusUpload.style.color = "#1B5E20";
-                    statusUpload.innerHTML = "✔ Foto berhasil diunggah ke GitHub! Klik 'Simpan Slide Galeri' lalu 'Simpan Daftar Galeri ke GitHub'.";
+                    statusUpload.innerHTML = "✔ Foto berhasil diunggah ke GitHub! Klik 'Simpan Slide Galeri & GitHub' di bawah.";
                     fileInput.value = "";
                 })
                 .catch(function(err) {
@@ -1913,73 +2011,6 @@
                 });
             };
             reader.readAsDataURL(file);
-        }
-
-        // =====================================================================
-        // MENYIMPAN DAFTAR GALERI KE FILE JSON DI GITHUB (galeri.json)
-        // =====================================================================
-        function simpanGaleriKeGithub() {
-            var cfg = ambilKonfigurasiGithub();
-            if (!cfg.owner || !cfg.repo || !cfg.token) {
-                setStatusGithub("⚠ Lengkapi Username, Nama Repositori, dan Personal Access Token (PAT) GitHub terlebih dahulu.", true);
-                return;
-            }
-
-            setStatusGithub("⏳ Menyimpan daftar galeri ke " + escapeHtml(cfg.jsonPath) + " di GitHub...", false);
-
-            var apiUrl = "https://api.github.com/repos/" +
-                encodeURIComponent(cfg.owner) + "/" +
-                encodeURIComponent(cfg.repo) + "/contents/" + cfg.jsonPath;
-
-            fetch(apiUrl + "?ref=" + encodeURIComponent(cfg.branch), {
-                headers: {
-                    "Authorization": "Bearer " + cfg.token,
-                    "Accept": "application/vnd.github+json"
-                }
-            })
-            .then(function(res) {
-                if (res.status === 404) return null;
-                if (!res.ok) throw new Error("Gagal memeriksa file di GitHub (HTTP " + res.status + ")");
-                return res.json();
-            })
-            .then(function(existingFile) {
-                var jsonString = JSON.stringify(dataAktif.galeri, null, 2);
-                var payload = {
-                    message: "Perbarui daftar galeri foto Paroki Roh Kudus Tomohon",
-                    content: utf8ToBase64(jsonString),
-                    branch: cfg.branch
-                };
-                if (existingFile && existingFile.sha) {
-                    payload.sha = existingFile.sha;
-                }
-
-                return fetch(apiUrl, {
-                    method: "PUT",
-                    headers: {
-                        "Authorization": "Bearer " + cfg.token,
-                        "Accept": "application/vnd.github+json",
-                        "Content-Type": "application/json"
-                    },
-                    body: JSON.stringify(payload)
-                });
-            })
-            .then(function(res) {
-                return res.json().then(function(data) {
-                    if (!res.ok) {
-                        throw new Error(data.message || "Gagal menyimpan galeri.json ke GitHub");
-                    }
-                    return data;
-                });
-            })
-            .then(function() {
-                setStatusGithub("✔ Daftar galeri (" + dataAktif.galeri.length + " foto) berhasil disimpan ke GitHub (" + escapeHtml(cfg.jsonPath) + ")!", false);
-                tampilkanStatusAdmin("Daftar galeri berhasil disinkronkan ke GitHub.");
-                var badge = document.getElementById("galeri-sync-badge");
-                if (badge) badge.innerHTML = "☁ Tersinkron dengan GitHub";
-            })
-            .catch(function(err) {
-                setStatusGithub("✖ Gagal menyimpan ke GitHub: " + escapeHtml(err.message), true);
-            });
         }
 
         // =====================================================================
@@ -2085,7 +2116,7 @@
         }
 
         // =====================================================================
-        // BACA & SIMPAN DATA DARI HTML / LOCALSTORAGE (TERMASUK BERANDA)
+        // BACA & SIMPAN DATA DARI HTML / LOCALSTORAGE / GITHUB
         // =====================================================================
         function bacaDataDariDomHtml() {
             var heroBox = document.getElementById("beranda-hero-box");
@@ -2213,10 +2244,11 @@
                 dataAktif = JSON.parse(JSON.stringify(dataAwalDariHtml));
             }
             renderHalamanPublik();
-            muatGaleriDariGithub(false);
+            muatSemuaDataDariGithub(false);
         }
 
-        function simpanKeStorageDanRender(pesanStatus) {
+        // Menyimpan ke LocalStorage, merender tampilan, dan otomatis menyinkronkan ke GitHub
+        function simpanKeStorageRenderDanGithub(pesanStatus, konteksGithub) {
             try {
                 localStorage.setItem(STORAGE_KEY_DATA, JSON.stringify(dataAktif));
             } catch (e) {}
@@ -2225,6 +2257,7 @@
             if (pesanStatus) {
                 tampilkanStatusAdmin(pesanStatus);
             }
+            simpanSemuaDataKeGithub(konteksGithub || pesanStatus || "Pembaruan data");
         }
 
         function tampilkanStatusAdmin(teks) {
@@ -2467,7 +2500,10 @@
                 card4Title: document.getElementById("in-beranda-card4-title").value.trim(),
                 card4Desc: document.getElementById("in-beranda-card4-desc").value.trim()
             };
-            simpanKeStorageDanRender("Konten halaman Beranda berhasil diperbarui! Klik 'Unduh File index.html Terbaru' agar tersimpan permanen ke file.");
+            simpanKeStorageRenderDanGithub(
+                "Konten halaman Beranda berhasil diperbarui.",
+                "Edit Konten Beranda"
+            );
         }
 
         // Kontrol Modal Admin
@@ -2534,12 +2570,10 @@
             }
             if (namaTab === "beranda") {
                 isiFormKontenBeranda();
-            } else if (namaTab === "galeri") {
-                isiFormPengaturanGithub();
             }
         }
 
-        // CRUD: MISA MINGGUAN
+        // CRUD: MISA MINGGUAN (OTOMATIS SIMPAN KE GITHUB)
         function simpanMisaMingguan() {
             var hari = document.getElementById("in-mingguan-hari").value.trim();
             var jam = document.getElementById("in-mingguan-jam").value.trim();
@@ -2556,10 +2590,10 @@
             if (idx >= 0 && idx < dataAktif.mingguan.length) {
                 itemBaru.highlight = dataAktif.mingguan[idx].highlight;
                 dataAktif.mingguan[idx] = itemBaru;
-                simpanKeStorageDanRender("Jadwal Misa Mingguan berhasil diperbarui.");
+                simpanKeStorageRenderDanGithub("Jadwal Misa Mingguan berhasil diperbarui.", "Edit Misa Mingguan");
             } else {
                 dataAktif.mingguan.push(itemBaru);
-                simpanKeStorageDanRender("Jadwal Misa Mingguan baru berhasil ditambahkan.");
+                simpanKeStorageRenderDanGithub("Jadwal Misa Mingguan baru berhasil ditambahkan.", "Tambah Misa Mingguan");
             }
             batalEditMisa("mingguan");
         }
@@ -2573,7 +2607,7 @@
             document.getElementById("in-mingguan-ket").value = m.keterangan;
         }
 
-        // CRUD: MISA HARIAN
+        // CRUD: MISA HARIAN (OTOMATIS SIMPAN KE GITHUB)
         function simpanMisaHarian() {
             var hari = document.getElementById("in-harian-hari").value.trim();
             var jam = document.getElementById("in-harian-jam").value.trim();
@@ -2589,10 +2623,10 @@
             var itemBaru = { hari: hari, jam: jam, jenis: jenis || "Misa Harian", keterangan: ket || "Gereja / Kapel Pusat" };
             if (idx >= 0 && idx < dataAktif.harian.length) {
                 dataAktif.harian[idx] = itemBaru;
-                simpanKeStorageDanRender("Jadwal Misa Harian berhasil diperbarui.");
+                simpanKeStorageRenderDanGithub("Jadwal Misa Harian berhasil diperbarui.", "Edit Misa Harian");
             } else {
                 dataAktif.harian.push(itemBaru);
-                simpanKeStorageDanRender("Jadwal Misa Harian baru berhasil ditambahkan.");
+                simpanKeStorageRenderDanGithub("Jadwal Misa Harian baru berhasil ditambahkan.", "Tambah Misa Harian");
             }
             batalEditMisa("harian");
         }
@@ -2606,7 +2640,7 @@
             document.getElementById("in-harian-ket").value = h.keterangan;
         }
 
-        // CRUD: MISA KHUSUS
+        // CRUD: MISA KHUSUS (OTOMATIS SIMPAN KE GITHUB)
         function simpanMisaKhusus() {
             var kegiatan = document.getElementById("in-khusus-kegiatan").value.trim();
             var jadwal = document.getElementById("in-khusus-jadwal").value.trim();
@@ -2621,10 +2655,10 @@
             var itemBaru = { kegiatan: kegiatan, jadwal: jadwal, keterangan: ket || "-" };
             if (idx >= 0 && idx < dataAktif.khusus.length) {
                 dataAktif.khusus[idx] = itemBaru;
-                simpanKeStorageDanRender("Jadwal Khusus / Devosi berhasil diperbarui.");
+                simpanKeStorageRenderDanGithub("Jadwal Khusus / Devosi berhasil diperbarui.", "Edit Jadwal Khusus");
             } else {
                 dataAktif.khusus.push(itemBaru);
-                simpanKeStorageDanRender("Jadwal Khusus / Devosi baru berhasil ditambahkan.");
+                simpanKeStorageRenderDanGithub("Jadwal Khusus / Devosi baru berhasil ditambahkan.", "Tambah Jadwal Khusus");
             }
             batalEditMisa("khusus");
         }
@@ -2651,7 +2685,7 @@
             }
         }
 
-        // CRUD: WARTA PAROKI
+        // CRUD: WARTA PAROKI (OTOMATIS SIMPAN KE GITHUB)
         function simpanWartaParoki() {
             var kategori = document.getElementById("in-warta-kategori").value.trim() || "WARTA PAROKI";
             var tanggal = document.getElementById("in-warta-tanggal").value.trim() || "Terbaru";
@@ -2667,10 +2701,10 @@
             var wartaBaru = { kategori: kategori.toUpperCase(), tanggal: tanggal, judul: judul, isi: isi };
             if (idx >= 0 && idx < dataAktif.warta.length) {
                 dataAktif.warta[idx] = wartaBaru;
-                simpanKeStorageDanRender("Warta Paroki berhasil diperbarui.");
+                simpanKeStorageRenderDanGithub("Warta Paroki berhasil diperbarui.", "Edit Warta Paroki");
             } else {
                 dataAktif.warta.unshift(wartaBaru);
-                simpanKeStorageDanRender("Warta Paroki baru berhasil diterbitkan.");
+                simpanKeStorageRenderDanGithub("Warta Paroki baru berhasil diterbitkan.", "Tambah Warta Paroki");
             }
             batalEditWarta();
         }
@@ -2692,7 +2726,7 @@
             document.getElementById("in-warta-isi").value = "";
         }
 
-        // CRUD: SLIDE GALERI BERANDA
+        // CRUD: SLIDE GALERI BERANDA (OTOMATIS SIMPAN KE GITHUB)
         function simpanSlideGaleri() {
             var src = document.getElementById("in-galeri-src").value.trim();
             var judul = document.getElementById("in-galeri-judul").value.trim();
@@ -2708,11 +2742,11 @@
             if (idx >= 0 && idx < dataAktif.galeri.length) {
                 dataAktif.galeri[idx] = slideBaru;
                 indeksSlideAktif = idx;
-                simpanKeStorageDanRender("Slide Galeri diperbarui. Klik 'Simpan Daftar Galeri ke GitHub' agar tampil untuk semua pengunjung.");
+                simpanKeStorageRenderDanGithub("Slide Galeri berhasil diperbarui.", "Edit Slide Galeri");
             } else {
                 dataAktif.galeri.push(slideBaru);
                 indeksSlideAktif = dataAktif.galeri.length - 1;
-                simpanKeStorageDanRender("Foto ditambahkan ke galeri. Klik 'Simpan Daftar Galeri ke GitHub' agar tampil untuk semua pengunjung.");
+                simpanKeStorageRenderDanGithub("Foto baru berhasil ditambahkan ke Galeri.", "Tambah Slide Galeri");
             }
             batalEditGaleri();
         }
@@ -2739,7 +2773,7 @@
             }
             if (dataAktif[tipe] && idx >= 0 && idx < dataAktif[tipe].length) {
                 dataAktif[tipe].splice(idx, 1);
-                simpanKeStorageDanRender("Data berhasil dihapus dan tampilan diperbarui.");
+                simpanKeStorageRenderDanGithub("Data berhasil dihapus dan diperbarui.", "Hapus item " + tipe);
             }
         }
 
@@ -2767,7 +2801,8 @@
             renderHalamanPublik();
             isiFormKontenBeranda();
             renderDaftarAdmin();
-            tampilkanStatusAdmin("Seluruh konten beranda, jadwal, warta & galeri telah dikembalikan ke data awal HTML.");
+            simpanSemuaDataKeGithub("Reset ke data awal HTML");
+            tampilkanStatusAdmin("Seluruh konten telah dikembalikan ke data awal HTML.");
         }
 
         // Ekspor HTML Lengkap yang Bersih
@@ -2780,6 +2815,10 @@
             var statusKlon = klonDoc.querySelector("#admin-global-status");
             if (statusKlon) {
                 statusKlon.innerHTML = "";
+            }
+            var ghStatusKlon = klonDoc.querySelector("#github-status-msg");
+            if (ghStatusKlon) {
+                ghStatusKlon.innerHTML = "";
             }
             var ghTokenKlon = klonDoc.querySelector("#gh-token");
             if (ghTokenKlon) {
@@ -2803,7 +2842,7 @@
             a.click();
             document.body.removeChild(a);
             URL.revokeObjectURL(url);
-            tampilkanStatusAdmin("File index.html terbaru berhasil diunduh! Perubahan konten beranda sudah tertanam di dalam file.");
+            tampilkanStatusAdmin("File index.html cadangan berhasil diunduh!");
         }
 
         function salinKodeHtmlTerbaru() {
@@ -2818,7 +2857,7 @@
                 document.execCommand("copy");
                 tampilkanStatusAdmin("Kode HTML lengkap berhasil disalin ke clipboard!");
             } catch (err) {
-                tampilkanStatusAdmin("Gagal menyalin otomatis. Silakan gunakan tombol Unduh File index.html Terbaru.");
+                tampilkanStatusAdmin("Gagal menyalin otomatis. Silakan gunakan tombol Unduh Cadangan index.html.");
             }
             document.body.removeChild(tempTextarea);
         }
