@@ -519,7 +519,7 @@
 
         .admin-modal {
             background-color: #FFFFFF;
-            max-width: 900px;
+            max-width: 920px;
             margin: 10px auto 40px auto;
             border-radius: 10px;
             border: 2px solid #C59B27;
@@ -554,7 +554,7 @@
             background-color: #EFECE6;
             color: #333333;
             border: 1px solid #CFC7B8;
-            padding: 8px 14px;
+            padding: 8px 13px;
             margin: 3px 4px 3px 0;
             border-radius: 6px;
             font-size: 13px;
@@ -646,6 +646,21 @@
             margin-bottom: 14px;
         }
 
+        .beranda-edit-group {
+            background-color: #FAF8F5;
+            border: 1px solid #DFD8CC;
+            border-left: 4px solid #C59B27;
+            border-radius: 6px;
+            padding: 14px;
+            margin-bottom: 14px;
+        }
+
+        .beranda-edit-group h4 {
+            margin: 0 0 10px 0;
+            color: #8B1E24;
+            font-size: 15px;
+        }
+
         .admin-notice {
             background-color: #FBF7EC;
             border: 1px solid #C59B27;
@@ -726,18 +741,16 @@
 
     <div class="container">
 
-        <!-- 2. WINDOW / HALAMAN 1: BERANDA -->
+        <!-- 2. WINDOW / HALAMAN 1: BERANDA (DAPAT DIEDIT DARI ADMIN) -->
         <div id="beranda" class="page-window">
-            <div class="hero-box">
-                <span class="hero-badge sans">Selamat Datang di Rumah Tuhan</span>
-                <h1>Gereja Katolik Paroki Roh Kudus Tomohon</h1>
+            <div id="beranda-hero-box" class="hero-box" data-bg-src="Picture1.jpg">
+                <span id="beranda-hero-badge" class="hero-badge sans">Selamat Datang di Rumah Tuhan • Matani, Kota Tomohon</span>
+                <h1 id="beranda-hero-title">Gereja Katolik Paroki Roh Kudus Tomohon</h1>
                 <div class="hero-quote">
-                    “Maka penuhlah mereka dengan Roh Kudus, lalu mereka mulai berkata-kata dalam bahasa-bahasa lain, seperti yang diberikan oleh Roh itu kepada mereka untuk mengatakannya.” <br>
-                    <strong class="sans" style="font-size: 13px; color: rgb(226, 190, 87);">— Kisah Para Rasul 2:4</strong>
+                    <span id="beranda-hero-quote-text">“Maka penuhlah mereka dengan Roh Kudus, lalu mereka mulai berkata-kata dalam bahasa-bahasa lain, seperti yang diberikan oleh Roh itu kepada mereka untuk mengatakannya.”</span> <br>
+                    <strong id="beranda-hero-quote-ref" class="sans" style="font-size: 13px; color: rgb(226, 190, 87);">— Kisah Para Rasul 2:4</strong>
                 </div>
-                <p style="margin: 12px auto 0pt; max-width: 760px; font-size: 15px; color: rgb(250, 248, 245);">
-                    Persekutuan umat beriman yang hidup dalam kasih Roh Kudus, bertumbuh dalam Perayaan Ekaristi, dan diutus mewartakan sukacita Injil di tengah masyarakat Kota Tomohon.
-                </p>
+                <p id="beranda-hero-desc" style="margin: 12px auto 0pt; max-width: 760px; font-size: 15px; color: rgb(250, 248, 245);">Persekutuan umat beriman yang hidup dalam kasih Roh Kudus, bertumbuh dalam Perayaan Ekaristi, dan diutus mewartakan sukacita Injil di tengah masyarakat Kota Tomohon.</p>
             </div>
 
             <!-- SLIDE FOTO GALERI PAROKI (TERINTEGRASI GITHUB) -->
@@ -745,7 +758,7 @@
                 <table style="width: 100%; border-collapse: collapse;">
                     <tbody><tr>
                         <td>
-                            <h2 class="section-title" style="border-bottom: none; padding-bottom: 0;">Galeri Foto &amp; Kegiatan Paroki</h2>
+                            <h2 id="beranda-galeri-title" class="section-title" style="border-bottom: none; padding-bottom: 0;">Galeri Foto &amp; Kegiatan Paroki</h2>
                         </td>
                         <td style="text-align: right; vertical-align: bottom;">
                             <span id="galeri-sync-badge" class="sans" style="font-size: 11px; color: #666666;"></span>
@@ -753,9 +766,7 @@
                     </tr>
                 </tbody></table>
                 <div style="border-bottom: 2px solid #C59B27; margin-bottom: 8px;"></div>
-                <p class="section-desc">
-                    Dokumentasi gedung gereja, perayaan liturgi, dan kebersamaan umat Paroki Roh Kudus Tomohon. Klik tombol di bawah foto untuk mengganti slide.
-                </p>
+                <p id="beranda-galeri-desc" class="section-desc">Dokumentasi gedung gereja, perayaan liturgi, dan kebersamaan umat Paroki Roh Kudus Tomohon. Klik tombol di bawah foto untuk mengganti slide.</p>
 
                 <div class="slider-frame" id="galeri-slider-frame" onmouseenter="jedaAutoSlide(true)" onmouseleave="jedaAutoSlide(false)">
                     <div class="slider-image-wrap">
@@ -784,7 +795,7 @@
                     </tr>
                 </tbody></table>
 
-                <!-- Konfigurasi Publik GitHub untuk Galeri (Otomatis diperbarui saat Admin menyimpan pengaturan GitHub) -->
+                <!-- Konfigurasi Publik GitHub untuk Galeri -->
                 <div id="konfigurasi-github-galeri" style="display: none;"
                      data-owner=""
                      data-repo=""
@@ -804,21 +815,21 @@
 
             <!-- KARTU PINTASAN HALAMAN -->
             <div class="section-box">
-                <h2 class="section-title">Akses Cepat Halaman Pelayanan Paroki</h2>
-                <p class="section-desc">Pilih menu di bawah ini untuk membuka halaman informasi masing-masing:</p>
+                <h2 id="beranda-akses-title" class="section-title">Akses Cepat Halaman Pelayanan Paroki</h2>
+                <p id="beranda-akses-desc" class="section-desc">Pilih menu di bawah ini untuk membuka halaman informasi masing-masing:</p>
                 <table class="two-col">
                     <tbody><tr>
                         <td class="col">
                             <div class="quick-card">
-                                <h3>Jadwal Misa Harian &amp; Mingguan</h3>
-                                <p>Informasi lengkap jam Misa Harian (05.30 WITA), Sabtu Sore, Minggu Pagi &amp; Sore, serta Jumat Pertama.</p>
+                                <h3 id="beranda-card1-title">Jadwal Misa Harian &amp; Mingguan</h3>
+                                <p id="beranda-card1-desc">Informasi lengkap jam Misa Harian (05.30 WITA), Sabtu Sore, Minggu Pagi &amp; Sore, serta Jumat Pertama.</p>
                                 <button type="button" class="btn-win-nav" onclick="bukaWindowHalaman('jadwal-misa')">Buka Window Jadwal Misa →</button>
                             </div>
                         </td>
                         <td class="col">
                             <div class="quick-card">
-                                <h3>Warta Paroki &amp; Pengumuman</h3>
-                                <p>Pengumuman pendaftaran sakramen, jadwal petugas koor &amp; lektor akhir pekan, serta kegiatan Wilayah Rohani.</p>
+                                <h3 id="beranda-card2-title">Warta Paroki &amp; Pengumuman</h3>
+                                <p id="beranda-card2-desc">Pengumuman pendaftaran sakramen, jadwal petugas koor &amp; lektor akhir pekan, serta kegiatan Wilayah Rohani.</p>
                                 <button type="button" class="btn-win-nav" onclick="bukaWindowHalaman('warta-paroki')">Buka Window Warta Paroki →</button>
                             </div>
                         </td>
@@ -826,15 +837,15 @@
                     <tr>
                         <td class="col">
                             <div class="quick-card">
-                                <h3>Profil Pastor, DPP &amp; Wilayah Rohani</h3>
-                                <p>Mengenal Pastor Paroki, susunan Dewan Pastoral Paroki (DPP), serta daftar 14 Wilayah Rohani.</p>
+                                <h3 id="beranda-card3-title">Profil Pastor, DPP &amp; Wilayah Rohani</h3>
+                                <p id="beranda-card3-desc">Mengenal Pastor Paroki, susunan Dewan Pastoral Paroki (DPP), serta daftar 14 Wilayah Rohani.</p>
                                 <button type="button" class="btn-win-nav" onclick="bukaWindowHalaman('profil-paroki')">Buka Window Profil &amp; Pastor →</button>
                             </div>
                         </td>
                         <td class="col">
                             <div class="quick-card">
-                                <h3>Panduan Sakramen &amp; Intensi Misa</h3>
-                                <p>Syarat administrasi Baptis, Komuni Pertama, Krisma, Perkawinan, dan formulir permohonan intensi doa.</p>
+                                <h3 id="beranda-card4-title">Panduan Sakramen &amp; Intensi Misa</h3>
+                                <p id="beranda-card4-desc">Syarat administrasi Baptis, Komuni Pertama, Krisma, Perkawinan, dan formulir permohonan intensi doa.</p>
                                 <button type="button" class="btn-win-nav" onclick="bukaWindowHalaman('sakramen')">Buka Sakramen</button>
                                 <button type="button" class="btn-win-nav outline" onclick="bukaWindowHalaman('kontak')">Kirim Intensi</button>
                             </div>
@@ -1221,7 +1232,7 @@
                     <tbody><tr>
                         <td>
                             <strong style="font-size: 18px;">Panel Admin Paroki Roh Kudus Tomohon</strong><br>
-                            <span style="font-size: 12px; color: rgb(243, 211, 122);">Pengelolaan Jadwal Misa, Warta Paroki &amp; Galeri Foto GitHub</span>
+                            <span style="font-size: 12px; color: rgb(243, 211, 122);">Pengelolaan Beranda, Jadwal Misa, Warta Paroki &amp; Galeri Foto GitHub</span>
                         </td>
                         <td style="text-align: right; vertical-align: top;">
                             <button type="button" class="btn-small" style="background-color: rgb(255, 255, 255); color: rgb(139, 30, 36);" onclick="tutupPanelAdmin()">
@@ -1237,7 +1248,7 @@
                 <div id="admin-login-box" class="admin-card" style="display: none;">
                     <h3 style="margin: 0pt 0pt 8px; color: rgb(139, 30, 36);">Masuk Akses Pengurus / Sekretariat Paroki</h3>
                     <div class="admin-notice">
-                        <strong>Panduan Akses:</strong> Masukkan PIN Admin untuk mengubah jadwal misa, warta paroki, atau mengelola foto galeri GitHub.<br>
+                        <strong>Panduan Akses:</strong> Masukkan PIN Admin untuk mengubah konten beranda, jadwal misa, warta paroki, atau mengelola foto galeri GitHub.<br>
                         PIN Default Paroki: <strong>123456</strong> (atau klik tombol <em>Masuk Langsung (Mode Demo)</em> di bawah).
                     </div>
                     <div class="form-group">
@@ -1252,7 +1263,7 @@
                 <!-- DASHBOARD UTAMA ADMIN -->
                 <div id="admin-dashboard-box" style="display: block;">
                     <div class="admin-notice">
-                        <strong>Status Penyimpanan:</strong> Perubahan tersimpan di browser (<em>localStorage</em>). Untuk <strong>Galeri Foto</strong>, Anda dapat mengunggah foto dan menyimpan daftar galeri langsung ke <strong>GitHub</strong> agar otomatis tampil bagi semua pengunjung website.
+                        <strong>Status Penyimpanan:</strong> Perubahan tersimpan di browser (<em>localStorage</em>). Gunakan tombol <strong>Unduh File index.html Terbaru</strong> agar perubahan konten beranda, jadwal, dan warta tersimpan permanen ke dalam file HTML.
                     </div>
 
                     <div style="margin-bottom: 14px;">
@@ -1264,16 +1275,119 @@
                     <p id="admin-global-status" style="margin: 0pt 0pt 12px; font-size: 13px; font-weight: bold; color: rgb(27, 94, 32);"></p>
 
                     <div class="admin-tabs">
-                        <button type="button" id="tab-btn-mingguan" class="admin-tab-btn active" onclick="pilihTabAdmin('mingguan')">1. Misa Mingguan</button>
-                        <button type="button" id="tab-btn-harian" class="admin-tab-btn" onclick="pilihTabAdmin('harian')">2. Misa Harian</button>
-                        <button type="button" id="tab-btn-khusus" class="admin-tab-btn" onclick="pilihTabAdmin('khusus')">3. Jumat Pertama</button>
-                        <button type="button" id="tab-btn-warta" class="admin-tab-btn" onclick="pilihTabAdmin('warta')">4. Warta Paroki</button>
-                        <button type="button" id="tab-btn-galeri" class="admin-tab-btn" onclick="pilihTabAdmin('galeri')">5. Slide Galeri &amp; GitHub</button>
-                        <button type="button" id="tab-btn-pin" class="admin-tab-btn" onclick="pilihTabAdmin('pin')">6. Ganti PIN</button>
+                        <button type="button" id="tab-btn-beranda" class="admin-tab-btn active" onclick="pilihTabAdmin('beranda')">1. Konten Beranda</button>
+                        <button type="button" id="tab-btn-mingguan" class="admin-tab-btn" onclick="pilihTabAdmin('mingguan')">2. Misa Mingguan</button>
+                        <button type="button" id="tab-btn-harian" class="admin-tab-btn" onclick="pilihTabAdmin('harian')">3. Misa Harian</button>
+                        <button type="button" id="tab-btn-khusus" class="admin-tab-btn" onclick="pilihTabAdmin('khusus')">4. Jumat Pertama</button>
+                        <button type="button" id="tab-btn-warta" class="admin-tab-btn" onclick="pilihTabAdmin('warta')">5. Warta Paroki</button>
+                        <button type="button" id="tab-btn-galeri" class="admin-tab-btn" onclick="pilihTabAdmin('galeri')">6. Slide Galeri &amp; GitHub</button>
+                        <button type="button" id="tab-btn-pin" class="admin-tab-btn" onclick="pilihTabAdmin('pin')">7. Ganti PIN</button>
                     </div>
 
-                    <!-- TAB 1: KELOLA MISA MINGGUAN -->
-                    <div id="tab-panel-mingguan" class="admin-card" style="display: block;">
+                    <!-- TAB 1: KELOLA KONTEN BERANDA -->
+                    <div id="tab-panel-beranda" class="admin-card" style="display: block;">
+                        <h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Edit Konten Halaman Beranda</h3>
+
+                        <div class="beranda-edit-group">
+                            <h4>A. Banner Sambutan Utama (Hero)</h4>
+                            <div class="form-group">
+                                <label for="in-beranda-badge">Teks Lencana Atas (Badge):</label>
+                                <input id="in-beranda-badge" class="form-control" type="text">
+                            </div>
+                            <div class="form-group">
+                                <label for="in-beranda-title">Judul Utama Banner:</label>
+                                <input id="in-beranda-title" class="form-control" type="text">
+                            </div>
+                            <div class="form-group">
+                                <label for="in-beranda-quote-text">Isi Kutipan Ayat Kitab Suci:</label>
+                                <textarea id="in-beranda-quote-text" rows="2" class="form-control"></textarea>
+                            </div>
+                            <table class="two-col">
+                                <tbody><tr>
+                                    <td class="col">
+                                        <label style="font-size: 12px; font-weight: bold;" for="in-beranda-quote-ref">Sumber Ayat:</label>
+                                        <input id="in-beranda-quote-ref" class="form-control" placeholder="Contoh: — Kisah Para Rasul 2:4" type="text">
+                                    </td>
+                                    <td class="col">
+                                        <label style="font-size: 12px; font-weight: bold;" for="in-beranda-bg-src">Gambar Latar Belakang Banner (File / URL):</label>
+                                        <input id="in-beranda-bg-src" class="form-control" placeholder="Contoh: Picture1.jpg" type="text">
+                                    </td>
+                                </tr>
+                            </tbody></table>
+                            <div class="form-group" style="margin-top: 8px; margin-bottom: 0;">
+                                <label for="in-beranda-desc">Paragraf Sambutan di Bawah Kutipan:</label>
+                                <textarea id="in-beranda-desc" rows="2" class="form-control"></textarea>
+                            </div>
+                        </div>
+
+                        <div class="beranda-edit-group">
+                            <h4>B. Judul &amp; Keterangan Seksi Galeri &amp; Akses Cepat</h4>
+                            <table class="two-col">
+                                <tbody><tr>
+                                    <td class="col">
+                                        <label style="font-size: 12px; font-weight: bold;" for="in-beranda-galeri-title">Judul Seksi Galeri:</label>
+                                        <input id="in-beranda-galeri-title" class="form-control" type="text">
+                                    </td>
+                                    <td class="col">
+                                        <label style="font-size: 12px; font-weight: bold;" for="in-beranda-akses-title">Judul Seksi Akses Cepat:</label>
+                                        <input id="in-beranda-akses-title" class="form-control" type="text">
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="col">
+                                        <label style="font-size: 12px; font-weight: bold;" for="in-beranda-galeri-desc">Keterangan Seksi Galeri:</label>
+                                        <textarea id="in-beranda-galeri-desc" rows="2" class="form-control"></textarea>
+                                    </td>
+                                    <td class="col">
+                                        <label style="font-size: 12px; font-weight: bold;" for="in-beranda-akses-desc">Keterangan Seksi Akses Cepat:</label>
+                                        <textarea id="in-beranda-akses-desc" rows="2" class="form-control"></textarea>
+                                    </td>
+                                </tr>
+                            </tbody></table>
+                        </div>
+
+                        <div class="beranda-edit-group">
+                            <h4>C. 4 Kartu Pintasan Halaman di Beranda</h4>
+                            <table class="two-col">
+                                <tbody><tr>
+                                    <td class="col">
+                                        <label style="font-size: 12px; font-weight: bold;">Kartu 1 - Judul:</label>
+                                        <input id="in-beranda-card1-title" class="form-control" type="text">
+                                        <label style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 1 - Deskripsi:</label>
+                                        <textarea id="in-beranda-card1-desc" rows="2" class="form-control"></textarea>
+                                    </td>
+                                    <td class="col">
+                                        <label style="font-size: 12px; font-weight: bold;">Kartu 2 - Judul:</label>
+                                        <input id="in-beranda-card2-title" class="form-control" type="text">
+                                        <label style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 2 - Deskripsi:</label>
+                                        <textarea id="in-beranda-card2-desc" rows="2" class="form-control"></textarea>
+                                    </td>
+                                </tr>
+                                <tr>
+                                    <td class="col">
+                                        <label style="font-size: 12px; font-weight: bold;">Kartu 3 - Judul:</label>
+                                        <input id="in-beranda-card3-title" class="form-control" type="text">
+                                        <label style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 3 - Deskripsi:</label>
+                                        <textarea id="in-beranda-card3-desc" rows="2" class="form-control"></textarea>
+                                    </td>
+                                    <td class="col">
+                                        <label style="font-size: 12px; font-weight: bold;">Kartu 4 - Judul:</label>
+                                        <input id="in-beranda-card4-title" class="form-control" type="text">
+                                        <label style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 4 - Deskripsi:</label>
+                                        <textarea id="in-beranda-card4-desc" rows="2" class="form-control"></textarea>
+                                    </td>
+                                </tr>
+                            </tbody></table>
+                        </div>
+
+                        <div style="margin-top: 10px;">
+                            <button type="button" class="btn-submit" onclick="simpanKontenBeranda()">✔ Simpan Perubahan Konten Beranda</button>
+                            <button type="button" class="btn-secondary" onclick="isiFormKontenBeranda()">↺ Muat Ulang Form</button>
+                        </div>
+                    </div>
+
+                    <!-- TAB 2: KELOLA MISA MINGGUAN -->
+                    <div id="tab-panel-mingguan" class="admin-card" style="display: none;">
                         <h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Kelola Jadwal Misa Mingguan</h3>
                         <input id="edit-idx-mingguan" value="-1" type="hidden">
                         <table class="two-col">
@@ -1316,7 +1430,7 @@
                         </table>
                     </div>
 
-                    <!-- TAB 2: KELOLA MISA HARIAN -->
+                    <!-- TAB 3: KELOLA MISA HARIAN -->
                     <div id="tab-panel-harian" class="admin-card" style="display: none;">
                         <h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Kelola Jadwal Misa Harian</h3>
                         <input id="edit-idx-harian" value="-1" type="hidden">
@@ -1360,7 +1474,7 @@
                         </table>
                     </div>
 
-                    <!-- TAB 3: KELOLA MISA JUMAT PERTAMA & DEVOSI -->
+                    <!-- TAB 4: KELOLA MISA JUMAT PERTAMA & DEVOSI -->
                     <div id="tab-panel-khusus" class="admin-card" style="display: none;">
                         <h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Kelola Jadwal Jumat Pertama, WR &amp; Devosi</h3>
                         <input id="edit-idx-khusus" value="-1" type="hidden">
@@ -1393,7 +1507,7 @@
                         </table>
                     </div>
 
-                    <!-- TAB 4: KELOLA WARTA PAROKI -->
+                    <!-- TAB 5: KELOLA WARTA PAROKI -->
                     <div id="tab-panel-warta" class="admin-card" style="display: none;">
                         <h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Kelola Warta Paroki &amp; Pengumuman</h3>
                         <input id="edit-idx-warta" value="-1" type="hidden">
@@ -1424,11 +1538,10 @@
                         <div id="admin-list-warta"></div>
                     </div>
 
-                    <!-- TAB 5: KELOLA SLIDE GALERI BERANDA & INTEGRASI GITHUB -->
+                    <!-- TAB 6: KELOLA SLIDE GALERI BERANDA & INTEGRASI GITHUB -->
                     <div id="tab-panel-galeri" class="admin-card" style="display: none;">
                         <h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Kelola Slide Foto Galeri Beranda (Integrasi GitHub)</h3>
 
-                        <!-- PENGATURAN KONEKSI GITHUB -->
                         <div class="github-box">
                             <strong style="font-size: 14px; color: #24292E;">1. Pengaturan Repositori GitHub</strong>
                             <p style="font-size: 12px; color: #444444; margin: 4px 0 10px 0;">
@@ -1474,7 +1587,6 @@
                             <p id="github-status-msg" style="margin: 8px 0 0 0; font-size: 12px; font-weight: bold; color: #1B5E20;"></p>
                         </div>
 
-                        <!-- FORM TAMBAH / UNGGAH / EDIT FOTO GALERI -->
                         <h4 style="margin: 14px 0 8px 0; color: #8B1E24;">2. Tambah / Unggah Foto ke Galeri</h4>
                         <input id="edit-idx-galeri" value="-1" type="hidden">
 
@@ -1515,7 +1627,7 @@
                         </table>
                     </div>
 
-                    <!-- TAB 6: GANTI PIN ADMIN -->
+                    <!-- TAB 7: GANTI PIN ADMIN -->
                     <div id="tab-panel-pin" class="admin-card" style="display: none;">
                         <h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Pengaturan Keamanan PIN Admin</h3>
                         <p style="font-size: 13px; color: rgb(85, 85, 85);">
@@ -1533,10 +1645,10 @@
     </div>
 
     <!-- =====================================================================
-         SCRIPT PENGELOLA WINDOW TAB, SLIDE GALERI, GITHUB API & ADMIN
+         SCRIPT PENGELOLA WINDOW TAB, BERANDA, SLIDE GALERI, GITHUB API & ADMIN
          ===================================================================== -->
     <script type="text/javascript">
-        var STORAGE_KEY_DATA = "paroki_roh_kudus_tomohon_data_v2";
+        var STORAGE_KEY_DATA = "paroki_roh_kudus_tomohon_data_v3";
         var STORAGE_KEY_PIN = "paroki_roh_kudus_tomohon_pin_v1";
         var STORAGE_KEY_GH_CFG = "paroki_roh_kudus_gh_cfg_v1";
         var STORAGE_KEY_GH_TOKEN = "paroki_roh_kudus_gh_token_v1";
@@ -1559,13 +1671,8 @@
                 .replace(/"/g, "&quot;");
         }
 
-        // Encode & Decode Base64 yang aman untuk karakter Unicode (UTF-8)
         function utf8ToBase64(str) {
             return btoa(unescape(encodeURIComponent(str)));
-        }
-
-        function base64ToUtf8(b64) {
-            return decodeURIComponent(escape(atob(b64.replace(/\s/g, ""))));
         }
 
         // =====================================================================
@@ -1581,7 +1688,6 @@
                 token: ""
             };
 
-            // 1. Baca default dari atribut HTML publik
             var elCfg = document.getElementById("konfigurasi-github-galeri");
             if (elCfg) {
                 cfg.owner = elCfg.getAttribute("data-owner") || "";
@@ -1591,7 +1697,6 @@
                 cfg.jsonPath = elCfg.getAttribute("data-json-path") || "galeri.json";
             }
 
-            // 2. Timpa dengan pengaturan yang tersimpan di localStorage jika ada
             try {
                 var savedCfgStr = localStorage.getItem(STORAGE_KEY_GH_CFG);
                 if (savedCfgStr) {
@@ -1653,7 +1758,6 @@
                 }
             } catch (e) {}
 
-            // Perbarui atribut DOM publik agar ikut tersimpan jika file index.html diunduh
             var elCfg = document.getElementById("konfigurasi-github-galeri");
             if (elCfg) {
                 elCfg.setAttribute("data-owner", owner);
@@ -1758,7 +1862,6 @@
                 var dataUrl = e.target.result;
                 var base64Content = dataUrl.split(",")[1];
 
-                // Buat nama file unik & bersih agar tidak menimpa file lama
                 var namaBersih = file.name.replace(/[^a-zA-Z0-9._-]/g, "_");
                 var timestamp = new Date().toISOString().replace(/[-:T.Z]/g, "").slice(0, 14);
                 var namaFileFinal = timestamp + "_" + namaBersih;
@@ -1828,7 +1931,6 @@
                 encodeURIComponent(cfg.owner) + "/" +
                 encodeURIComponent(cfg.repo) + "/contents/" + cfg.jsonPath;
 
-            // Cek apakah file galeri.json sudah ada di GitHub untuk mendapatkan SHA-nya
             fetch(apiUrl + "?ref=" + encodeURIComponent(cfg.branch), {
                 headers: {
                     "Authorization": "Bearer " + cfg.token,
@@ -1983,9 +2085,31 @@
         }
 
         // =====================================================================
-        // BACA & SIMPAN DATA DARI HTML / LOCALSTORAGE
+        // BACA & SIMPAN DATA DARI HTML / LOCALSTORAGE (TERMASUK BERANDA)
         // =====================================================================
         function bacaDataDariDomHtml() {
+            var heroBox = document.getElementById("beranda-hero-box");
+            var beranda = {
+                heroBadge: (document.getElementById("beranda-hero-badge") || {}).innerText || "",
+                heroTitle: (document.getElementById("beranda-hero-title") || {}).innerText || "",
+                heroQuoteText: (document.getElementById("beranda-hero-quote-text") || {}).innerText || "",
+                heroQuoteRef: (document.getElementById("beranda-hero-quote-ref") || {}).innerText || "",
+                heroDesc: (document.getElementById("beranda-hero-desc") || {}).innerText || "",
+                heroBgSrc: heroBox ? (heroBox.getAttribute("data-bg-src") || "Picture1.jpg") : "Picture1.jpg",
+                galeriTitle: (document.getElementById("beranda-galeri-title") || {}).innerText || "",
+                galeriDesc: (document.getElementById("beranda-galeri-desc") || {}).innerText || "",
+                aksesTitle: (document.getElementById("beranda-akses-title") || {}).innerText || "",
+                aksesDesc: (document.getElementById("beranda-akses-desc") || {}).innerText || "",
+                card1Title: (document.getElementById("beranda-card1-title") || {}).innerText || "",
+                card1Desc: (document.getElementById("beranda-card1-desc") || {}).innerText || "",
+                card2Title: (document.getElementById("beranda-card2-title") || {}).innerText || "",
+                card2Desc: (document.getElementById("beranda-card2-desc") || {}).innerText || "",
+                card3Title: (document.getElementById("beranda-card3-title") || {}).innerText || "",
+                card3Desc: (document.getElementById("beranda-card3-desc") || {}).innerText || "",
+                card4Title: (document.getElementById("beranda-card4-title") || {}).innerText || "",
+                card4Desc: (document.getElementById("beranda-card4-desc") || {}).innerText || ""
+            };
+
             var mingguan = [];
             var rowsMingguan = document.querySelectorAll("#tbody-misa-mingguan tr");
             for (var i = 0; i < rowsMingguan.length; i++) {
@@ -2061,6 +2185,7 @@
             }
 
             return {
+                beranda: beranda,
                 mingguan: mingguan,
                 harian: harian,
                 khusus: khusus,
@@ -2075,6 +2200,9 @@
                 var tersimpan = localStorage.getItem(STORAGE_KEY_DATA);
                 if (tersimpan) {
                     dataAktif = JSON.parse(tersimpan);
+                    if (!dataAktif.beranda) {
+                        dataAktif.beranda = JSON.parse(JSON.stringify(dataAwalDariHtml.beranda));
+                    }
                     if (!dataAktif.galeri) {
                         dataAktif.galeri = JSON.parse(JSON.stringify(dataAwalDariHtml.galeri));
                     }
@@ -2106,7 +2234,43 @@
             }
         }
 
+        function setTeksElemen(id, teks) {
+            var el = document.getElementById(id);
+            if (el) el.innerText = teks;
+        }
+
         function renderHalamanPublik() {
+            // 0. Konten Beranda
+            if (dataAktif.beranda) {
+                var b = dataAktif.beranda;
+                setTeksElemen("beranda-hero-badge", b.heroBadge);
+                setTeksElemen("beranda-hero-title", b.heroTitle);
+                setTeksElemen("beranda-hero-quote-text", b.heroQuoteText);
+                setTeksElemen("beranda-hero-quote-ref", b.heroQuoteRef);
+                setTeksElemen("beranda-hero-desc", b.heroDesc);
+
+                var heroBox = document.getElementById("beranda-hero-box");
+                if (heroBox && b.heroBgSrc) {
+                    heroBox.setAttribute("data-bg-src", b.heroBgSrc);
+                    heroBox.style.backgroundImage = "linear-gradient(rgba(74, 12, 16, 0.78), rgba(110, 21, 27, 0.84)), url('" + b.heroBgSrc.replace(/'/g, "\\'") + "'), url('Picture1.jpg')";
+                }
+
+                setTeksElemen("beranda-galeri-title", b.galeriTitle);
+                setTeksElemen("beranda-galeri-desc", b.galeriDesc);
+                setTeksElemen("beranda-akses-title", b.aksesTitle);
+                setTeksElemen("beranda-akses-desc", b.aksesDesc);
+
+                setTeksElemen("beranda-card1-title", b.card1Title);
+                setTeksElemen("beranda-card1-desc", b.card1Desc);
+                setTeksElemen("beranda-card2-title", b.card2Title);
+                setTeksElemen("beranda-card2-desc", b.card2Desc);
+                setTeksElemen("beranda-card3-title", b.card3Title);
+                setTeksElemen("beranda-card3-desc", b.card3Desc);
+                setTeksElemen("beranda-card4-title", b.card4Title);
+                setTeksElemen("beranda-card4-desc", b.card4Desc);
+            }
+
+            // 1. Misa Mingguan
             var tbodyMingguan = document.getElementById("tbody-misa-mingguan");
             if (tbodyMingguan) {
                 var htmlM = "";
@@ -2123,6 +2287,7 @@
                 tbodyMingguan.innerHTML = htmlM;
             }
 
+            // 2. Misa Harian
             var tbodyHarian = document.getElementById("tbody-misa-harian");
             if (tbodyHarian) {
                 var htmlH = "";
@@ -2138,6 +2303,7 @@
                 tbodyHarian.innerHTML = htmlH;
             }
 
+            // 3. Misa Khusus
             var tbodyKhusus = document.getElementById("tbody-misa-khusus");
             if (tbodyKhusus) {
                 var htmlK = "";
@@ -2152,6 +2318,7 @@
                 tbodyKhusus.innerHTML = htmlK;
             }
 
+            // 4. Warta Paroki
             var wadahWarta = document.getElementById("daftar-warta-paroki");
             if (wadahWarta) {
                 var htmlW = "";
@@ -2166,6 +2333,7 @@
                 wadahWarta.innerHTML = htmlW;
             }
 
+            // 5. Galeri
             var sumberSlide = document.getElementById("sumber-slide-html");
             if (sumberSlide && dataAktif.galeri) {
                 var htmlS = "";
@@ -2247,12 +2415,68 @@
             }
         }
 
+        // =====================================================================
+        // FORM EDIT KONTEN BERANDA
+        // =====================================================================
+        function isiFormKontenBeranda() {
+            if (!dataAktif || !dataAktif.beranda) return;
+            var b = dataAktif.beranda;
+            var elBadge = document.getElementById("in-beranda-badge");
+            if (!elBadge) return;
+
+            elBadge.value = b.heroBadge || "";
+            document.getElementById("in-beranda-title").value = b.heroTitle || "";
+            document.getElementById("in-beranda-quote-text").value = b.heroQuoteText || "";
+            document.getElementById("in-beranda-quote-ref").value = b.heroQuoteRef || "";
+            document.getElementById("in-beranda-bg-src").value = b.heroBgSrc || "Picture1.jpg";
+            document.getElementById("in-beranda-desc").value = b.heroDesc || "";
+
+            document.getElementById("in-beranda-galeri-title").value = b.galeriTitle || "";
+            document.getElementById("in-beranda-galeri-desc").value = b.galeriDesc || "";
+            document.getElementById("in-beranda-akses-title").value = b.aksesTitle || "";
+            document.getElementById("in-beranda-akses-desc").value = b.aksesDesc || "";
+
+            document.getElementById("in-beranda-card1-title").value = b.card1Title || "";
+            document.getElementById("in-beranda-card1-desc").value = b.card1Desc || "";
+            document.getElementById("in-beranda-card2-title").value = b.card2Title || "";
+            document.getElementById("in-beranda-card2-desc").value = b.card2Desc || "";
+            document.getElementById("in-beranda-card3-title").value = b.card3Title || "";
+            document.getElementById("in-beranda-card3-desc").value = b.card3Desc || "";
+            document.getElementById("in-beranda-card4-title").value = b.card4Title || "";
+            document.getElementById("in-beranda-card4-desc").value = b.card4Desc || "";
+        }
+
+        function simpanKontenBeranda() {
+            dataAktif.beranda = {
+                heroBadge: document.getElementById("in-beranda-badge").value.trim(),
+                heroTitle: document.getElementById("in-beranda-title").value.trim(),
+                heroQuoteText: document.getElementById("in-beranda-quote-text").value.trim(),
+                heroQuoteRef: document.getElementById("in-beranda-quote-ref").value.trim(),
+                heroBgSrc: document.getElementById("in-beranda-bg-src").value.trim() || "Picture1.jpg",
+                heroDesc: document.getElementById("in-beranda-desc").value.trim(),
+                galeriTitle: document.getElementById("in-beranda-galeri-title").value.trim(),
+                galeriDesc: document.getElementById("in-beranda-galeri-desc").value.trim(),
+                aksesTitle: document.getElementById("in-beranda-akses-title").value.trim(),
+                aksesDesc: document.getElementById("in-beranda-akses-desc").value.trim(),
+                card1Title: document.getElementById("in-beranda-card1-title").value.trim(),
+                card1Desc: document.getElementById("in-beranda-card1-desc").value.trim(),
+                card2Title: document.getElementById("in-beranda-card2-title").value.trim(),
+                card2Desc: document.getElementById("in-beranda-card2-desc").value.trim(),
+                card3Title: document.getElementById("in-beranda-card3-title").value.trim(),
+                card3Desc: document.getElementById("in-beranda-card3-desc").value.trim(),
+                card4Title: document.getElementById("in-beranda-card4-title").value.trim(),
+                card4Desc: document.getElementById("in-beranda-card4-desc").value.trim()
+            };
+            simpanKeStorageDanRender("Konten halaman Beranda berhasil diperbarui! Klik 'Unduh File index.html Terbaru' agar tersimpan permanen ke file.");
+        }
+
         // Kontrol Modal Admin
         function bukaPanelAdmin() {
             document.getElementById("admin-overlay").style.display = "block";
             if (sudahLoginAdmin) {
                 document.getElementById("admin-login-box").style.display = "none";
                 document.getElementById("admin-dashboard-box").style.display = "block";
+                isiFormKontenBeranda();
                 isiFormPengaturanGithub();
                 renderDaftarAdmin();
             } else {
@@ -2300,7 +2524,7 @@
         }
 
         function pilihTabAdmin(namaTab) {
-            var daftarTab = ["mingguan", "harian", "khusus", "warta", "galeri", "pin"];
+            var daftarTab = ["beranda", "mingguan", "harian", "khusus", "warta", "galeri", "pin"];
             for (var i = 0; i < daftarTab.length; i++) {
                 var t = daftarTab[i];
                 var panel = document.getElementById("tab-panel-" + t);
@@ -2308,7 +2532,9 @@
                 if (panel) panel.style.display = (t === namaTab) ? "block" : "none";
                 if (btn) btn.className = (t === namaTab) ? "admin-tab-btn active" : "admin-tab-btn";
             }
-            if (namaTab === "galeri") {
+            if (namaTab === "beranda") {
+                isiFormKontenBeranda();
+            } else if (namaTab === "galeri") {
                 isiFormPengaturanGithub();
             }
         }
@@ -2539,11 +2765,12 @@
             dataAktif = JSON.parse(JSON.stringify(dataAwalDariHtml));
             indeksSlideAktif = 0;
             renderHalamanPublik();
+            isiFormKontenBeranda();
             renderDaftarAdmin();
-            tampilkanStatusAdmin("Seluruh jadwal, warta & galeri telah dikembalikan ke data awal HTML.");
+            tampilkanStatusAdmin("Seluruh konten beranda, jadwal, warta & galeri telah dikembalikan ke data awal HTML.");
         }
 
-        // Ekspor HTML Lengkap yang Bersih (Tanpa Token Pribadi GitHub)
+        // Ekspor HTML Lengkap yang Bersih
         function hasilkanKodeHtmlLengkap() {
             var klonDoc = document.documentElement.cloneNode(true);
             var overlayKlon = klonDoc.querySelector("#admin-overlay");
@@ -2576,7 +2803,7 @@
             a.click();
             document.body.removeChild(a);
             URL.revokeObjectURL(url);
-            tampilkanStatusAdmin("File index.html terbaru berhasil diunduh! Token GitHub otomatis dikosongkan demi keamanan.");
+            tampilkanStatusAdmin("File index.html terbaru berhasil diunduh! Perubahan konten beranda sudah tertanam di dalam file.");
         }
 
         function salinKodeHtmlTerbaru() {
