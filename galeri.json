@@ -1,22 +1,118 @@
-[
-  {
-    "src": "Picture1.jpg",
-    "judul": "Gedung Gereja Katolik Paroki Roh Kudus Matani, Tomohon",
-    "keterangan": "Tampak depan gedung Gereja Pusat Paroki Roh Kudus di Matani, Tomohon dengan menara lonceng dan Gua Maria."
+{
+  "updatedAt": "2026-12-03T23:31:07.807Z",
+  "beranda": {
+    "heroBadge": "Selamat Datang di Rumah Tuhan • Matani, Kota Tomohon",
+    "heroTitle": "Gereja Katolik Paroki Roh Kudus Tomohon",
+    "heroQuoteText": "“Maka penuhlah mereka dengan Roh Kudus, lalu mereka mulai berkata-kata dalam bahasa-bahasa lain, seperti yang diberikan oleh Roh itu kepada mereka untuk mengatakannya.”",
+    "heroQuoteRef": "— Kisah Para Rasul 2:4",
+    "heroDesc": "Persekutuan umat beriman yang hidup dalam kasih Roh Kudus, bertumbuh dalam Perayaan Ekaristi, dan diutus mewartakan sukacita Injil di tengah masyarakat Kota Tomohon.",
+    "heroBgSrc": "Picture1.jpg",
+    "galeriTitle": "Galeri Foto & Kegiatan Paroki",
+    "galeriDesc": "Dokumentasi gedung gereja, perayaan liturgi, dan kebersamaan umat Paroki Roh Kudus Tomohon. Klik tombol di bawah foto untuk mengganti slide.",
+    "aksesTitle": "Akses Cepat Halaman Pelayanan Paroki",
+    "aksesDesc": "Pilih menu di bawah ini untuk membuka halaman informasi masing-masing:",
+    "card1Title": "Jadwal Misa Harian & Mingguan",
+    "card1Desc": "Informasi lengkap jam Misa Harian (05.30 WITA), Sabtu Sore, Minggu Pagi & Sore, serta Jumat Pertama.",
+    "card2Title": "Warta Paroki & Pengumuman",
+    "card2Desc": "Pengumuman pendaftaran sakramen, jadwal petugas koor & lektor akhir pekan, serta kegiatan Wilayah Rohani.",
+    "card3Title": "Profil Pastor, DPP & Wilayah Rohani",
+    "card3Desc": "Mengenal Pastor Paroki, susunan Dewan Pastoral Paroki (DPP), serta daftar 14 Wilayah Rohani.",
+    "card4Title": "Panduan Sakramen & Intensi Misa",
+    "card4Desc": "Syarat administrasi Baptis, Komuni Pertama, Krisma, Perkawinan, dan formulir permohonan intensi doa."
   },
-  {
-    "src": "gallery/uskup.jpeg",
-    "judul": "Sambutan Uskup Manado",
-    "keterangan": "Sambutan Uskup Manado Dalam Pleno dan Monev Proker 2026 dan 2027"
-  },
-  {
-    "src": "gallery/4.jpeg",
-    "judul": "Dokumentasi Pleno Proker dan Budgeting Tingkat Kevikepan Tomohon",
-    "keterangan": "Pendampingan iman anak-anak (BIAK), remaja, dan calon penerima Komuni Pertama serta Sakramen Krisma."
-  },
-  {
-    "src": "gallery/3.jpeg",
-    "judul": "Dokumentasi Pleno Proker dan Budgeting Tingkat Kevikepan Tomohon",
-    "keterangan": "Pleno Proker dan Budgeting Tingkat Kevikepan Tomohon"
-  }
-]
+  "mingguan": [
+    {
+      "hari": "Misa I",
+      "jam": "09.00 WITA",
+      "jenis": "Misa Utama Paroki",
+      "keterangan": "Gereja Pusat Paroki Roh Kudus Tomohon",
+      "highlight": false
+    },
+    {
+      "hari": "Misa II",
+      "jam": "09.00 WITA",
+      "jenis": "Misa Utama Paroki",
+      "keterangan": "Gereja Kerahiman Ilahi",
+      "highlight": false
+    }
+  ],
+  "harian": [
+    {
+      "hari": "Senin – Sabtu",
+      "jam": "05.30 WITA",
+      "jenis": "Misa Harian Pagi",
+      "keterangan": "Gereja / Kapel Pusat (Diawali Laudes 05.15 WITA)"
+    },
+    {
+      "hari": "Khusus Hari Jumat",
+      "jam": "18.00 WITA",
+      "jenis": "Misa Sore Hari Jumat",
+      "keterangan": "Gereja Pusat Paroki Roh Kudus Tomohon"
+    }
+  ],
+  "khusus": [
+    {
+      "kegiatan": "Misa Jumat Pertama & Adorasi",
+      "jadwal": "Setiap Jumat Pertama, Pukul 18.00 WITA",
+      "keterangan": "Dilanjutkan Adorasi Sakramen Mahakudus. Sakramen Tobat dilayani mulai pukul 17.00 WITA."
+    },
+    {
+      "kegiatan": "Misa Wilayah Rohani (WR)",
+      "jadwal": "Selasa & Kamis, Pukul 18.30 WITA",
+      "keterangan": "Bergilir di rumah umat / balai Wilayah Rohani sesuai jadwal bulanan dari Sekretariat."
+    },
+    {
+      "kegiatan": "Doa Rosario & Jalan Salib",
+      "jadwal": "Mei & Oktober (17.30 WITA) / Jumat Prapaskah (16.30 WITA)",
+      "keterangan": "Doa Rosario bersama di Gua Maria Paroki; Jalan Salib di dalam Gereja Pusat."
+    }
+  ],
+  "warta": [
+    {
+      "kategori": "SAKRAMEN",
+      "tanggal": "Desember 2026",
+      "judul": "Pendaftaran Kelas Katekumen Komuni Pertama & Krisma 2027",
+      "isi": "Diberitahukan kepada seluruh umat bahwa pendaftaran peserta persiapan penerimaan Sakramen Komuni Pertama (minimal usia 10 tahun / kelas 4 SD) dan Sakramen Krisma (minimal usia 14 tahun / kelas 2 SMP) telah dibuka di Sekretariat Paroki atau melalui Ketua Wilayah Rohani masing-masing dengan melampirkan fotokopi Surat Baptis."
+    },
+    {
+      "kategori": "LITURGI",
+      "tanggal": "Minggu Ini",
+      "judul": "Jadwal Petugas Liturgi, Lektor & Koor Akhir Pekan",
+      "isi": "Petugas pelayanan Perayaan Ekaristi akhir pekan ini: Sabtu Sore (18.00 WITA) oleh Koor WR St. Petrus; Minggu Pagi I (06.00 WITA) oleh Koor WR St. Paulus; Minggu Pagi II (08.30 WITA) oleh Koor Gabungan WKRI Paroki; dan Minggu Sore (17.30 WITA) oleh Koor Orang Muda Katolik (OMK). Petugas dimohon hadir 30 menit sebelum misa."
+    },
+    {
+      "kategori": "WILAYAH ROHANI",
+      "tanggal": "Sabtu Mendatang",
+      "judul": "Kerja Bakti & Penataan Taman Bunga Lingkungan Gereja",
+      "isi": "Dewan Pastoral Paroki (DPP) mengundang seluruh umat Wilayah Rohani I sampai VII untuk ambil bagian dalam kerja bakti kebersihan halaman gereja dan penataan taman Gua Maria pada hari Sabtu mendatang pukul 07.00 WITA. Mohon membawa peralatan kebersihan secukupnya."
+    },
+    {
+      "kategori": "KEPEMUDAAN",
+      "tanggal": "Bulan Ini",
+      "judul": "Temu Akbar & Rekoleksi Orang Muda Katolik (OMK)",
+      "isi": "Mengundang seluruh kaum muda Katolik se-Paroki Roh Kudus Tomohon dalam kegiatan Temu Akbar & Rekoleksi OMK bertema “Menyala dalam Roh, Bergerak dalam Kasih” bertempat di Aula Paroki. Pendaftaran melalui koordinator OMK Wilayah Rohani."
+    }
+  ],
+  "galeri": [
+    {
+      "src": "Picture1.jpg",
+      "judul": "Gedung Gereja Katolik Paroki Roh Kudus Matani, Tomohon",
+      "keterangan": "Tampak depan gedung Gereja Pusat Paroki Roh Kudus di Matani, Tomohon dengan menara lonceng dan Gua Maria."
+    },
+    {
+      "src": "gallery/uskup.jpeg",
+      "judul": "Sambutan Uskup Manado",
+      "keterangan": "Sambutan Uskup Manado Dalam Pleno dan Monev Proker 2026 dan 2027"
+    },
+    {
+      "src": "gallery/4.jpeg",
+      "judul": "Dokumentasi Pleno Proker dan Budgeting Tingkat Kevikepan Tomohon",
+      "keterangan": "Pendampingan iman anak-anak (BIAK), remaja, dan calon penerima Komuni Pertama serta Sakramen Krisma."
+    },
+    {
+      "src": "gallery/3.jpeg",
+      "judul": "Dokumentasi Pleno Proker dan Budgeting Tingkat Kevikepan Tomohon",
+      "keterangan": "Pleno Proker dan Budgeting Tingkat Kevikepan Tomohon"
+    }
+  ]
+}
