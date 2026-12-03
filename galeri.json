@@ -1,5 +1,22 @@
-{
-  "name": "Project Example",
-  "version": "1.0.0",
-  "active": true
-}
+[
+  {
+    "src": "Picture1.jpg",
+    "judul": "Gedung Gereja Katolik Paroki Roh Kudus Matani, Tomohon",
+    "keterangan": "Tampak depan gedung Gereja Pusat Paroki Roh Kudus di Matani, Tomohon dengan menara lonceng dan Gua Maria."
+  },
+  {
+    "src": "2.jpg",
+    "judul": "Sambutan Uskup Manado",
+    "keterangan": "Sambutan Uskup Manado Dalam Pleno dan Monev Proker 2026 dan 2027"
+  },
+  {
+    "src": "https://placehold.co/960x420/5C1116/FFFFFF?text=Pelayanan+Sakramen+%26+Katekese+Umat",
+    "judul": "Pembinaan Iman, BIAK, & Katekese Sakramen",
+    "keterangan": "Pendampingan iman anak-anak (BIAK), remaja, dan calon penerima Komuni Pertama serta Sakramen Krisma."
+  },
+  {
+    "src": "https://placehold.co/960x420/7A181E/E2BE57?text=Kebersamaan+14+Wilayah+Rohani+%26+OMK+Tomohon",
+    "judul": "Kebersamaan 14 Wilayah Rohani & Orang Muda Katolik (OMK)",
+    "keterangan": "Semangat persaudaraan Si Tou Timou Tumou Tou dalam ibadah wilayah rohani dan pelayanan sosial paroki."
+  }
+]
