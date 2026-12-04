@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:40:42.626Z",
+  "updatedAt": "2026-12-04T04:45:30.778Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -101,7 +101,7 @@
       "keterangan": "Tampak depan gedung Gereja Pusat Paroki Roh Kudus di Matani, Tomohon dengan menara lonceng dan Gua Maria."
     },
     {
-      "src": "gallery/uskup.jpeg",
+      "src": "https://raw.githubusercontent.com/Maurice-82/Roh-Kudus/main/gallery/20261204044524_uskup.jpeg",
       "judul": "Sambutan Uskup Manado",
       "keterangan": "Sambutan Uskup Manado Dalam Pleno dan Monev Proker 2026 dan 2027"
     },
