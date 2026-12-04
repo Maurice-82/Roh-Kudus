@@ -1232,7 +1232,7 @@
                     <tbody><tr>
                         <td>
                             <strong style="font-size: 18px;">Panel Admin Paroki Roh Kudus Tomohon</strong><br>
-                            <span style="font-size: 12px; color: rgb(243, 211, 122);">Semua Perubahan Otomatis Tersimpan &amp; Tersinkronisasi ke GitHub</span>
+                            <span style="font-size: 12px; color: rgb(243, 211, 122);">Semua Perubahan &amp; PIN Admin Tersimpan Otomatis ke GitHub</span>
                         </td>
                         <td style="text-align: right; vertical-align: top;">
                             <button type="button" class="btn-small" style="background-color: rgb(255, 255, 255); color: rgb(139, 30, 36);" onclick="tutupPanelAdmin()">
@@ -1244,24 +1244,24 @@
             </div>
 
             <div class="admin-body">
-                <!-- FORM LOGIN PIN ADMIN -->
+                <!-- FORM LOGIN PIN ADMIN (TANPA TOMBOL DEMO) -->
                 <div id="admin-login-box" class="admin-card" style="display: none;">
                     <h3 style="margin: 0pt 0pt 8px; color: rgb(139, 30, 36);">Masuk Akses Pengurus / Sekretariat Paroki</h3>
                     <div class="admin-notice">
-                        <strong>Panduan Akses:</strong> Masukkan PIN Admin untuk mengubah konten beranda, jadwal misa, warta paroki, atau galeri foto.<br>
-                        PIN Default Paroki: <strong>123456</strong> (atau klik tombol <em>Masuk Langsung (Mode Demo)</em> di bawah).
+                        <strong>Akses Terbatas:</strong> Silakan masukkan PIN Admin Paroki untuk mengelola konten beranda, jadwal misa, warta paroki, galeri foto, maupun pengaturan PIN.
                     </div>
-                    <div class="form-group">
-                        <label for="input-pin-admin">Masukkan PIN Admin:</label>
-                        <input id="input-pin-admin" class="form-control" placeholder="Ketik PIN: 123456" style="max-width: 260px;" type="password">
-                    </div>
-                    <p id="pesan-login-admin" style="margin: 4px 0pt 10px; color: rgb(183, 28, 28); font-size: 13px; font-weight: bold;"></p>
-                    <button type="button" class="btn-submit" onclick="prosesLoginAdmin()">Masuk dengan PIN</button>
-                    <button type="button" class="btn-gold" onclick="masukModeDemo()">Masuk Langsung (Mode Demo)</button>
+                    <form onsubmit="prosesLoginAdmin(event)">
+                        <div class="form-group">
+                            <label for="input-pin-admin">Masukkan PIN Admin:</label>
+                            <input id="input-pin-admin" class="form-control" placeholder="Masukkan PIN Admin" style="max-width: 260px;" required type="password">
+                        </div>
+                        <p id="pesan-login-admin" style="margin: 4px 0pt 10px; color: rgb(183, 28, 28); font-size: 13px; font-weight: bold;"></p>
+                        <button type="submit" class="btn-submit">Masuk dengan PIN</button>
+                    </form>
                 </div>
 
                 <!-- DASHBOARD UTAMA ADMIN -->
-                <div id="admin-dashboard-box" style="display: block;">
+                <div id="admin-dashboard-box" style="display: none;">
                     <!-- PENGATURAN KONEKSI GITHUB GLOBAL UNTUK SEMUA TAB -->
                     <div class="github-box">
                         <table style="width: 100%; border-collapse: collapse;">
@@ -1275,7 +1275,7 @@
                             </tr>
                         </tbody></table>
                         <p style="font-size: 12px; color: #444444; margin: 4px 0 8px 0;">
-                            Jika koneksi GitHub sudah diisi, <strong>semua tombol Simpan Perubahan</strong> di setiap tab (Beranda, Jadwal Misa, Warta, Galeri) akan otomatis mengirim dan menyimpan perubahan ke file <code>data-paroki.json</code> di GitHub.
+                            Jika koneksi GitHub sudah diisi, <strong>semua tombol Simpan Perubahan</strong> (termasuk perubahan <strong>PIN Admin</strong>, Konten Beranda, Jadwal Misa, Warta, dan Galeri) akan otomatis disimpan ke file <code>data-paroki.json</code> di GitHub.
                         </p>
 
                         <div id="github-global-form-wrap">
@@ -1635,17 +1635,21 @@
                         </table>
                     </div>
 
-                    <!-- TAB 7: GANTI PIN ADMIN -->
+                    <!-- TAB 7: GANTI PIN ADMIN (TERSIMPAN KE GITHUB) -->
                     <div id="tab-panel-pin" class="admin-card" style="display: none;">
-                        <h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Pengaturan Keamanan PIN Admin</h3>
+                        <h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Pengaturan Keamanan PIN Admin (Tersimpan ke GitHub)</h3>
                         <p style="font-size: 13px; color: rgb(85, 85, 85);">
-                            PIN default bawaan adalah <strong>123456</strong>. Anda dapat menggantinya dengan PIN baru khusus pengurus paroki (tersimpan di browser ini).
+                            PIN Admin baru akan dienkripsi (SHA-256) dan otomatis disimpan ke <strong>GitHub</strong> (<code>data-paroki.json</code>) serta browser lokal sehingga langsung berlaku di semua perangkat pengurus.
                         </p>
                         <div class="form-group">
                             <label for="in-pin-baru">PIN Baru (minimal 4 angka/karakter):</label>
-                            <input id="in-pin-baru" class="form-control" style="max-width: 260px;" placeholder="Masukkan PIN baru" type="text">
+                            <input id="in-pin-baru" class="form-control" style="max-width: 260px;" placeholder="Masukkan PIN baru" type="password">
                         </div>
-                        <button type="button" class="btn-submit" onclick="simpanPinBaru()">Simpan PIN Baru</button>
+                        <div class="form-group">
+                            <label for="in-pin-konfirmasi">Konfirmasi PIN Baru:</label>
+                            <input id="in-pin-konfirmasi" class="form-control" style="max-width: 260px;" placeholder="Ketik ulang PIN baru" type="password">
+                        </div>
+                        <button type="button" class="btn-submit" onclick="simpanPinBaru()">✔ Simpan PIN Baru &amp; Sinkron ke GitHub</button>
                     </div>
                 </div>
             </div>
@@ -1656,8 +1660,8 @@
          SCRIPT PENGELOLA WINDOW TAB, BERANDA, JADWAL, WARTA, GALERI & GITHUB
          ===================================================================== -->
     <script type="text/javascript">
-        var STORAGE_KEY_DATA = "paroki_roh_kudus_tomohon_data_v4";
-        var STORAGE_KEY_PIN = "paroki_roh_kudus_tomohon_pin_v1";
+        var STORAGE_KEY_DATA = "paroki_roh_kudus_tomohon_data_v5";
+        var STORAGE_KEY_PIN = "paroki_roh_kudus_tomohon_pin_v2";
         var STORAGE_KEY_GH_CFG = "paroki_roh_kudus_gh_cfg_v1";
         var STORAGE_KEY_GH_TOKEN = "paroki_roh_kudus_gh_token_v1";
         var DEFAULT_PIN = "123456";
@@ -1681,6 +1685,42 @@
 
         function utf8ToBase64(str) {
             return btoa(unescape(encodeURIComponent(str)));
+        }
+
+        // =====================================================================
+        // HASH PIN ADMIN (SHA-256 + FALLBACK) UNTUK PENYIMPANAN AMAN DI GITHUB
+        // =====================================================================
+        function buatHashPin(pinTeks) {
+            var bahan = "PRK_TOMOHON_SALT_" + String(pinTeks);
+            if (window.crypto && window.crypto.subtle && window.TextEncoder) {
+                var data = new TextEncoder().encode(bahan);
+                return window.crypto.subtle.digest("SHA-256", data).then(function(buf) {
+                    var arr = Array.prototype.slice.call(new Uint8Array(buf));
+                    var hex = "";
+                    for (var i = 0; i < arr.length; i++) {
+                        var h = arr[i].toString(16);
+                        hex += (h.length === 1 ? "0" + h : h);
+                    }
+                    return "sha256:" + hex;
+                });
+            }
+            // Fallback untuk konteks non-HTTPS lokal
+            var hash = 5381;
+            for (var j = 0; j < bahan.length; j++) {
+                hash = ((hash << 5) + hash) + bahan.charCodeAt(j);
+            }
+            return Promise.resolve("djb2:" + (hash >>> 0).toString(16));
+        }
+
+        function ambilHashPinAktif() {
+            if (dataAktif && dataAktif.adminPinHash) {
+                return dataAktif.adminPinHash;
+            }
+            try {
+                var lokal = localStorage.getItem(STORAGE_KEY_PIN);
+                if (lokal) return lokal;
+            } catch (e) {}
+            return "";
         }
 
         // =====================================================================
@@ -1782,12 +1822,12 @@
                 elCfg.setAttribute("data-json-path", jsonPath);
             }
 
-            setStatusGithub("✔ Pengaturan GitHub berhasil disimpan. Semua tombol simpan kini terhubung ke GitHub.", false);
+            setStatusGithub("✔ Pengaturan GitHub berhasil disimpan. Semua perubahan & PIN Admin kini terhubung ke GitHub.", false);
             tampilkanStatusAdmin("Pengaturan koneksi GitHub berhasil disimpan.");
         }
 
         // =====================================================================
-        // MENGAMBIL SELURUH DATA PAROKI DARI GITHUB (data-paroki.json)
+        // MENGAMBIL SELURUH DATA PAROKI & PIN DARI GITHUB (data-paroki.json)
         // =====================================================================
         function muatSemuaDataDariGithub(dariAdmin) {
             var cfg = ambilKonfigurasiGithub();
@@ -1801,7 +1841,7 @@
             }
 
             if (badge) badge.innerHTML = "Memuat data terbaru dari GitHub...";
-            if (dariAdmin) setStatusGithub("⏳ Mengambil seluruh data paroki dari GitHub...", false);
+            if (dariAdmin) setStatusGithub("⏳ Mengambil seluruh data paroki & PIN dari GitHub...", false);
 
             var rawUrl = "https://raw.githubusercontent.com/" +
                 encodeURIComponent(cfg.owner) + "/" +
@@ -1818,9 +1858,14 @@
                 })
                 .then(function(jsonData) {
                     if (Array.isArray(jsonData) && jsonData.length > 0) {
-                        // Kompatibilitas mundur jika file di GitHub masih berupa array galeri lama
                         dataAktif.galeri = jsonData;
                     } else if (jsonData && typeof jsonData === "object") {
+                        if (jsonData.adminPinHash) {
+                            dataAktif.adminPinHash = jsonData.adminPinHash;
+                            try {
+                                localStorage.setItem(STORAGE_KEY_PIN, jsonData.adminPinHash);
+                            } catch (e) {}
+                        }
                         if (jsonData.beranda) dataAktif.beranda = jsonData.beranda;
                         if (Array.isArray(jsonData.mingguan)) dataAktif.mingguan = jsonData.mingguan;
                         if (Array.isArray(jsonData.harian)) dataAktif.harian = jsonData.harian;
@@ -1840,7 +1885,7 @@
                     }
                     if (badge) badge.innerHTML = "☁ Tersinkron dengan GitHub";
                     if (dariAdmin) {
-                        setStatusGithub("✔ Berhasil memuat seluruh data terbaru (Beranda, Misa, Warta & Galeri) dari GitHub.", false);
+                        setStatusGithub("✔ Berhasil memuat seluruh data terbaru (Beranda, Misa, Warta, Galeri & PIN Admin) dari GitHub.", false);
                     }
                 })
                 .catch(function(err) {
@@ -1852,7 +1897,7 @@
         }
 
         // =====================================================================
-        // MENYIMPAN SELURUH DATA PAROKI KE GITHUB (OTOMATIS DARI SEMUA TOMBOL SIMPAN)
+        // MENYIMPAN SELURUH DATA PAROKI & PIN KE GITHUB
         // =====================================================================
         function simpanSemuaDataKeGithub(konteksPerubahan) {
             var cfg = ambilKonfigurasiGithub();
@@ -1881,6 +1926,7 @@
             .then(function(existingFile) {
                 var paketData = {
                     updatedAt: new Date().toISOString(),
+                    adminPinHash: dataAktif.adminPinHash || ambilHashPinAktif() || "",
                     beranda: dataAktif.beranda,
                     mingguan: dataAktif.mingguan,
                     harian: dataAktif.harian,
@@ -2216,6 +2262,7 @@
             }
 
             return {
+                adminPinHash: ambilHashPinAktif(),
                 beranda: beranda,
                 mingguan: mingguan,
                 harian: harian,
@@ -2247,7 +2294,6 @@
             muatSemuaDataDariGithub(false);
         }
 
-        // Menyimpan ke LocalStorage, merender tampilan, dan otomatis menyinkronkan ke GitHub
         function simpanKeStorageRenderDanGithub(pesanStatus, konteksGithub) {
             try {
                 localStorage.setItem(STORAGE_KEY_DATA, JSON.stringify(dataAktif));
@@ -2506,7 +2552,7 @@
             );
         }
 
-        // Kontrol Modal Admin
+        // Kontrol Modal Admin & Validasi PIN (Default & Hash GitHub)
         function bukaPanelAdmin() {
             document.getElementById("admin-overlay").style.display = "block";
             if (sudahLoginAdmin) {
@@ -2525,33 +2571,44 @@
             document.getElementById("admin-overlay").style.display = "none";
         }
 
-        function ambilPinAktif() {
-            try {
-                return localStorage.getItem(STORAGE_KEY_PIN) || DEFAULT_PIN;
-            } catch (e) {
-                return DEFAULT_PIN;
-            }
-        }
-
-        function prosesLoginAdmin() {
+        function prosesLoginAdmin(event) {
+            if (event) event.preventDefault();
             var inputPin = document.getElementById("input-pin-admin").value.trim();
-            if (inputPin === ambilPinAktif()) {
-                sudahLoginAdmin = true;
-                document.getElementById("pesan-login-admin").innerHTML = "";
-                document.getElementById("input-pin-admin").value = "";
-                bukaPanelAdmin();
-                tampilkanStatusAdmin("Berhasil masuk sebagai Admin Paroki.");
-            } else {
-                document.getElementById("pesan-login-admin").innerHTML =
-                    "PIN tidak sesuai. Gunakan PIN default 123456 atau klik Masuk Langsung (Mode Demo).";
-            }
-        }
+            var pesanEl = document.getElementById("pesan-login-admin");
 
-        function masukModeDemo() {
-            sudahLoginAdmin = true;
-            document.getElementById("pesan-login-admin").innerHTML = "";
-            bukaPanelAdmin();
-            tampilkanStatusAdmin("Masuk dalam Mode Demo Pengurus Paroki.");
+            if (!inputPin) {
+                pesanEl.innerHTML = "Silakan masukkan PIN Admin.";
+                return;
+            }
+
+            var storedHash = ambilHashPinAktif();
+
+            // Jika belum pernah mengganti PIN (masih bawaan)
+            if (!storedHash) {
+                if (inputPin === DEFAULT_PIN) {
+                    sudahLoginAdmin = true;
+                    pesanEl.innerHTML = "";
+                    document.getElementById("input-pin-admin").value = "";
+                    bukaPanelAdmin();
+                    tampilkanStatusAdmin("Berhasil masuk sebagai Admin Paroki.");
+                } else {
+                    pesanEl.innerHTML = "PIN Admin tidak sesuai.";
+                }
+                return;
+            }
+
+            // Validasi terhadap hash PIN tersimpan (dari GitHub / localStorage)
+            buatHashPin(inputPin).then(function(hasilHash) {
+                if (hasilHash === storedHash) {
+                    sudahLoginAdmin = true;
+                    pesanEl.innerHTML = "";
+                    document.getElementById("input-pin-admin").value = "";
+                    bukaPanelAdmin();
+                    tampilkanStatusAdmin("Berhasil masuk sebagai Admin Paroki.");
+                } else {
+                    pesanEl.innerHTML = "PIN Admin tidak sesuai.";
+                }
+            });
         }
 
         function keluarAdmin() {
@@ -2777,26 +2834,42 @@
             }
         }
 
+        // SIMPAN PIN ADMIN BARU KE LOCALSTORAGE & GITHUB
         function simpanPinBaru() {
             var pinBaru = document.getElementById("in-pin-baru").value.trim();
+            var pinKonfirmasi = document.getElementById("in-pin-konfirmasi").value.trim();
+
             if (pinBaru.length < 4) {
                 tampilkanStatusAdmin("PIN baru minimal terdiri dari 4 karakter.");
                 return;
             }
-            try {
-                localStorage.setItem(STORAGE_KEY_PIN, pinBaru);
-                document.getElementById("in-pin-baru").value = "";
-                tampilkanStatusAdmin("PIN Admin berhasil diperbarui.");
-            } catch (e) {
-                tampilkanStatusAdmin("Gagal menyimpan PIN di browser.");
+            if (pinBaru !== pinKonfirmasi) {
+                tampilkanStatusAdmin("Konfirmasi PIN baru tidak cocok. Silakan ketik ulang dengan benar.");
+                return;
             }
+
+            buatHashPin(pinBaru).then(function(hashBaru) {
+                dataAktif.adminPinHash = hashBaru;
+                try {
+                    localStorage.setItem(STORAGE_KEY_PIN, hashBaru);
+                    localStorage.setItem(STORAGE_KEY_DATA, JSON.stringify(dataAktif));
+                } catch (e) {}
+
+                document.getElementById("in-pin-baru").value = "";
+                document.getElementById("in-pin-konfirmasi").value = "";
+
+                tampilkanStatusAdmin("PIN Admin berhasil diperbarui dan sedang disimpan ke GitHub.");
+                simpanSemuaDataKeGithub("Perbarui PIN Admin");
+            });
         }
 
         function resetDataAwalHtml() {
+            var pinSaatIni = ambilHashPinAktif();
             try {
                 localStorage.removeItem(STORAGE_KEY_DATA);
             } catch (e) {}
             dataAktif = JSON.parse(JSON.stringify(dataAwalDariHtml));
+            dataAktif.adminPinHash = pinSaatIni;
             indeksSlideAktif = 0;
             renderHalamanPublik();
             isiFormKontenBeranda();
