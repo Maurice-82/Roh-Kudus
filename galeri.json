@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:20:02.321Z",
+  "updatedAt": "2026-12-05T13:54:19.269Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -417,9 +417,9 @@
     },
     {
       "id": "kat-4",
-      "nama": "Wanita Katolik Republik Indonesia (WKRI)",
+      "nama": "Wanita Katolik Republik Indonesia (WKRI) Paroki",
       "bidang": "Sosial & Kemasyarakatan",
-      "ketua": "Ibu Martha Sumampouw",
+      "ketua": "Ibu Rike Lumenta",
       "pengurus": "Sekretaris: Ibu Veronika Lasut | Bendahara: Ibu Christina Wowor",
       "anggota": 215,
       "jadwal": "Sabtu ke-2, 15.00 WITA | Aula Paroki",
