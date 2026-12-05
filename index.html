@@ -987,8 +987,8 @@ onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http
 <p class="parish-subtitle sans">Gereja Katolik • Keuskupan Manado</p>
 </td>
 <td style="text-align: right; vertical-align: middle;"> <button
-type="button" class="btn-admin-trigger sans" onclick="bukaPanelAdmin()">⚙
-Kelola Jadwal, WR, Kategorial &amp; GitHub (Admin) </button> </td>
+type="button" class="btn-admin-trigger sans" onclick="bukaPanelAdmin()">
+⚙ Kelola Jadwal, WR, Kategorial &amp; GitHub (Admin) </button> </td>
 </tr>
 </tbody>
 </table>
@@ -1003,6 +1003,7 @@ onclick="bukaWindowHalaman('warta-paroki', event)">Warta Paroki</a>
 onclick="bukaWindowHalaman('wilayah-rohani', event)">Wilayah Rohani</a>
 <a id="nav-tab-kategorial" href="#kategorial"
 onclick="bukaWindowHalaman('kategorial', event)">Kelompok Kategorial</a>
+<br>
 <a id="nav-tab-profil-paroki" href="#profil-paroki"
 onclick="bukaWindowHalaman('profil-paroki', event)">Profil &amp; Pastor</a>
 <a id="nav-tab-sakramen" href="#sakramen"
@@ -1019,7 +1020,7 @@ WINDOW 1: BERANDA
 <div id="beranda" class="page-window">
 <div id="beranda-hero-box" class="hero-box" data-bg-src="Picture1.jpg"><span
 id="beranda-hero-badge" class="hero-badge sans">Selamat Datang di
-Rumah Tuhan</span>
+Rumah Tuhan • Matani, Kota Tomohon</span>
 <h1 id="beranda-hero-title">Gereja Katolik Paroki Roh Kudus Tomohon</h1>
 <div class="hero-quote">
 <span id="beranda-hero-quote-text">“Maka penuhlah mereka dengan Roh
@@ -1040,9 +1041,9 @@ Kota Tomohon.</p>
 <div class="section-box">
 <h2 class="section-title">Statistik Kehidupan Menggereja Paroki
 (Real-Time)</h2>
-<p class="section-desc">Rekapitulasi data umat dari 24 Wilayah Rohani
-dan 24 Kelompok Kategorial yang terhubung langsung dengan basis data
-Paroki.</p>
+<p class="section-desc">Rekapitulasi data umat dari Wilayah Rohani dan
+Kelompok Kategorial yang terhubung langsung dengan basis data Paroki.</p>
+<div id="beranda-stat-kpi" class="stat-summary-grid sans"></div>
 <div style="text-align: center; margin-top: 8px;">
 <button type="button" class="btn-win-nav"
 onclick="bukaWindowHalaman('wilayah-rohani')">📊 Lihat Statistik &amp;
@@ -1062,13 +1063,15 @@ Profil 24 Kategorial</button>
 style="border-bottom: medium none; padding-bottom: 0pt;">Galeri Foto
 &amp; Kegiatan Paroki</h2>
 </td>
-<td style="text-align: right; vertical-align: bottom;"> <span
-id="galeri-sync-badge" class="sans"
+<td style="text-align: right; vertical-align: bottom;">
+<span id="galeri-sync-badge" class="sans"
 style="font-size: 11px; color: rgb(102, 102, 102);"></span><br>
 </td>
 </tr>
 </tbody>
 </table>
+<div
+style="border-bottom: 2px solid rgb(197, 155, 39); margin-bottom: 8px;"></div>
 <p id="beranda-galeri-desc" class="section-desc">Dokumentasi gedung
 gereja, perayaan liturgi, dan kebersamaan umat Paroki Roh Kudus
 Tomohon. Klik tombol di bawah foto untuk mengganti slide.</p>
@@ -1077,7 +1080,8 @@ onmouseenter="jedaAutoSlide(true)" onmouseleave="jedaAutoSlide(false)">
 <div class="slider-image-wrap"><img id="slide-gambar-aktif"
 src="Picture1.jpg"
 alt="Gedung Gereja Katolik Paroki Roh Kudus Matani, Tomohon"
-onerror="this.onerror=null; this.src='Picture1.jpg';"></div>
+onerror="this.onerror=null; this.src='Picture1.jpg';">
+</div>
 <div class="slider-caption-bar sans">
 <strong id="slide-judul-aktif"
 style="font-size: 16px; color: rgb(243, 211, 122);">1. Gedung Gereja
@@ -1094,17 +1098,37 @@ lonceng dan Gua Maria.</span>
 <td style="width: 30%; text-align: left;"><button type="button"
 class="btn-slide" onclick="gantiSlide(-1)">◀ Foto Sebelumnya</button></td>
 <td style="width: 40%; text-align: center;"
-id="slide-dots-container"> <span class="slide-dot active"
-onclick="pilihSlide(0)" title="Foto 1"></span><span class="slide-dot"
-onclick="pilihSlide(1)" title="Foto 2"></span> <span class="slide-dot"
-onclick="pilihSlide(2)" title="Foto 3"></span><span class="slide-dot"
-onclick="pilihSlide(3)" title="Foto 4"></span> </td>
+id="slide-dots-container">
+<span class="slide-dot active" onclick="pilihSlide(0)"
+title="Foto 1"></span><span class="slide-dot" onclick="pilihSlide(1)"
+title="Foto 2"></span>
+<span class="slide-dot" onclick="pilihSlide(2)" title="Foto 3"></span><span
+class="slide-dot" onclick="pilihSlide(3)" title="Foto 4"></span>
+</td>
 <td style="width: 30%; text-align: right;"><button type="button"
 class="btn-slide" onclick="gantiSlide(1)">Foto Berikutnya ▶</button></td>
 </tr>
 </tbody>
 </table>
+<div id="konfigurasi-github-galeri" style="display: none;" data-owner=""
+data-repo="" data-branch="main" data-folder="galeri"
+data-json-path="data-paroki.json"></div>
 <div id="sumber-slide-html" style="display: none;">
+<div class="slide-data-item" data-src="Picture1.jpg"
+data-judul="Gedung Gereja Katolik Paroki Roh Kudus Matani, Tomohon"
+data-ket="Tampak depan gedung Gereja Pusat Paroki Roh Kudus di Matani, Tomohon dengan menara lonceng dan Gua Maria."></div>
+<div class="slide-data-item"
+data-src="https://placehold.co/960x420/6E151B/F3D37A?text=Perayaan+Ekaristi+Mingguan+%26+Hari+Raya+Pentakosta"
+data-judul="Perayaan Ekaristi Mingguan &amp; Hari Raya Pentakosta"
+data-ket="Suasana perayaan Ekaristi kudus umat Paroki Roh Kudus Tomohon setiap hari Minggu pukul 06.00, 08.30, dan 17.30 WITA."></div>
+<div class="slide-data-item"
+data-src="https://placehold.co/960x420/5C1116/FFFFFF?text=Pelayanan+Sakramen+%26+Katekese+Umat"
+data-judul="Pembinaan Iman, BIAK, &amp; Katekese Sakramen"
+data-ket="Pendampingan iman anak-anak (BIAK), remaja, dan calon penerima Komuni Pertama serta Sakramen Krisma."></div>
+<div class="slide-data-item"
+data-src="https://placehold.co/960x420/7A181E/E2BE57?text=Kebersamaan+24+Wilayah+Rohani+%26+24+Kategorial"
+data-judul="Kebersamaan 24 Wilayah Rohani &amp; 24 Kelompok Kategorial"
+data-ket="Semangat persaudaraan Si Tou Timou Tumou Tou dalam ibadah wilayah rohani dan pelayanan kategorial paroki."></div>
 </div>
 </div>
 <!-- KARTU PINTASAN HALAMAN -->
@@ -1139,15 +1163,16 @@ onclick="bukaWindowHalaman('warta-paroki')">Buka Window Warta Paroki →</button
 <tr>
 <td class="col">
 <div class="quick-card">
-<h3 id="beranda-card3-title">24 Wilayah Rohani &amp; 24 Kelompok
+<h3 id="beranda-card3-title">Wilayah Rohani &amp; Kelompok
 Kategorial</h3>
 <p id="beranda-card3-desc">Direktori profil lengkap, susunan
-pengurus, jadwal kegiatan, serta grafik statistik 24 Wilayah Rohani
-&amp; 24 Kelompok Kategorial.</p>
+pengurus, jadwal kegiatan, serta grafik statistik Wilayah Rohani &amp;
+Kelompok Kategorial.</p>
 <button type="button" class="btn-win-nav"
 onclick="bukaWindowHalaman('wilayah-rohani')">24 Wilayah Rohani</button>
 <button type="button" class="btn-win-nav gold"
-onclick="bukaWindowHalaman('kategorial')">24 Kategorial</button> </div>
+onclick="bukaWindowHalaman('kategorial')">24 Kategorial</button>
+</div>
 </td>
 <td class="col">
 <div class="quick-card">
@@ -1155,9 +1180,10 @@ onclick="bukaWindowHalaman('kategorial')">24 Kategorial</button> </div>
 <p id="beranda-card4-desc">Syarat administrasi Baptis, Komuni
 Pertama, Krisma, Perkawinan, dan formulir permohonan intensi doa.</p>
 <button type="button" class="btn-win-nav"
-onclick="bukaWindowHalaman('sakramen')">Buka Sakramen</button> <button
-type="button" class="btn-win-nav outline"
-onclick="bukaWindowHalaman('kontak')">Kirim Intensi</button> </div>
+onclick="bukaWindowHalaman('sakramen')">Buka Sakramen</button>
+<button type="button" class="btn-win-nav outline"
+onclick="bukaWindowHalaman('kontak')">Kirim Intensi</button>
+</div>
 </td>
 </tr>
 </tbody>
@@ -1174,10 +1200,12 @@ WINDOW 2: JADWAL MISA
 <tr>
 <td><strong>Halaman Aktif:</strong> Jadwal Perayaan Ekaristi
 (Misa) &amp; Devosi</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Kembali ke Beranda</button> <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('jadwal-misa')">↗ Buka Window Baru</button> </td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline"
+onclick="bukaWindowHalaman('beranda')">← Kembali ke Beranda</button>
+<button type="button" class="btn-win-nav"
+onclick="bukaDiTabBaru('jadwal-misa')">↗ Buka Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
@@ -1189,13 +1217,15 @@ sebelum Perayaan Ekaristi dimulai.</p>
 <h3 class="sub-heading sans">A. Jadwal Misa Mingguan (Sabtu Sore &amp;
 Hari Minggu)</h3>
 <table class="data-table" id="tabel-misa-mingguan">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 22%;">Hari / Waktu</th>
 <th style="width: 18%;">Jam (WITA)</th>
 <th style="width: 28%;">Jenis Perayaan</th>
 <th style="width: 32%;">Tempat &amp; Keterangan</th>
 </tr>
-</thead> <tbody id="tbody-misa-mingguan">
+</thead>
+<tbody id="tbody-misa-mingguan">
 <tr>
 <td><strong>Misa I</strong></td>
 <td><strong>09.00 WITA</strong></td>
@@ -1212,13 +1242,15 @@ Hari Minggu)</h3>
 </table>
 <h3 class="sub-heading sans">B. Jadwal Misa Harian (Senin – Sabtu)</h3>
 <table class="data-table" id="tabel-misa-harian">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 22%;">Hari</th>
 <th style="width: 18%;">Jam (WITA)</th>
 <th style="width: 28%;">Jenis Perayaan</th>
 <th style="width: 32%;">Tempat &amp; Keterangan</th>
 </tr>
-</thead> <tbody id="tbody-misa-harian">
+</thead>
+<tbody id="tbody-misa-harian">
 <tr>
 <td><strong>Senin – Sabtu</strong></td>
 <td><strong>05.30 WITA</strong></td>
@@ -1236,12 +1268,14 @@ Hari Minggu)</h3>
 <h3 class="sub-heading sans">C. Jadwal Misa Jumat Pertama, Wilayah
 Rohani &amp; Devosi</h3>
 <table class="data-table" id="tabel-misa-khusus">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 25%;">Kegiatan Liturgi</th>
 <th style="width: 25%;">Jadwal Pelaksanaan</th>
 <th style="width: 50%;">Keterangan Pelayanan</th>
 </tr>
-</thead> <tbody id="tbody-misa-khusus">
+</thead>
+<tbody id="tbody-misa-khusus">
 <tr>
 <td><strong>Misa Jumat Pertama &amp; Adorasi</strong></td>
 <td>Setiap Jumat Pertama, Pukul 18.00 WITA</td>
@@ -1273,10 +1307,12 @@ WINDOW 3: WARTA PAROKI
 <tr>
 <td><strong>Halaman Aktif:</strong> Warta Paroki &amp; Pengumuman
 Umat</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Kembali ke Beranda</button> <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('warta-paroki')">↗ Buka Window Baru</button> </td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline"
+onclick="bukaWindowHalaman('beranda')">← Kembali ke Beranda</button>
+<button type="button" class="btn-win-nav"
+onclick="bukaDiTabBaru('warta-paroki')">↗ Buka Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
@@ -1331,12 +1367,14 @@ WINDOW 4: WILAYAH ROHANI (24 WILAYAH ROHANI + PROFIL + STATISTIK)
 <tr>
 <td><strong>Halaman Aktif:</strong> Direktori &amp; Statistik 24
 Wilayah Rohani (WR)</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Beranda</button> <button type="button" class="btn-win-nav gold"
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline"
+onclick="bukaWindowHalaman('beranda')">← Beranda</button>
+<button type="button" class="btn-win-nav gold"
 onclick="bukaPanelAdminDenganTab('wr')">✎ Edit Data WR (Admin)</button>
 <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('wilayah-rohani')">↗ Window Baru</button> </td>
+onclick="bukaDiTabBaru('wilayah-rohani')">↗ Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
@@ -1347,6 +1385,7 @@ tersebar dalam 24 Wilayah Rohani. Klik pada kartu atau tombol <strong>Profil
 &amp; Pengurus</strong> untuk membuka detail dan tautan langsung
 masing-masing Wilayah Rohani.</p>
 <!-- KPI STATISTIK WR -->
+<div id="wr-stat-kpi" class="stat-summary-grid sans"></div>
 <!-- SUB-TAB NAVIGASI WR: DIREKTORI KARTU | TABEL RINGKAS | STATISTIK & GRAFIK -->
 <div class="subtab-bar sans"><button type="button" id="wr-subbtn-kartu"
 class="subtab-btn active" onclick="pilihSubtabWR('kartu')">🗂 Kartu
@@ -1362,40 +1401,48 @@ onclick="pilihSubtabWR('tabel')">📋 Tabel Rekapitulasi WR</button>
 <div class="filter-bar sans"><input id="cari-wr-input"
 class="form-control" style="max-width: 340px;"
 placeholder="🔍 Cari nama WR, pelindung, ketua, atau lingkungan..."
-oninput="renderHalamanWilayahRohani()" type="text"> <span
-id="wr-filter-count"
-style="font-size: 12.5px; font-weight: bold; color: rgb(139, 30, 36);"></span></div>
+oninput="renderHalamanWilayahRohani()" type="text">
+<select id="filter-wr-zona" class="form-control"
+style="max-width: 240px;" onchange="renderHalamanWilayahRohani()">
+<option value="SEMUA">Semua Zona / Kelurahan</option>
+<option value="Matani">Zona Matani</option>
+<option value="Kolongan">Zona Kolongan</option>
+<option value="Kamasi">Zona Kamasi</option>
+<option value="Talete">Zona Talete</option>
+<option value="Paslaten">Zona Paslaten</option>
+<option value="Walilah">Zona Walilah / Rurukan</option>
+</select>
+<span id="wr-filter-count"
+style="font-size: 12.5px; font-weight: bold; color: rgb(139, 30, 36);"></span>
+</div>
+<div id="wr-cards-grid" class="unit-grid sans"></div>
 </div>
 <!-- SUB-PANEL 2: GRAFIK & STATISTIK INTERAKTIF WR -->
 <div id="wr-panel-statistik" style="display: none;">
+<div id="wr-statistik-container" class="sans"></div>
 </div>
 <!-- SUB-PANEL 3: TABEL REKAPITULASI WR -->
 <div id="wr-panel-tabel" style="display: none;">
 <table class="data-table">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 8%;">No<br>
-<br>
 </th>
 <th style="width: 24%;">Nama Wilayah Rohani<br>
-<br>
 </th>
 <th style="width: 20%;">Ketua WR<br>
-<br>
 </th>
 <th style="width: 16%;">Zona / Lingkungan<br>
-<br>
 </th>
 <th style="width: 10%;">KK<br>
-<br>
 </th>
 <th style="width: 10%;">Jiwa<br>
-<br>
 </th>
 <th style="width: 12%;">Profil<br>
-<br>
 </th>
 </tr>
-</thead> <tbody id="wr-tabel-body">
+</thead>
+<tbody id="wr-tabel-body">
 </tbody>
 </table>
 </div>
@@ -1410,12 +1457,15 @@ WINDOW 5: KELOMPOK KATEGORIAL (24 KATEGORIAL + PROFIL + STATISTIK)
 <tr>
 <td><strong>Halaman Aktif:</strong> Direktori &amp; Statistik 24
 Kelompok Kategorial</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Beranda</button> <button type="button" class="btn-win-nav gold"
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline"
+onclick="bukaWindowHalaman('beranda')">← Beranda</button>
+<button type="button" class="btn-win-nav gold"
 onclick="bukaPanelAdminDenganTab('kategorial')">✎ Edit Kategorial
-(Admin)</button> <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('kategorial')">↗ Window Baru</button> </td>
+(Admin)</button>
+<button type="button" class="btn-win-nav"
+onclick="bukaDiTabBaru('kategorial')">↗ Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
@@ -1426,6 +1476,7 @@ dan pelayanan sosial berdasarkan usia serta panggilan hidup. Klik
 tombol <strong>Profil &amp; Pengurus</strong> pada setiap kelompok
 untuk melihat detail dan tautan profil.</p>
 <!-- KPI STATISTIK KATEGORIAL -->
+<div id="kat-stat-kpi" class="stat-summary-grid sans"></div>
 <!-- SUB-TAB NAVIGASI KATEGORIAL -->
 <div class="subtab-bar sans"><button type="button" id="kat-subbtn-kartu"
 class="subtab-btn active" onclick="pilihSubtabKat('kartu')">🗂 Kartu
@@ -1441,37 +1492,45 @@ onclick="pilihSubtabKat('tabel')">📋 Tabel Rekapitulasi Kategorial</button>
 <div class="filter-bar sans"><input id="cari-kat-input"
 class="form-control" style="max-width: 340px;"
 placeholder="🔍 Cari nama kelompok, koordinator, atau bidang..."
-oninput="renderHalamanKategorial()" type="text"> <span
-id="kat-filter-count"
-style="font-size: 12.5px; font-weight: bold; color: rgb(139, 30, 36);"></span></div>
+oninput="renderHalamanKategorial()" type="text">
+<select id="filter-kat-bidang" class="form-control"
+style="max-width: 240px;" onchange="renderHalamanKategorial()">
+<option value="SEMUA">Semua Bidang Pelayanan</option>
+<option value="Liturgi &amp; Peribadatan">Liturgi &amp; Peribadatan</option>
+<option value="Kategorial Usia &amp; Keluarga">Kategorial Usia &amp;
+Keluarga</option>
+<option value="Kerasulan &amp; Doa">Kerasulan &amp; Doa</option>
+<option value="Sosial &amp; Kemasyarakatan">Sosial &amp; Kemasyarakatan</option>
+</select>
+<span id="kat-filter-count"
+style="font-size: 12.5px; font-weight: bold; color: rgb(139, 30, 36);"></span>
+</div>
+<div id="kat-cards-grid" class="unit-grid sans"></div>
 </div>
 <!-- SUB-PANEL 2: GRAFIK & STATISTIK KATEGORIAL -->
 <div id="kat-panel-statistik" style="display: none;">
+<div id="kat-statistik-container" class="sans"></div>
 </div>
 <!-- SUB-PANEL 3: TABEL REKAPITULASI KATEGORIAL -->
 <div id="kat-panel-tabel" style="display: none;">
 <table class="data-table">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 7%;">No<br>
-<br>
 </th>
 <th style="width: 26%;">Nama Kelompok Kategorial<br>
-<br>
 </th>
 <th style="width: 19%;">Bidang<br>
-<br>
 </th>
 <th style="width: 20%;">Ketua / Koordinator<br>
-<br>
 </th>
 <th style="width: 14%;">Anggota Aktif<br>
-<br>
 </th>
 <th style="width: 14%;">Profil<br>
-<br>
 </th>
 </tr>
-</thead> <tbody id="kat-tabel-body">
+</thead>
+<tbody id="kat-tabel-body">
 </tbody>
 </table>
 </div>
@@ -1486,10 +1545,12 @@ WINDOW 6: PROFIL PAROKI
 <tr>
 <td><strong>Halaman Aktif:</strong> Profil Paroki, Pastor &amp;
 Dewan Pastoral Paroki</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Kembali ke Beranda</button> <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('profil-paroki')">↗ Buka Window Baru</button> </td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline"
+onclick="bukaWindowHalaman('beranda')">← Kembali ke Beranda</button>
+<button type="button" class="btn-win-nav"
+onclick="bukaDiTabBaru('profil-paroki')">↗ Buka Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
@@ -1526,11 +1587,13 @@ menggalang solidaritas sosial lintas umat.</p>
 <h3 class="sub-heading sans">Gembala Paroki &amp; Pengurus Inti Dewan
 Pastoral Paroki (DPP)</h3>
 <table class="data-table">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 38%;">Jabatan Pelayanan</th>
 <th style="width: 62%;">Nama Lengkap</th>
 </tr>
-</thead> <tbody>
+</thead>
+<tbody>
 <tr>
 <td><strong>Pastor Paroki</strong></td>
 <td>RD. Bonifasius Boro Bin Ola, Pr.</td>
@@ -1576,11 +1639,15 @@ Kategorial di bawah ini untuk membuka kartu profil lengkapnya:</p>
 <div class="info-card">
 <h3>Wilayah Rohani<br>
 </h3>
+<div id="profil-quick-links-wr" class="sans"
+style="font-size: 12.5px; line-height: 1.9;"></div>
 </div>
 </td>
 <td class="col">
 <div class="info-card">
 <h3>Kelompok Kategorial</h3>
+<div id="profil-quick-links-kat" class="sans"
+style="font-size: 12.5px; line-height: 1.9;"></div>
 </div>
 </td>
 </tr>
@@ -1596,10 +1663,12 @@ WINDOW 7: PANDUAN SAKRAMEN
 <tbody>
 <tr>
 <td><strong>Halaman Aktif:</strong> Panduan Penerimaan Sakramen</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Kembali ke Beranda</button> <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('sakramen')">↗ Buka Window Baru</button> </td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline"
+onclick="bukaWindowHalaman('beranda')">← Kembali ke Beranda</button>
+<button type="button" class="btn-win-nav"
+onclick="bukaDiTabBaru('sakramen')">↗ Buka Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
@@ -1698,10 +1767,12 @@ WINDOW 8: SEKRETARIAT & KONTAK
 <tr>
 <td><strong>Halaman Aktif:</strong> Sekretariat Paroki &amp;
 Permohonan Intensi Misa</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Kembali ke Beranda</button> <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('kontak')">↗ Buka Window Baru</button> </td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline"
+onclick="bukaWindowHalaman('beranda')">← Kembali ke Beranda</button>
+<button type="button" class="btn-win-nav"
+onclick="bukaDiTabBaru('kontak')">↗ Buka Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
@@ -1738,8 +1809,8 @@ placeholder="Contoh: Yohanes Wuntu" required="" type="text"></div>
 <div class="form-group"><label for="whatsapp">Nomor WhatsApp:</label><input
 id="whatsapp" name="whatsapp" class="form-control"
 placeholder="Contoh: 08123456789" required="" type="text"></div>
-<div class="form-group"> <label for="jadwal">Jadwal Misa yang
-Dituju:</label>
+<div class="form-group">
+<label for="jadwal">Jadwal Misa yang Dituju:</label>
 <select id="jadwal" name="jadwal" class="form-control">
 <option value="Misa Harian Pagi (05.30 WITA)">Misa Harian Pagi
 (05.30 WITA)</option>
@@ -1759,7 +1830,10 @@ class="form-control"
 placeholder="Tuliskan nama yang didoakan dan ujud intensi..."
 required=""></textarea></div>
 <button type="submit" class="btn-submit">Kirim Permohonan
-Intensi</button> </form>
+Intensi</button>
+<p id="status-pesan"
+style="margin-top: 10px; font-size: 13px; color: rgb(27, 94, 32); font-weight: bold;"></p>
+</form>
 </div>
 </td>
 </tr>
@@ -1777,7 +1851,8 @@ onclick="if(event.target===this) tutupProfilUnit()">
 <table style="width: 100%; border-collapse: collapse;">
 <tbody>
 <tr>
-<td> <span id="modal-unit-badge"
+<td>
+<span id="modal-unit-badge"
 style="padding: 3px 9px; background-color: rgb(197, 155, 39); color: rgb(31, 31, 31); font-size: 11px; font-weight: bold;">PROFIL
 UNIT</span>
 <h3 id="modal-unit-title"
@@ -1786,18 +1861,18 @@ Unit</h3>
 <span id="modal-unit-sub"
 style="font-size: 12.5px; color: rgb(243, 211, 122);">Keterangan Unit</span>
 <br>
-<br>
 </td>
-<td style="text-align: right; vertical-align: top;"> <button
-type="button" class="btn-small"
+<td style="text-align: right; vertical-align: top;">
+<button type="button" class="btn-small"
 style="background-color: rgb(255, 255, 255); color: rgb(139, 30, 36);"
-onclick="tutupProfilUnit()">✕ Tutup</button> <br>
+onclick="tutupProfilUnit()">✕ Tutup</button>
 <br>
 </td>
 </tr>
 </tbody>
 </table>
 </div>
+<div class="profil-modal-body" id="modal-unit-body"></div>
 </div>
 </div>
 <!-- 8. FOOTER -->
@@ -1806,7 +1881,8 @@ onclick="tutupProfilUnit()">✕ Tutup</button> <br>
 <div style="margin-bottom: 10px;">
 <div class="parish-logo-wrap" style="width: 54px; height: 54px;"><img
 src="1.png" alt="Logo Paroki Roh Kudus Tomohon" class="parish-logo-img"
-onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 115%22><path d=%22M50 4 L94 18 L94 58 C94 84 74 102 50 111 C26 102 6 84 6 58 L6 18 Z%22 fill=%22%237A181E%22 stroke=%22%23E2BE57%22 stroke-width=%224%22/><rect x=%2246%22 y=%2222%22 width=%228%22 height=%2226%22 fill=%22%23E2BE57%22/><rect x=%2239%22 y=%2229%22 width=%2222%22 height=%227%22 fill=%22%23E2BE57%22/><path d=%22M26 56 C38 48 45 55 50 61 C55 55 62 48 74 56 C65 65 57 67 50 68 C43 67 35 65 26 56 Z%22 fill=%22%23FFFFFF%22/><path d=%22M50 70 L32 94 M50 70 L42 98 M50 70 L50 101 M50 70 L58 98 M50 70 L68 94%22 stroke=%22%23E2BE57%22 stroke-width=%222.5%22/></svg>';"></div>
+onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 115%22><path d=%22M50 4 L94 18 L94 58 C94 84 74 102 50 111 C26 102 6 84 6 58 L6 18 Z%22 fill=%22%237A181E%22 stroke=%22%23E2BE57%22 stroke-width=%224%22/><rect x=%2246%22 y=%2222%22 width=%228%22 height=%2226%22 fill=%22%23E2BE57%22/><rect x=%2239%22 y=%2229%22 width=%2222%22 height=%227%22 fill=%22%23E2BE57%22/><path d=%22M26 56 C38 48 45 55 50 61 C55 55 62 48 74 56 C65 65 57 67 50 68 C43 67 35 65 26 56 Z%22 fill=%22%23FFFFFF%22/><path d=%22M50 70 L32 94 M50 70 L42 98 M50 70 L50 101 M50 70 L58 98 M50 70 L68 94%22 stroke=%22%23E2BE57%22 stroke-width=%222.5%22/></svg>';">
+</div>
 </div>
 <p
 style="margin: 0pt 0pt 6px; font-size: 15px; color: rgb(255, 255, 255);"><strong>Gereja
@@ -1831,18 +1907,18 @@ style="display: none;">
 <table class="admin-header-table">
 <tbody>
 <tr>
-<td> <strong style="font-size: 18px;">Panel Admin Paroki Roh
-Kudus
+<td>
+<strong style="font-size: 18px;">Panel Admin Paroki Roh Kudus
 Tomohon</strong><br>
 <span style="font-size: 12px; color: rgb(243, 211, 122);">Semua
 Perubahan (Beranda, Misa, Warta, 24 WR, 24 Kategorial, Galeri &amp;
-PIN) Tersimpan Otomatis ke GitHub</span> <br>
+PIN) Tersimpan Otomatis ke GitHub</span>
 <br>
 </td>
-<td style="text-align: right; vertical-align: top;"> <button
-type="button" class="btn-small"
+<td style="text-align: right; vertical-align: top;">
+<button type="button" class="btn-small"
 style="background-color: rgb(255, 255, 255); color: rgb(139, 30, 36);"
-onclick="tutupPanelAdmin()">✕ Tutup</button> <br>
+onclick="tutupPanelAdmin()">✕ Tutup</button>
 <br>
 </td>
 </tr>
@@ -1863,6 +1939,8 @@ maupun pengaturan PIN. (PIN bawaan awal: <code>123456</code>)</div>
 Admin:</label><input id="input-pin-admin" class="form-control"
 placeholder="Masukkan PIN Admin" style="max-width: 260px;" required=""
 type="password"></div>
+<p id="pesan-login-admin"
+style="margin: 4px 0pt 10px; color: rgb(183, 28, 28); font-size: 13px; font-weight: bold;"></p>
 <button type="submit" class="btn-submit">Masuk dengan PIN</button>
 </form>
 </div>
@@ -1874,12 +1952,10 @@ type="password"></div>
 <tr>
 <td><strong style="font-size: 14px; color: rgb(36, 41, 46);">☁
 Koneksi Penyimpanan Otomatis ke GitHub</strong><br>
-<br>
 </td>
 <td style="text-align: right;"><button type="button"
 class="btn-small btn-secondary" onclick="toggleFormGithubGlobal()">⚙
 Tampilkan / Sembunyikan Pengaturan GitHub</button><br>
-<br>
 </td>
 </tr>
 </tbody>
@@ -1896,24 +1972,20 @@ ke file <code>data-paroki.json</code> di GitHub.</p>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Username
 / Organisasi GitHub:</label><input id="gh-owner" class="form-control"
 placeholder="Contoh: parokirohkudustomohon" type="text"><br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Nama
 Repositori:</label><input id="gh-repo" class="form-control"
 placeholder="Contoh: website-paroki" type="text"><br>
-<br>
 </td>
 </tr>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Branch
 (Cabang):</label><input id="gh-branch" class="form-control" value="main"
 placeholder="main" type="text"><br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Folder
 Foto Galeri:</label><input id="gh-folder" class="form-control"
 value="galeri" placeholder="galeri" type="text"><br>
-<br>
 </td>
 </tr>
 <tr>
@@ -1921,13 +1993,11 @@ value="galeri" placeholder="galeri" type="text"><br>
 Database JSON di GitHub:</label><input id="gh-json-path"
 class="form-control" value="data-paroki.json"
 placeholder="data-paroki.json" type="text"><br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">GitHub
 Personal Access Token (PAT):</label><input id="gh-token"
 class="form-control"
 placeholder="ghp_xxxxxxxxxxxx (izin repo / contents)" type="password"><br>
-<br>
 </td>
 </tr>
 </tbody>
@@ -1943,6 +2013,8 @@ Semua Perubahan ke GitHub Sekarang</button>
 onclick="muatSemuaDataDariGithub(true)">⬇ Ambil Data Terbaru dari
 GitHub</button>
 </div>
+<p id="github-status-msg"
+style="margin: 8px 0pt 0pt; font-size: 12px; font-weight: bold; color: rgb(27, 94, 32);"></p>
 </div>
 <div style="margin-bottom: 14px;">
 <button type="button" class="btn-secondary" onclick="unduhHtmlTerbaru()">⬇
@@ -1954,6 +2026,8 @@ onclick="resetDataAwalHtml()">↺ Reset ke Data Awal</button>
 <button type="button" class="btn-small btn-delete"
 style="padding: 9px 12px;" onclick="keluarAdmin()">Keluar Admin</button>
 </div>
+<p id="admin-global-status"
+style="margin: 0pt 0pt 12px; font-size: 13px; font-weight: bold; color: rgb(27, 94, 32);"></p>
 <div class="admin-tabs">
 <button type="button" id="tab-btn-beranda" class="admin-tab-btn active"
 onclick="pilihTabAdmin('beranda')">1. Beranda</button>
@@ -1995,12 +2069,10 @@ class="form-control"></textarea></div>
 <td class="col"><label style="font-size: 12px; font-weight: bold;"
 for="in-beranda-quote-ref">Sumber Ayat:</label><input
 id="in-beranda-quote-ref" class="form-control" type="text"><br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;"
 for="in-beranda-bg-src">Gambar Latar Belakang Banner:</label><input
 id="in-beranda-bg-src" class="form-control" type="text"><br>
-<br>
 </td>
 </tr>
 </tbody>
@@ -2017,24 +2089,20 @@ id="in-beranda-desc" rows="2" class="form-control"></textarea></div>
 <td class="col"><label style="font-size: 12px; font-weight: bold;"
 for="in-beranda-galeri-title">Judul Seksi Galeri:</label><input
 id="in-beranda-galeri-title" class="form-control" type="text"><br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;"
 for="in-beranda-akses-title">Judul Seksi Akses Cepat:</label><input
 id="in-beranda-akses-title" class="form-control" type="text"><br>
-<br>
 </td>
 </tr>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;"
 for="in-beranda-galeri-desc">Keterangan Seksi Galeri:</label><textarea
 id="in-beranda-galeri-desc" rows="2" class="form-control"></textarea><br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;"
 for="in-beranda-akses-desc">Keterangan Seksi Akses Cepat:</label><textarea
 id="in-beranda-akses-desc" rows="2" class="form-control"></textarea><br>
-<br>
 </td>
 </tr>
 </tbody>
@@ -2051,7 +2119,6 @@ class="form-control" type="text"><label
 style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 1 -
 Deskripsi:</label><textarea id="in-beranda-card1-desc" rows="2"
 class="form-control"></textarea><br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Kartu
 2 - Judul:</label><input id="in-beranda-card2-title"
@@ -2059,7 +2126,6 @@ class="form-control" type="text"><label
 style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 2 -
 Deskripsi:</label><textarea id="in-beranda-card2-desc" rows="2"
 class="form-control"></textarea><br>
-<br>
 </td>
 </tr>
 <tr>
@@ -2069,7 +2135,6 @@ class="form-control" type="text"><label
 style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 3 -
 Deskripsi:</label><textarea id="in-beranda-card3-desc" rows="2"
 class="form-control"></textarea><br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Kartu
 4 - Judul:</label><input id="in-beranda-card4-title"
@@ -2077,7 +2142,6 @@ class="form-control" type="text"><label
 style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 4 -
 Deskripsi:</label><textarea id="in-beranda-card4-desc" rows="2"
 class="form-control"></textarea><br>
-<br>
 </td>
 </tr>
 </tbody>
@@ -2101,25 +2165,21 @@ Jadwal Misa Mingguan</h3>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Hari
 / Waktu:</label><input id="in-mingguan-hari" class="form-control"
 placeholder="Contoh: Minggu Pagi II" type="text"><br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jam
 (WITA):</label><input id="in-mingguan-jam" class="form-control"
 placeholder="Contoh: 08.30 WITA" type="text"><br>
-<br>
 </td>
 </tr>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jenis
 Perayaan:</label><input id="in-mingguan-jenis" class="form-control"
-placeholder="Contoh: Misa Utama Paroki &amp; ANAK/REMAJA" type="text"><br>
-<br>
+placeholder="Contoh: Misa Utama Paroki &amp; BIAK" type="text"><br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Tempat
 &amp; Keterangan:</label><input id="in-mingguan-ket"
 class="form-control" placeholder="Contoh: Gereja Pusat (Koor OMK)"
 type="text"><br>
-<br>
 </td>
 </tr>
 </tbody>
@@ -2133,19 +2193,14 @@ onclick="batalEditMisa('mingguan')">Batal / Bersihkan Form</button>
 <table class="data-table">
 <thead><tr>
 <th>Hari<br>
-<br>
 </th>
 <th>Jam<br>
-<br>
 </th>
 <th>Perayaan<br>
-<br>
 </th>
 <th>Keterangan<br>
-<br>
 </th>
 <th style="width: 125px;">Aksi<br>
-<br>
 </th>
 </tr>
 </thead><tbody id="admin-list-mingguan">
@@ -2163,25 +2218,21 @@ Jadwal Misa Harian</h3>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Hari:</label><input
 id="in-harian-hari" class="form-control"
 placeholder="Contoh: Senin – Sabtu" type="text"><br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jam
 (WITA):</label><input id="in-harian-jam" class="form-control"
 placeholder="Contoh: 05.30 WITA" type="text"><br>
-<br>
 </td>
 </tr>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jenis
 Perayaan:</label><input id="in-harian-jenis" class="form-control"
 placeholder="Contoh: Misa Harian Pagi" type="text"><br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Kapel
 / Gereja &amp; Keterangan:</label><input id="in-harian-ket"
 class="form-control" placeholder="Contoh: Kapel Pusat Paroki"
 type="text"><br>
-<br>
 </td>
 </tr>
 </tbody>
@@ -2195,19 +2246,14 @@ onclick="batalEditMisa('harian')">Batal / Bersihkan Form</button>
 <table class="data-table">
 <thead><tr>
 <th>Hari<br>
-<br>
 </th>
 <th>Jam<br>
-<br>
 </th>
 <th>Perayaan<br>
-<br>
 </th>
 <th>Kapel / Gereja<br>
-<br>
 </th>
 <th style="width: 125px;">Aksi<br>
-<br>
 </th>
 </tr>
 </thead><tbody id="admin-list-harian">
@@ -2234,16 +2280,12 @@ onclick="batalEditMisa('khusus')">Batal / Bersihkan Form</button>
 <table class="data-table">
 <thead><tr>
 <th>Kegiatan Liturgi<br>
-<br>
 </th>
 <th>Jadwal Pelaksanaan<br>
-<br>
 </th>
 <th>Keterangan<br>
-<br>
 </th>
 <th style="width: 125px;">Aksi<br>
-<br>
 </th>
 </tr>
 </thead><tbody id="admin-list-khusus">
@@ -2261,12 +2303,10 @@ Paroki &amp; Pengumuman</h3>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Kategori
 Warta:</label><input id="in-warta-kategori" class="form-control"
 type="text"><br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Tanggal
 / Waktu:</label><input id="in-warta-tanggal" class="form-control"
 type="text"><br>
-<br>
 </td>
 </tr>
 </tbody>
@@ -2281,6 +2321,7 @@ Simpan Warta Paroki &amp; GitHub</button>
 <button type="button" class="btn-secondary" onclick="batalEditWarta()">Batal
 / Bersihkan Form</button>
 </div>
+<div id="admin-list-warta"></div>
 </div>
 <!-- TAB 6: SLIDE GALERI -->
 <div id="tab-panel-galeri" class="admin-card" style="display: none;">
@@ -2312,16 +2353,12 @@ Simpan Slide Galeri &amp; GitHub</button>
 <table class="data-table">
 <thead><tr>
 <th style="width: 24%;">Pratinjau &amp; URL<br>
-<br>
 </th>
 <th style="width: 28%;">Judul Slide<br>
-<br>
 </th>
 <th style="width: 33%;">Keterangan<br>
-<br>
 </th>
 <th style="width: 15%;">Aksi<br>
-<br>
 </th>
 </tr>
 </thead><tbody id="admin-list-galeri">
@@ -2347,51 +2384,43 @@ style="border-style: solid; border-color: rgb(223, 216, 204) rgb(223, 216, 204) 
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Nama
 Wilayah Rohani:</label><input id="in-wr-nama" class="form-control"
 placeholder="Contoh: WR 1 - St. Petrus" type="text"><br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Zona
 / Kelurahan:</label><input id="in-wr-zona" class="form-control"
 placeholder="Contoh: Matani I" type="text"><br>
-<br>
 </td>
 </tr>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Ketua
 Wilayah Rohani:</label><input id="in-wr-ketua" class="form-control"
 placeholder="Nama Ketua WR" type="text"><br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Sekretaris
 &amp; Bendahara:</label><input id="in-wr-pengurus" class="form-control"
 placeholder="Sekretaris: ... | Bendahara: ..." type="text"><br>
-<br>
 </td>
 </tr>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jumlah
 Kepala Keluarga (KK):</label><input id="in-wr-kk" class="form-control"
 min="0" placeholder="Contoh: 45" type="number"><br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jumlah
 Jiwa (Umat):</label><input id="in-wr-jiwa" class="form-control" min="0"
 placeholder="Contoh: 168" type="number"><br>
-<br>
 </td>
 </tr>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Pria
 / Wanita / OMK / Anak (Opsional):</label><input id="in-wr-demografi"
 class="form-control"
-placeholder="Contoh: Pria: 82, Wanita: 86, OMK: 34, ANAK/REMAJA: 28"
+placeholder="Contoh: Pria: 82, Wanita: 86, OMK: 34, BIAK: 28"
 type="text"><br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jadwal
 Ibadah &amp; Kontak WA:</label><input id="in-wr-jadwal"
 class="form-control"
 placeholder="Contoh: Kamis 18.30 WITA | WA: 0812..." type="text"><br>
-<br>
 </td>
 </tr>
 </tbody>
@@ -2409,24 +2438,21 @@ Simpan Wilayah Rohani &amp; GitHub</button>
 </div>
 </div>
 <table class="data-table">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 24%;">Wilayah Rohani<br>
-<br>
 </th>
 <th style="width: 22%;">Ketua WR<br>
-<br>
 </th>
 <th style="width: 16%;">Zona<br>
-<br>
 </th>
 <th style="width: 16%;">Statistik (KK/Jiwa)<br>
-<br>
 </th>
 <th style="width: 22%;">Aksi<br>
-<br>
 </th>
 </tr>
-</thead> <tbody id="admin-list-wr">
+</thead>
+<tbody id="admin-list-wr">
 </tbody>
 </table>
 </div>
@@ -2447,10 +2473,9 @@ style="border-style: solid; border-color: rgb(223, 216, 204) rgb(223, 216, 204) 
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Nama
 Kelompok Kategorial:</label><input id="in-kat-nama" class="form-control"
 placeholder="Contoh: Orang Muda Katolik (OMK)" type="text"><br>
-<br>
 </td>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Bidang
+<td class="col">
+<label style="font-size: 12px; font-weight: bold;">Bidang
 Pelayanan:</label>
 <select id="in-kat-bidang" class="form-control">
 <option value="Liturgi &amp; Peribadatan">Liturgi &amp; Peribadatan</option>
@@ -2461,33 +2486,28 @@ Keluarga</option>
 Kemasyarakatan</option>
 </select>
 <br>
-<br>
 </td>
 </tr>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Ketua
 / Koordinator:</label><input id="in-kat-ketua" class="form-control"
 placeholder="Nama Ketua / Koordinator" type="text"><br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Pengurus
 Inti &amp; Pendamping:</label><input id="in-kat-pengurus"
 class="form-control" placeholder="Sekretaris: ... | Pendamping: ..."
 type="text"><br>
-<br>
 </td>
 </tr>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jumlah
 Anggota Aktif:</label><input id="in-kat-anggota" class="form-control"
 min="0" placeholder="Contoh: 120" type="number"><br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jadwal
 Kegiatan &amp; Kontak WA:</label><input id="in-kat-jadwal"
 class="form-control"
 placeholder="Contoh: Setiap Sabtu 19.00 WITA | WA: 0812..." type="text"><br>
-<br>
 </td>
 </tr>
 </tbody>
@@ -2505,24 +2525,21 @@ Simpan Kelompok Kategorial &amp; GitHub</button>
 </div>
 </div>
 <table class="data-table">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 26%;">Kelompok Kategorial<br>
-<br>
 </th>
 <th style="width: 20%;">Bidang<br>
-<br>
 </th>
 <th style="width: 20%;">Koordinator<br>
-<br>
 </th>
 <th style="width: 12%;">Anggota<br>
-<br>
 </th>
 <th style="width: 22%;">Aksi<br>
-<br>
 </th>
 </tr>
-</thead> <tbody id="admin-list-kat">
+</thead>
+<tbody id="admin-list-kat">
 </tbody>
 </table>
 </div>
@@ -2584,30 +2601,30 @@ return btoa(unescape(encodeURIComponent(str)));
 // =====================================================================
 function buatDataDummy24WilayahRohani() {
 var daftarWR = [
-{ id: "wr-1", nama: "WR 1 - St. Petrus", zona: "Matani I", ketua: "Bpk. Petrus Wuntu", pengurus: "Sekretaris: Ibu Maria Runtu | Bendahara: Ibu Agnes Polii", kk: 48, jiwa: 176, demografi: "Pria: 86, Wanita: 90, OMK: 34, ANAK/REMAJA: 26", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0101", profil: "Wilayah Rohani St. Petrus meliputi umat di Kelurahan Matani Satu bagian utara. Aktif dalam ibadah sabda mingguan, koor wilayah, dan pelayanan sosial diakonia." },
-{ id: "wr-2", nama: "WR 2 - St. Paulus", zona: "Matani I", ketua: "Bpk. Paulus Lengkong", pengurus: "Sekretaris: Sdri. Clara Wenas | Bendahara: Ibu Martha Sumampouw", kk: 44, jiwa: 162, demografi: "Pria: 79, Wanita: 83, OMK: 31, ANAK/REMAJA: 24", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0102", profil: "Wilayah Rohani St. Paulus berada di sekitar pusat Kelurahan Matani Satu dengan semangat pewartaan dan katekese keluarga." },
-{ id: "wr-3", nama: "WR 3 - St. Yohanes Penginjil", zona: "Matani II", ketua: "Bpk. Yohanes Mongdong", pengurus: "Sekretaris: Ibu Theresia Kowaas | Bendahara: Ibu Lucia Tumbel", kk: 52, jiwa: 194, demografi: "Pria: 95, Wanita: 99, OMK: 40, ANAK/REMAJA: 30", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0103", profil: "Wilayah Rohani St. Yohanes Penginjil dikenal dengan pembinaan kitab suci keluarga dan partisipasi aktif OMK dalam liturgi paroki." },
-{ id: "wr-4", nama: "WR 4 - St. Andreas", zona: "Matani II", ketua: "Bpk. Andreas Pondaag", pengurus: "Sekretaris: Bpk. Stefanus Rorong | Bendahara: Ibu Veronika Lasut", kk: 39, jiwa: 145, demografi: "Pria: 71, Wanita: 74, OMK: 27, ANAK/REMAJA: 21", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0104", profil: "Komunitas umat di Matani Dua bagian selatan yang menjunjung tinggi gotong royong dan devosi kepada Bunda Maria." },
-{ id: "wr-5", nama: "WR 5 - St. Yakobus", zona: "Matani III", ketua: "Bpk. Yakobus Tendean", pengurus: "Sekretaris: Ibu Elisabeth Mandagi | Bendahara: Ibu Christina Wowor", kk: 46, jiwa: 171, demografi: "Pria: 84, Wanita: 87, OMK: 32, ANAK/REMAJA: 25", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0105", profil: "Wilayah Rohani St. Yakobus di Matani Tiga aktif menyelenggarakan doa rosario bergilir dan kunjungan kasih bagi lansia." },
-{ id: "wr-6", nama: "WR 6 - St. Tomas", zona: "Matani III", ketua: "Bpk. Tomas Karundeng", pengurus: "Sekretaris: Sdr. Fransiskus Runtuwene | Bendahara: Ibu Helena Supit", kk: 41, jiwa: 153, demografi: "Pria: 75, Wanita: 78, OMK: 29, ANAK/REMAJA: 22", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0106", profil: "Wilayah Rohani St. Tomas membina keluarga muda Katolik serta mendampingi kegiatan ANAK/REMAJA secara rutin setiap hari Minggu." },
-{ id: "wr-7", nama: "WR 7 - St. Matius", zona: "Kolongan", ketua: "Bpk. Matius Sondakh", pengurus: "Sekretaris: Ibu Bernadeth Palit | Bendahara: Ibu Cecilia Pangemanan", kk: 55, jiwa: 205, demografi: "Pria: 101, Wanita: 104, OMK: 43, ANAK/REMAJA: 31", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0107", profil: "Salah satu wilayah rohani terbesar di Kelurahan Kolongan dengan tradisi paduan suara dan pelayanan lektor yang kuat." },
-{ id: "wr-8", nama: "WR 8 - St. Markus", zona: "Kolongan", ketua: "Bpk. Markus Tumewu", pengurus: "Sekretaris: Bpk. Antonius Waworuntu | Bendahara: Ibu Yuliana Kaunang", kk: 43, jiwa: 159, demografi: "Pria: 78, Wanita: 81, OMK: 30, ANAK/REMAJA: 23", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0108", profil: "Wilayah Rohani St. Markus menghimpun umat di sekitar Kolongan Satu dan aktif dalam solidaritas dana duka serta kesehatan umat." },
-{ id: "wr-9", nama: "WR 9 - St. Lukas", zona: "Kolongan", ketua: "Bpk. Lukas Kalalo", pengurus: "Sekretaris: Ibu Monika Turangan | Bendahara: Ibu Katarina Mamuaja", kk: 49, jiwa: 182, demografi: "Pria: 89, Wanita: 93, OMK: 36, ANAK/REMAJA: 27", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0109", profil: "Wilayah Rohani St. Lukas meneladani semangat pelayanan kasih kepada sesama dan pendampingan katekumen." },
-{ id: "wr-10", nama: "WR 10 - St. Filipus", zona: "Kamasi", ketua: "Bpk. Filipus Rumengan", pengurus: "Sekretaris: Sdri. Anastasia Kojongian | Bendahara: Ibu Rosalia Lontoh", kk: 38, jiwa: 141, demografi: "Pria: 69, Wanita: 72, OMK: 25, ANAK/REMAJA: 20", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0110", profil: "Wilayah Rohani St. Filipus berlokasi di Kelurahan Kamasi dengan semangat persaudaraan lingkungan yang akrab." },
-{ id: "wr-11", nama: "WR 11 - St. Bartolomeus", zona: "Kamasi", ketua: "Bpk. Bartolomeus Sanger", pengurus: "Sekretaris: Ibu Regina Watuseke | Bendahara: Ibu Beatriks Tangkere", kk: 42, jiwa: 156, demografi: "Pria: 76, Wanita: 80, OMK: 28, ANAK/REMAJA: 24", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0111", profil: "Wilayah Rohani St. Bartolomeus aktif dalam kerja bakti kebersihan gereja dan pengembangan koor lingkungan." },
-{ id: "wr-12", nama: "WR 12 - St. Simon", zona: "Kamasi", ketua: "Bpk. Simon Pangerapan", pengurus: "Sekretaris: Bpk. Hendrik Mantiri | Bendahara: Ibu Margareth Roring", kk: 36, jiwa: 134, demografi: "Pria: 65, Wanita: 69, OMK: 24, ANAK/REMAJA: 19", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0112", profil: "Wilayah Rohani St. Simon mengutamakan kerukunan antarumat beragama di wilayah Kamasi bagian timur." },
-{ id: "wr-13", nama: "WR 13 - St. Yudas Tadeus", zona: "Talete I", ketua: "Bpk. Yudas Rampengan", pengurus: "Sekretaris: Ibu Angela Manoppo | Bendahara: Ibu Dorothea Lengkey", kk: 50, jiwa: 188, demografi: "Pria: 92, Wanita: 96, OMK: 38, ANAK/REMAJA: 29", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0113", profil: "Wilayah Rohani St. Yudas Tadeus di Talete Satu memiliki kelompok doa devosi yang rutin berkumpul setiap pekan." },
-{ id: "wr-14", nama: "WR 14 - St. Matias", zona: "Talete I", ketua: "Bpk. Matias Korompis", pengurus: "Sekretaris: Sdr. Mikhael Sumilat | Bendahara: Ibu Sofia Paat", kk: 45, jiwa: 167, demografi: "Pria: 82, Wanita: 85, OMK: 33, ANAK/REMAJA: 25", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0114", profil: "Wilayah Rohani St. Matias berperan aktif mendukung kegiatan kepemudaan OMK dan misdinar paroki." },
-{ id: "wr-15", nama: "WR 15 - St. Stefanus", zona: "Talete II", ketua: "Bpk. Stefanus Senduk", pengurus: "Sekretaris: Ibu Brigita Wuisan | Bendahara: Ibu Paula Kaseger", kk: 47, jiwa: 175, demografi: "Pria: 85, Wanita: 90, OMK: 35, ANAK/REMAJA: 26", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0115", profil: "Wilayah Rohani St. Stefanus berlokasi di Talete Dua dengan pelayanan diakonia aktif bagi keluarga prasejahtera." },
-{ id: "wr-16", nama: "WR 16 - St. Fransiskus Asisi", zona: "Talete II", ketua: "Bpk. Fransiskus Moniaga", pengurus: "Sekretaris: Ibu Klara Rompis | Bendahara: Ibu Josephine Tambuwun", kk: 53, jiwa: 198, demografi: "Pria: 97, Wanita: 101, OMK: 41, ANAK/REMAJA: 30", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0116", profil: "Meneladani St. Fransiskus Asisi, umat WR 16 aktif dalam gerakan peduli lingkungan hidup dan penataan taman gereja." },
-{ id: "wr-17", nama: "WR 17 - St. Antonius Padua", zona: "Paslaten I", ketua: "Bpk. Antonius Pinontoan", pengurus: "Sekretaris: Bpk. Albertus Tilaar | Bendahara: Ibu Natalia Walandouw", kk: 44, jiwa: 164, demografi: "Pria: 80, Wanita: 84, OMK: 31, ANAK/REMAJA: 23", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0117", profil: "Wilayah Rohani St. Antonius Padua di Paslaten Satu dikenal dengan kekompakan dalam perayaan hari raya gerejawi." },
-{ id: "wr-18", nama: "WR 18 - St. Yoseph", zona: "Paslaten I", ketua: "Bpk. Yoseph Ratu", pengurus: "Sekretaris: Ibu Felisitas Rumbajan | Bendahara: Ibu Anna Lumempouw", kk: 51, jiwa: 190, demografi: "Pria: 93, Wanita: 97, OMK: 37, ANAK/REMAJA: 28", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0118", profil: "Wilayah Rohani St. Yoseph menekankan keteladanan hidup berkeluarga dan pembinaan bapak-bapak Katolik." },
-{ id: "wr-19", nama: "WR 19 - Sta. Maria Ratu Rosari", zona: "Paslaten II", ketua: "Ibu Maria Magdalena Pelealu", pengurus: "Sekretaris: Sdri. Gabriella Rotinsulu | Bendahara: Ibu Imelda Kumaat", kk: 48, jiwa: 179, demografi: "Pria: 87, Wanita: 92, OMK: 35, ANAK/REMAJA: 27", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0119", profil: "Wilayah Rohani Sta. Maria Ratu Rosari di Paslaten Dua memiliki tradisi kuat dalam doa rosario dan ziarah rohani." },
-{ id: "wr-20", nama: "WR 20 - Sta. Theresia Kanak-Kanak Yesus", zona: "Paslaten II", ketua: "Ibu Theresia Lumenta", pengurus: "Sekretaris: Ibu Sesilia Mamahit | Bendahara: Ibu Filomena Rondonuwu", kk: 40, jiwa: 149, demografi: "Pria: 73, Wanita: 76, OMK: 28, ANAK/REMAJA: 22", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0120", profil: "Wilayah Rohani Sta. Theresia aktif mendampingi anak-anak sekolah minggu (ANAK/REMAJA) dan remaja Katolik." },
-{ id: "wr-21", nama: "WR 21 - St. Ignatius Loyola", zona: "Walilah", ketua: "Bpk. Ignatius Kumajas", pengurus: "Sekretaris: Bpk. Valentinus Pangalila | Bendahara: Ibu Skolastika Wenas", kk: 37, jiwa: 138, demografi: "Pria: 67, Wanita: 71, OMK: 26, ANAK/REMAJA: 20", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0121", profil: "Wilayah Rohani St. Ignatius Loyola menghimpun umat di kawasan Walilah dengan semangat pendalaman iman." },
-{ id: "wr-22", nama: "WR 22 - St. Fransiskus Xaverius", zona: "Walilah", ketua: "Bpk. Xaverius Kereh", pengurus: "Sekretaris: Ibu Kornelia Palar | Bendahara: Ibu Yosefina Sumendap", kk: 42, jiwa: 157, demografi: "Pria: 77, Wanita: 80, OMK: 30, ANAK/REMAJA: 23", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0122", profil: "Wilayah Rohani St. Fransiskus Xaverius memiliki semangat misioner dan kunjungan rutin kepada umat yang sakit." },
-{ id: "wr-23", nama: "WR 23 - Sta. Sesilia", zona: "Rurukan", ketua: "Ibu Sesilia Tewuh", pengurus: "Sekretaris: Sdr. Benediktus Tulung | Bendahara: Ibu Margaretha Kapoh", kk: 35, jiwa: 131, demografi: "Pria: 64, Wanita: 67, OMK: 25, ANAK/REMAJA: 19", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0123", profil: "Wilayah Rohani Sta. Sesilia terkenal dengan pelayanan seni musik liturgi, mazmur, dan paduan suara wilayah." },
-{ id: "wr-24", nama: "WR 24 - St. Mikael Malaikat Agung", zona: "Rurukan", ketua: "Bpk. Mikael Rawung", pengurus: "Sekretaris: Bpk. Rafael Taroreh | Bendahara: Ibu Magdalena Kandouw", kk: 39, jiwa: 146, demografi: "Pria: 72, Wanita: 74, OMK: 27, ANAK/REMAJA: 21", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0124", profil: "Wilayah Rohani St. Mikael menjadi benteng persekutuan umat di kawasan perbukitan Rurukan dengan semangat kebersamaan tinggi." }
+{ id: "wr-1", nama: "WR 1 - St. Petrus", zona: "Matani I", ketua: "Bpk. Petrus Wuntu", pengurus: "Sekretaris: Ibu Maria Runtu | Bendahara: Ibu Agnes Polii", kk: 48, jiwa: 176, demografi: "Pria: 86, Wanita: 90, OMK: 34, BIAK: 26", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0101", profil: "Wilayah Rohani St. Petrus meliputi umat di Kelurahan Matani Satu bagian utara. Aktif dalam ibadah sabda mingguan, koor wilayah, dan pelayanan sosial diakonia." },
+{ id: "wr-2", nama: "WR 2 - St. Paulus", zona: "Matani I", ketua: "Bpk. Paulus Lengkong", pengurus: "Sekretaris: Sdri. Clara Wenas | Bendahara: Ibu Martha Sumampouw", kk: 44, jiwa: 162, demografi: "Pria: 79, Wanita: 83, OMK: 31, BIAK: 24", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0102", profil: "Wilayah Rohani St. Paulus berada di sekitar pusat Kelurahan Matani Satu dengan semangat pewartaan dan katekese keluarga." },
+{ id: "wr-3", nama: "WR 3 - St. Yohanes Penginjil", zona: "Matani II", ketua: "Bpk. Yohanes Mongdong", pengurus: "Sekretaris: Ibu Theresia Kowaas | Bendahara: Ibu Lucia Tumbel", kk: 52, jiwa: 194, demografi: "Pria: 95, Wanita: 99, OMK: 40, BIAK: 30", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0103", profil: "Wilayah Rohani St. Yohanes Penginjil dikenal dengan pembinaan kitab suci keluarga dan partisipasi aktif OMK dalam liturgi paroki." },
+{ id: "wr-4", nama: "WR 4 - St. Andreas", zona: "Matani II", ketua: "Bpk. Andreas Pondaag", pengurus: "Sekretaris: Bpk. Stefanus Rorong | Bendahara: Ibu Veronika Lasut", kk: 39, jiwa: 145, demografi: "Pria: 71, Wanita: 74, OMK: 27, BIAK: 21", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0104", profil: "Komunitas umat di Matani Dua bagian selatan yang menjunjung tinggi gotong royong dan devosi kepada Bunda Maria." },
+{ id: "wr-5", nama: "WR 5 - St. Yakobus", zona: "Matani III", ketua: "Bpk. Yakobus Tendean", pengurus: "Sekretaris: Ibu Elisabeth Mandagi | Bendahara: Ibu Christina Wowor", kk: 46, jiwa: 171, demografi: "Pria: 84, Wanita: 87, OMK: 32, BIAK: 25", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0105", profil: "Wilayah Rohani St. Yakobus di Matani Tiga aktif menyelenggarakan doa rosario bergilir dan kunjungan kasih bagi lansia." },
+{ id: "wr-6", nama: "WR 6 - St. Tomas", zona: "Matani III", ketua: "Bpk. Tomas Karundeng", pengurus: "Sekretaris: Sdr. Fransiskus Runtuwene | Bendahara: Ibu Helena Supit", kk: 41, jiwa: 153, demografi: "Pria: 75, Wanita: 78, OMK: 29, BIAK: 22", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0106", profil: "Wilayah Rohani St. Tomas membina keluarga muda Katolik serta mendampingi kegiatan BIAK secara rutin setiap hari Minggu." },
+{ id: "wr-7", nama: "WR 7 - St. Matius", zona: "Kolongan", ketua: "Bpk. Matius Sondakh", pengurus: "Sekretaris: Ibu Bernadeth Palit | Bendahara: Ibu Cecilia Pangemanan", kk: 55, jiwa: 205, demografi: "Pria: 101, Wanita: 104, OMK: 43, BIAK: 31", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0107", profil: "Salah satu wilayah rohani terbesar di Kelurahan Kolongan dengan tradisi paduan suara dan pelayanan lektor yang kuat." },
+{ id: "wr-8", nama: "WR 8 - St. Markus", zona: "Kolongan", ketua: "Bpk. Markus Tumewu", pengurus: "Sekretaris: Bpk. Antonius Waworuntu | Bendahara: Ibu Yuliana Kaunang", kk: 43, jiwa: 159, demografi: "Pria: 78, Wanita: 81, OMK: 30, BIAK: 23", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0108", profil: "Wilayah Rohani St. Markus menghimpun umat di sekitar Kolongan Satu dan aktif dalam solidaritas dana duka serta kesehatan umat." },
+{ id: "wr-9", nama: "WR 9 - St. Lukas", zona: "Kolongan", ketua: "Bpk. Lukas Kalalo", pengurus: "Sekretaris: Ibu Monika Turangan | Bendahara: Ibu Katarina Mamuaja", kk: 49, jiwa: 182, demografi: "Pria: 89, Wanita: 93, OMK: 36, BIAK: 27", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0109", profil: "Wilayah Rohani St. Lukas meneladani semangat pelayanan kasih kepada sesama dan pendampingan katekumen." },
+{ id: "wr-10", nama: "WR 10 - St. Filipus", zona: "Kamasi", ketua: "Bpk. Filipus Rumengan", pengurus: "Sekretaris: Sdri. Anastasia Kojongian | Bendahara: Ibu Rosalia Lontoh", kk: 38, jiwa: 141, demografi: "Pria: 69, Wanita: 72, OMK: 25, BIAK: 20", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0110", profil: "Wilayah Rohani St. Filipus berlokasi di Kelurahan Kamasi dengan semangat persaudaraan lingkungan yang akrab." },
+{ id: "wr-11", nama: "WR 11 - St. Bartolomeus", zona: "Kamasi", ketua: "Bpk. Bartolomeus Sanger", pengurus: "Sekretaris: Ibu Regina Watuseke | Bendahara: Ibu Beatriks Tangkere", kk: 42, jiwa: 156, demografi: "Pria: 76, Wanita: 80, OMK: 28, BIAK: 24", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0111", profil: "Wilayah Rohani St. Bartolomeus aktif dalam kerja bakti kebersihan gereja dan pengembangan koor lingkungan." },
+{ id: "wr-12", nama: "WR 12 - St. Simon", zona: "Kamasi", ketua: "Bpk. Simon Pangerapan", pengurus: "Sekretaris: Bpk. Hendrik Mantiri | Bendahara: Ibu Margareth Roring", kk: 36, jiwa: 134, demografi: "Pria: 65, Wanita: 69, OMK: 24, BIAK: 19", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0112", profil: "Wilayah Rohani St. Simon mengutamakan kerukunan antarumat beragama di wilayah Kamasi bagian timur." },
+{ id: "wr-13", nama: "WR 13 - St. Yudas Tadeus", zona: "Talete I", ketua: "Bpk. Yudas Rampengan", pengurus: "Sekretaris: Ibu Angela Manoppo | Bendahara: Ibu Dorothea Lengkey", kk: 50, jiwa: 188, demografi: "Pria: 92, Wanita: 96, OMK: 38, BIAK: 29", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0113", profil: "Wilayah Rohani St. Yudas Tadeus di Talete Satu memiliki kelompok doa devosi yang rutin berkumpul setiap pekan." },
+{ id: "wr-14", nama: "WR 14 - St. Matias", zona: "Talete I", ketua: "Bpk. Matias Korompis", pengurus: "Sekretaris: Sdr. Mikhael Sumilat | Bendahara: Ibu Sofia Paat", kk: 45, jiwa: 167, demografi: "Pria: 82, Wanita: 85, OMK: 33, BIAK: 25", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0114", profil: "Wilayah Rohani St. Matias berperan aktif mendukung kegiatan kepemudaan OMK dan misdinar paroki." },
+{ id: "wr-15", nama: "WR 15 - St. Stefanus", zona: "Talete II", ketua: "Bpk. Stefanus Senduk", pengurus: "Sekretaris: Ibu Brigita Wuisan | Bendahara: Ibu Paula Kaseger", kk: 47, jiwa: 175, demografi: "Pria: 85, Wanita: 90, OMK: 35, BIAK: 26", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0115", profil: "Wilayah Rohani St. Stefanus berlokasi di Talete Dua dengan pelayanan diakonia aktif bagi keluarga prasejahtera." },
+{ id: "wr-16", nama: "WR 16 - St. Fransiskus Asisi", zona: "Talete II", ketua: "Bpk. Fransiskus Moniaga", pengurus: "Sekretaris: Ibu Klara Rompis | Bendahara: Ibu Josephine Tambuwun", kk: 53, jiwa: 198, demografi: "Pria: 97, Wanita: 101, OMK: 41, BIAK: 30", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0116", profil: "Meneladani St. Fransiskus Asisi, umat WR 16 aktif dalam gerakan peduli lingkungan hidup dan penataan taman gereja." },
+{ id: "wr-17", nama: "WR 17 - St. Antonius Padua", zona: "Paslaten I", ketua: "Bpk. Antonius Pinontoan", pengurus: "Sekretaris: Bpk. Albertus Tilaar | Bendahara: Ibu Natalia Walandouw", kk: 44, jiwa: 164, demografi: "Pria: 80, Wanita: 84, OMK: 31, BIAK: 23", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0117", profil: "Wilayah Rohani St. Antonius Padua di Paslaten Satu dikenal dengan kekompakan dalam perayaan hari raya gerejawi." },
+{ id: "wr-18", nama: "WR 18 - St. Yoseph", zona: "Paslaten I", ketua: "Bpk. Yoseph Ratu", pengurus: "Sekretaris: Ibu Felisitas Rumbajan | Bendahara: Ibu Anna Lumempouw", kk: 51, jiwa: 190, demografi: "Pria: 93, Wanita: 97, OMK: 37, BIAK: 28", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0118", profil: "Wilayah Rohani St. Yoseph menekankan keteladanan hidup berkeluarga dan pembinaan bapak-bapak Katolik." },
+{ id: "wr-19", nama: "WR 19 - Sta. Maria Ratu Rosari", zona: "Paslaten II", ketua: "Ibu Maria Magdalena Pelealu", pengurus: "Sekretaris: Sdri. Gabriella Rotinsulu | Bendahara: Ibu Imelda Kumaat", kk: 48, jiwa: 179, demografi: "Pria: 87, Wanita: 92, OMK: 35, BIAK: 27", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0119", profil: "Wilayah Rohani Sta. Maria Ratu Rosari di Paslaten Dua memiliki tradisi kuat dalam doa rosario dan ziarah rohani." },
+{ id: "wr-20", nama: "WR 20 - Sta. Theresia Kanak-Kanak Yesus", zona: "Paslaten II", ketua: "Ibu Theresia Lumenta", pengurus: "Sekretaris: Ibu Sesilia Mamahit | Bendahara: Ibu Filomena Rondonuwu", kk: 40, jiwa: 149, demografi: "Pria: 73, Wanita: 76, OMK: 28, BIAK: 22", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0120", profil: "Wilayah Rohani Sta. Theresia aktif mendampingi anak-anak sekolah minggu (BIAK) dan remaja Katolik." },
+{ id: "wr-21", nama: "WR 21 - St. Ignatius Loyola", zona: "Walilah", ketua: "Bpk. Ignatius Kumajas", pengurus: "Sekretaris: Bpk. Valentinus Pangalila | Bendahara: Ibu Skolastika Wenas", kk: 37, jiwa: 138, demografi: "Pria: 67, Wanita: 71, OMK: 26, BIAK: 20", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0121", profil: "Wilayah Rohani St. Ignatius Loyola menghimpun umat di kawasan Walilah dengan semangat pendalaman iman." },
+{ id: "wr-22", nama: "WR 22 - St. Fransiskus Xaverius", zona: "Walilah", ketua: "Bpk. Xaverius Kereh", pengurus: "Sekretaris: Ibu Kornelia Palar | Bendahara: Ibu Yosefina Sumendap", kk: 42, jiwa: 157, demografi: "Pria: 77, Wanita: 80, OMK: 30, BIAK: 23", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0122", profil: "Wilayah Rohani St. Fransiskus Xaverius memiliki semangat misioner dan kunjungan rutin kepada umat yang sakit." },
+{ id: "wr-23", nama: "WR 23 - Sta. Sesilia", zona: "Rurukan", ketua: "Ibu Sesilia Tewuh", pengurus: "Sekretaris: Sdr. Benediktus Tulung | Bendahara: Ibu Margaretha Kapoh", kk: 35, jiwa: 131, demografi: "Pria: 64, Wanita: 67, OMK: 25, BIAK: 19", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0123", profil: "Wilayah Rohani Sta. Sesilia terkenal dengan pelayanan seni musik liturgi, mazmur, dan paduan suara wilayah." },
+{ id: "wr-24", nama: "WR 24 - St. Mikael Malaikat Agung", zona: "Rurukan", ketua: "Bpk. Mikael Rawung", pengurus: "Sekretaris: Bpk. Rafael Taroreh | Bendahara: Ibu Magdalena Kandouw", kk: 39, jiwa: 146, demografi: "Pria: 72, Wanita: 74, OMK: 27, BIAK: 21", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0124", profil: "Wilayah Rohani St. Mikael menjadi benteng persekutuan umat di kawasan perbukitan Rurukan dengan semangat kebersamaan tinggi." }
 ];
 return daftarWR;
 }
@@ -2615,7 +2632,7 @@ return daftarWR;
 function buatDataDummy24Kategorial() {
 var daftarKat = [
 { id: "kat-1", nama: "Orang Muda Katolik (OMK)", bidang: "Kategorial Usia & Keluarga", ketua: "Sdr. Kevin Wuntu", pengurus: "Sekretaris: Sdri. Jessica Polii | Pendamping: RD. Luis Bayak, Pr.", anggota: 245, jadwal: "Sabtu, 19.00 WITA | Aula Paroki", profil: "Wadah pembinaan, kreativitas, dan pelayanan kaum muda Katolik berusia 13–35 tahun se-Paroki Roh Kudus Tomohon." },
-{ id: "kat-2", nama: "Bina Iman Anak Katolik (ANAK/REMAJA)", bidang: "Kategorial Usia & Keluarga", ketua: "Ibu Clara Runtuwene", pengurus: "Sekretaris: Sdri. Nadia Lengkong | Koord. Pembina: Ibu Agnes Kowaas", anggota: 310, jadwal: "Minggu, 08.30 WITA | Ruang Katekese", profil: "Pendampingan iman anak-anak usia dini hingga SD melalui sekolah minggu, katekese ceria, dan nyanyian rohani." },
+{ id: "kat-2", nama: "Bina Iman Anak Katolik (BIAK)", bidang: "Kategorial Usia & Keluarga", ketua: "Ibu Clara Runtuwene", pengurus: "Sekretaris: Sdri. Nadia Lengkong | Koord. Pembina: Ibu Agnes Kowaas", anggota: 310, jadwal: "Minggu, 08.30 WITA | Ruang Katekese", profil: "Pendampingan iman anak-anak usia dini hingga SD melalui sekolah minggu, katekese ceria, dan nyanyian rohani." },
 { id: "kat-3", nama: "Serikat Kepausan Anak & Remaja Misioner (SEKAMI)", bidang: "Kategorial Usia & Keluarga", ketua: "Ibu Theresia Mandagi", pengurus: "Sekretaris: Sdri. Febiola Mongdong | Bendahara: Ibu Lucia Supit", anggota: 148, jadwal: "Minggu, 10.30 WITA | Aula Paroki", profil: "Menumbuhkan semangat misioner anak dan remaja dengan semboyan Children Helping Children (2D2K)." },
 { id: "kat-4", nama: "Wanita Katolik Republik Indonesia (WKRI)", bidang: "Sosial & Kemasyarakatan", ketua: "Ibu Martha Sumampouw", pengurus: "Sekretaris: Ibu Veronika Lasut | Bendahara: Ibu Christina Wowor", anggota: 215, jadwal: "Sabtu ke-2, 15.00 WITA | Aula Paroki", profil: "Organisasi kemasyarakatan perempuan Katolik yang bergerak dalam pemberdayaan perempuan, pendidikan keluarga, dan bakti sosial." },
 { id: "kat-5", nama: "Pria Katolik Paroki", bidang: "Kategorial Usia & Keluarga", ketua: "Bpk. Stefanus Rorong", pengurus: "Sekretaris: Bpk. Antonius Waworuntu | Bendahara: Bpk. Hendrik Mantiri", anggota: 185, jadwal: "Jumat ke-3, 19.00 WITA | Aula Paroki", profil: "Persekutuan kaum bapak Katolik dalam mendukung kehidupan menggereja, ketahanan keluarga, dan karya sosial paroki." },
