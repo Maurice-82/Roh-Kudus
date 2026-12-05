@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:09:55.210Z",
+  "updatedAt": "2026-12-05T13:11:54.741Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -506,14 +506,14 @@
       "profil": "Wadah kaderisasi intelektual, kepemimpinan, dan pengabdian sosial mahasiswa Katolik yang berdomisili di Kota Tomohon."
     },
     {
-      "id": "kat-24",
-      "nama": "Tim Sosial Ekonomi & Pengembangan Paroki (PSE)",
-      "bidang": "Sosial & Kemasyarakatan",
-      "ketua": "Bpk. Fransiskus Moniaga",
-      "pengurus": "Sekretaris: Ibu Magdalena Kandouw | Logistik: Bpk. Mikael Rawung",
-      "anggota": 32,
-      "jadwal": "Sabtu ke-4, 10.00 WITA | Sekretariat",
-      "profil": "Mengkoordinasikan aksi puasa pembangunan (APP), bantuan bencana alam, beasiswa pendidikan, dan ketahanan pangan umat."
+      "id": "kat-12",
+      "nama": "Kaum Ibu Katolik (KIK) Paroki",
+      "bidang": "Kategorial Usia & Keluarga",
+      "ketua": "Ibu. Jeane Wowor",
+      "pengurus": "-",
+      "anggota": 30,
+      "jadwal": "-",
+      "profil": "-"
     }
   ]
 }
