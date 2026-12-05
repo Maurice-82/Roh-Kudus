@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:14:14.377Z",
+  "updatedAt": "2026-12-05T13:15:22.770Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -532,6 +532,36 @@
       "ketua": "Ibu Feibe Wangkay",
       "pengurus": "-",
       "anggota": 20,
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "kat-15",
+      "nama": "WKRI Ranting Sta. Skolastika",
+      "bidang": "Sosial & Kemasyarakatan",
+      "ketua": "-",
+      "pengurus": "-",
+      "anggota": 0,
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "kat-16",
+      "nama": "WKRI Ranting Sta. Agatha",
+      "bidang": "Sosial & Kemasyarakatan",
+      "ketua": "-",
+      "pengurus": "-",
+      "anggota": 0,
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "kat-17",
+      "nama": "WKRI Ranting Sta. Elisabeth",
+      "bidang": "Sosial & Kemasyarakatan",
+      "ketua": "-",
+      "pengurus": "-",
+      "anggota": 0,
       "jadwal": "-",
       "profil": "-"
     }
