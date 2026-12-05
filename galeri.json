@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:06:51.466Z",
+  "updatedAt": "2026-12-05T13:07:52.071Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -437,23 +437,13 @@
     },
     {
       "id": "kat-6",
-      "nama": "Legio Maria - Presidium Ratu Para Rasul",
+      "nama": "Legio Maria",
       "bidang": "Kerasulan & Doa",
       "ketua": "Ibu Maria Runtu",
       "pengurus": "Wakil: Ibu Elisabeth Tendean | Sekretaris: Ibu Helena Karundeng",
       "anggota": 42,
       "jadwal": "Selasa, 16.00 WITA | Ruang Doa",
       "profil": "Kerasulan awam di bawah panji Bunda Maria yang melaksanakan kunjungan rumah tangga, kunjungan orang sakit, dan doa rosario."
-    },
-    {
-      "id": "kat-7",
-      "nama": "Legio Maria - Presidium Bintang Timur",
-      "bidang": "Kerasulan & Doa",
-      "ketua": "Ibu Bernadeth Palit",
-      "pengurus": "Wakil: Ibu Cecilia Pangemanan | Sekretaris: Ibu Monika Kalalo",
-      "anggota": 38,
-      "jadwal": "Kamis, 16.00 WITA | Ruang Doa",
-      "profil": "Presidium Legio Maria yang berfokus pada pendampingan katekumen, doa penghiburan bagi keluarga berduka, dan devosi Maria."
     },
     {
       "id": "kat-8",
@@ -464,36 +454,6 @@
       "anggota": 76,
       "jadwal": "Sabtu, 15.30 WITA | Gereja Pusat",
       "profil": "Pelayan altar yang mendampingi imam dalam setiap Perayaan Ekaristi harian, mingguan, maupun hari raya besar."
-    },
-    {
-      "id": "kat-9",
-      "nama": "Paguyuban Lektor & Pemazmur Paroki",
-      "bidang": "Liturgi & Peribadatan",
-      "ketua": "Ibu Angela Manoppo",
-      "pengurus": "Sekretaris: Sdri. Anastasia Rumengan | Pelatih: Bpk. Matius Sondakh",
-      "anggota": 64,
-      "jadwal": "Jumat, 18.30 WITA | Gereja Pusat",
-      "profil": "Kelompok pelayan Sabda Tuhan yang bertugas membacakan bacaan Kitab Suci dan menyanyikan Mazmur Tanggapan dalam liturgi."
-    },
-    {
-      "id": "kat-10",
-      "nama": "Paduan Suara Utama Paroki (Koor Roh Kudus)",
-      "bidang": "Liturgi & Peribadatan",
-      "ketua": "Bpk. Benediktus Tulung",
-      "pengurus": "Dirigen: Ibu Sesilia Tewuh | Organis: Sdr. Rafael Taroreh",
-      "anggota": 58,
-      "jadwal": "Rabu & Jumat, 19.00 WITA | Balkon Gereja",
-      "profil": "Paduan suara resmi paroki yang melayani Perayaan Ekaristi hari raya besar, tahbisan, serta festival musik gerejani."
-    },
-    {
-      "id": "kat-11",
-      "nama": "Persekutuan Doa Pembaharuan Karismatik Katolik (PDPKK)",
-      "bidang": "Kerasulan & Doa",
-      "ketua": "Bpk. Yudas Rampengan",
-      "pengurus": "Sekretaris: Ibu Dorothea Lengkey | Bendahara: Ibu Sofia Korompis",
-      "anggota": 95,
-      "jadwal": "Rabu, 18.30 WITA | Aula Paroki",
-      "profil": "Komunitas pujian, penyembahan, dan pendalaman karunia-karunia Roh Kudus bagi pembaruan hidup iman umat."
     },
     {
       "id": "kat-12",
@@ -514,26 +474,6 @@
       "anggota": 88,
       "jadwal": "Setiap Hari Pukul 15.00 WITA | Kapel",
       "profil": "Devosan Kerahiman Ilahi yang tekun mendaraskan Koronka pukul 15.00 WITA serta melayani doa bagi orang sakit dan sakratul maut."
-    },
-    {
-      "id": "kat-14",
-      "nama": "Marriage Encounter (ME) Distrik Tomohon",
-      "bidang": "Kategorial Usia & Keluarga",
-      "ketua": "Pasutri Bpk. Markus & Ibu Yuliana",
-      "pengurus": "Sekretaris: Pasutri Bpk. Lukas & Ibu Katarina",
-      "anggota": 68,
-      "jadwal": "Minggu ke-2, 16.00 WITA | Rumah Anggota",
-      "profil": "Gerakan pembaruan relasi suami-istri Katolik untuk membangun keluarga Kristiani yang harmonis dan penuh dialog kasih."
-    },
-    {
-      "id": "kat-15",
-      "nama": "Kursus Evangelisasi Pribadi (KEP)",
-      "bidang": "Kerasulan & Doa",
-      "ketua": "Bpk. Ignatius Kumajas",
-      "pengurus": "Sekretaris: Ibu Skolastika Wenas | Bendahara: Ibu Kornelia Palar",
-      "anggota": 112,
-      "jadwal": "Senin, 18.30 WITA | Ruang Katekese",
-      "profil": "Wadah pembinaan kader pewarta awam agar mampu membagikan pengalaman iman dan Kabar Gembira dalam hidup sehari-hari."
     },
     {
       "id": "kat-16",
