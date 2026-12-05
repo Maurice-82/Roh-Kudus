@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T01:31:41.484Z",
+  "updatedAt": "2026-12-05T01:32:53.202Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -117,18 +117,6 @@
     }
   ],
   "wilayahRohani": [
-    {
-      "id": "wr-2",
-      "nama": "WR 2 - St. Paulus",
-      "zona": "Matani I",
-      "ketua": "Bpk. Paulus Lengkong",
-      "pengurus": "Sekretaris: Sdri. Clara Wenas | Bendahara: Ibu Martha Sumampouw",
-      "kk": 44,
-      "jiwa": 162,
-      "demografi": "Pria: 79, Wanita: 83, OMK: 31, BIAK: 24",
-      "jadwal": "Selasa, 18.30 WITA | WA: 0812-4401-0102",
-      "profil": "Wilayah Rohani St. Paulus berada di sekitar pusat Kelurahan Matani Satu dengan semangat pewartaan dan katekese keluarga."
-    },
     {
       "id": "wr-3",
       "nama": "WR 3 - St. Yohanes Penginjil",
