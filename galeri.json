@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:07:52.071Z",
+  "updatedAt": "2026-12-05T13:08:55.140Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -476,44 +476,14 @@
       "profil": "Devosan Kerahiman Ilahi yang tekun mendaraskan Koronka pukul 15.00 WITA serta melayani doa bagi orang sakit dan sakratul maut."
     },
     {
-      "id": "kat-16",
-      "nama": "Prodiakon Paroki (Pelayan Komuni Tak Biasa)",
-      "bidang": "Liturgi & Peribadatan",
-      "ketua": "Bpk. Petrus Wuntu",
-      "pengurus": "Sekretaris: Bpk. Yohanes Mongdong | Pendamping: RD. Bonifasius Boro",
-      "anggota": 48,
-      "jadwal": "Sabtu ke-1, 16.00 WITA | Pastoran",
-      "profil": "Awam terlatih yang membantu Imam membagikan Komuni Kudus saat Misa dan mengantarkan Komuni kepada umat lansia/sakit."
-    },
-    {
-      "id": "kat-17",
-      "nama": "Tim Dekorasi Altar & Tata Bunga Gereja",
-      "bidang": "Liturgi & Peribadatan",
-      "ketua": "Ibu Rosalia Lontoh",
-      "pengurus": "Sekretaris: Ibu Regina Watuseke | Anggota Inti: Ibu Beatriks Sanger",
-      "anggota": 28,
-      "jadwal": "Sabtu Pagi, 08.00 WITA | Gereja Pusat",
-      "profil": "Pelayan keindahan rumah Tuhan yang menata rangkaian bunga khas Tomohon serta dekorasi liturgi sesuai masa gerejawi."
-    },
-    {
       "id": "kat-18",
-      "nama": "Paguyuban Lanjut Usia (Adiyuswa) Simeon-Hanna",
+      "nama": "Paguyuban Lanjut Usia (LANSIA)",
       "bidang": "Kategorial Usia & Keluarga",
       "ketua": "Bpk. Tomas Karundeng",
       "pengurus": "Sekretaris: Ibu Margareth Roring | Bendahara: Ibu Josephine Tambuwun",
       "anggota": 132,
       "jadwal": "Jumat Pertama, 09.00 WITA | Aula Paroki",
       "profil": "Komunitas kebersamaan, senam sehat, pemeriksaan kesehatan berkala, dan rekoleksi rohani bagi umat lanjut usia."
-    },
-    {
-      "id": "kat-19",
-      "nama": "Kelompok Kematian & Solidaritas Duka (Rukun Duka)",
-      "bidang": "Sosial & Kemasyarakatan",
-      "ketua": "Bpk. Andreas Pondaag",
-      "pengurus": "Sekretaris: Bpk. Simon Pangerapan | Bendahara: Ibu Klara Rompis",
-      "anggota": 420,
-      "jadwal": "Siaga 24 Jam | Sekretariat Paroki",
-      "profil": "Pelayanan solidaritas penghiburan, pengurusan administrasi pemakaman, dan santunan duka bagi seluruh keluarga umat paroki."
     },
     {
       "id": "kat-20",
@@ -524,26 +494,6 @@
       "anggota": 24,
       "jadwal": "Minggu, 08.00 WITA | Ruang Kontrol",
       "profil": "Mengelola siaran langsung (live streaming) Misa, dokumentasi fotografi, desain warta paroki, dan pengelolaan website resmi."
-    },
-    {
-      "id": "kat-21",
-      "nama": "Koperasi Kredit (Credit Union) Paroki",
-      "bidang": "Sosial & Kemasyarakatan",
-      "ketua": "Bpk. Paulus Lengkong",
-      "pengurus": "Sekretaris: Ibu Maria Pelealu | Bendahara: Ibu Filomena Rondonuwu",
-      "anggota": 340,
-      "jadwal": "Senin–Sabtu, 09.00–14.00 WITA | Kantor CU",
-      "profil": "Gerakan pemberdayaan ekonomi kerakyatan berbasis solidaritas untuk meningkatkan kesejahteraan keluarga umat Katolik."
-    },
-    {
-      "id": "kat-22",
-      "nama": "Kelompok Katekis & Pembina Iman",
-      "bidang": "Kerasulan & Doa",
-      "ketua": "Bpk. Yakobus Tendean",
-      "pengurus": "Sekretaris: Ibu Theresia Lumenta | Koord. Baptis: Ibu Sesilia Mamahit",
-      "anggota": 36,
-      "jadwal": "Minggu, 10.00 WITA | Ruang Katekese",
-      "profil": "Tenaga pengajar katekumenat calon baptis, persiapan Komuni Pertama, Krisma, serta pendampingan calon pengantin."
     },
     {
       "id": "kat-23",
