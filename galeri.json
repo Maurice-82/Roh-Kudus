@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T04:47:58.388Z",
+  "updatedAt": "2026-12-05T01:31:41.484Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -114,6 +114,526 @@
       "src": "gallery/3.jpeg",
       "judul": "Dokumentasi Pleno Proker dan Budgeting Tingkat Kevikepan Tomohon",
       "keterangan": "Pleno Proker dan Budgeting Tingkat Kevikepan Tomohon"
+    }
+  ],
+  "wilayahRohani": [
+    {
+      "id": "wr-2",
+      "nama": "WR 2 - St. Paulus",
+      "zona": "Matani I",
+      "ketua": "Bpk. Paulus Lengkong",
+      "pengurus": "Sekretaris: Sdri. Clara Wenas | Bendahara: Ibu Martha Sumampouw",
+      "kk": 44,
+      "jiwa": 162,
+      "demografi": "Pria: 79, Wanita: 83, OMK: 31, BIAK: 24",
+      "jadwal": "Selasa, 18.30 WITA | WA: 0812-4401-0102",
+      "profil": "Wilayah Rohani St. Paulus berada di sekitar pusat Kelurahan Matani Satu dengan semangat pewartaan dan katekese keluarga."
+    },
+    {
+      "id": "wr-3",
+      "nama": "WR 3 - St. Yohanes Penginjil",
+      "zona": "Matani II",
+      "ketua": "Bpk. Yohanes Mongdong",
+      "pengurus": "Sekretaris: Ibu Theresia Kowaas | Bendahara: Ibu Lucia Tumbel",
+      "kk": 52,
+      "jiwa": 194,
+      "demografi": "Pria: 95, Wanita: 99, OMK: 40, BIAK: 30",
+      "jadwal": "Kamis, 18.30 WITA | WA: 0812-4401-0103",
+      "profil": "Wilayah Rohani St. Yohanes Penginjil dikenal dengan pembinaan kitab suci keluarga dan partisipasi aktif OMK dalam liturgi paroki."
+    },
+    {
+      "id": "wr-4",
+      "nama": "WR 4 - St. Andreas",
+      "zona": "Matani II",
+      "ketua": "Bpk. Andreas Pondaag",
+      "pengurus": "Sekretaris: Bpk. Stefanus Rorong | Bendahara: Ibu Veronika Lasut",
+      "kk": 39,
+      "jiwa": 145,
+      "demografi": "Pria: 71, Wanita: 74, OMK: 27, BIAK: 21",
+      "jadwal": "Selasa, 18.30 WITA | WA: 0812-4401-0104",
+      "profil": "Komunitas umat di Matani Dua bagian selatan yang menjunjung tinggi gotong royong dan devosi kepada Bunda Maria."
+    },
+    {
+      "id": "wr-5",
+      "nama": "WR 5 - St. Yakobus",
+      "zona": "Matani III",
+      "ketua": "Bpk. Yakobus Tendean",
+      "pengurus": "Sekretaris: Ibu Elisabeth Mandagi | Bendahara: Ibu Christina Wowor",
+      "kk": 46,
+      "jiwa": 171,
+      "demografi": "Pria: 84, Wanita: 87, OMK: 32, BIAK: 25",
+      "jadwal": "Kamis, 18.30 WITA | WA: 0812-4401-0105",
+      "profil": "Wilayah Rohani St. Yakobus di Matani Tiga aktif menyelenggarakan doa rosario bergilir dan kunjungan kasih bagi lansia."
+    },
+    {
+      "id": "wr-6",
+      "nama": "WR 6 - St. Tomas",
+      "zona": "Matani III",
+      "ketua": "Bpk. Tomas Karundeng",
+      "pengurus": "Sekretaris: Sdr. Fransiskus Runtuwene | Bendahara: Ibu Helena Supit",
+      "kk": 41,
+      "jiwa": 153,
+      "demografi": "Pria: 75, Wanita: 78, OMK: 29, BIAK: 22",
+      "jadwal": "Selasa, 18.30 WITA | WA: 0812-4401-0106",
+      "profil": "Wilayah Rohani St. Tomas membina keluarga muda Katolik serta mendampingi kegiatan BIAK secara rutin setiap hari Minggu."
+    },
+    {
+      "id": "wr-7",
+      "nama": "WR 7 - St. Matius",
+      "zona": "Kolongan",
+      "ketua": "Bpk. Matius Sondakh",
+      "pengurus": "Sekretaris: Ibu Bernadeth Palit | Bendahara: Ibu Cecilia Pangemanan",
+      "kk": 55,
+      "jiwa": 205,
+      "demografi": "Pria: 101, Wanita: 104, OMK: 43, BIAK: 31",
+      "jadwal": "Kamis, 18.30 WITA | WA: 0812-4401-0107",
+      "profil": "Salah satu wilayah rohani terbesar di Kelurahan Kolongan dengan tradisi paduan suara dan pelayanan lektor yang kuat."
+    },
+    {
+      "id": "wr-8",
+      "nama": "WR 8 - St. Markus",
+      "zona": "Kolongan",
+      "ketua": "Bpk. Markus Tumewu",
+      "pengurus": "Sekretaris: Bpk. Antonius Waworuntu | Bendahara: Ibu Yuliana Kaunang",
+      "kk": 43,
+      "jiwa": 159,
+      "demografi": "Pria: 78, Wanita: 81, OMK: 30, BIAK: 23",
+      "jadwal": "Selasa, 18.30 WITA | WA: 0812-4401-0108",
+      "profil": "Wilayah Rohani St. Markus menghimpun umat di sekitar Kolongan Satu dan aktif dalam solidaritas dana duka serta kesehatan umat."
+    },
+    {
+      "id": "wr-9",
+      "nama": "WR 9 - St. Lukas",
+      "zona": "Kolongan",
+      "ketua": "Bpk. Lukas Kalalo",
+      "pengurus": "Sekretaris: Ibu Monika Turangan | Bendahara: Ibu Katarina Mamuaja",
+      "kk": 49,
+      "jiwa": 182,
+      "demografi": "Pria: 89, Wanita: 93, OMK: 36, BIAK: 27",
+      "jadwal": "Kamis, 18.30 WITA | WA: 0812-4401-0109",
+      "profil": "Wilayah Rohani St. Lukas meneladani semangat pelayanan kasih kepada sesama dan pendampingan katekumen."
+    },
+    {
+      "id": "wr-10",
+      "nama": "WR 10 - St. Filipus",
+      "zona": "Kamasi",
+      "ketua": "Bpk. Filipus Rumengan",
+      "pengurus": "Sekretaris: Sdri. Anastasia Kojongian | Bendahara: Ibu Rosalia Lontoh",
+      "kk": 38,
+      "jiwa": 141,
+      "demografi": "Pria: 69, Wanita: 72, OMK: 25, BIAK: 20",
+      "jadwal": "Selasa, 18.30 WITA | WA: 0812-4401-0110",
+      "profil": "Wilayah Rohani St. Filipus berlokasi di Kelurahan Kamasi dengan semangat persaudaraan lingkungan yang akrab."
+    },
+    {
+      "id": "wr-11",
+      "nama": "WR 11 - St. Bartolomeus",
+      "zona": "Kamasi",
+      "ketua": "Bpk. Bartolomeus Sanger",
+      "pengurus": "Sekretaris: Ibu Regina Watuseke | Bendahara: Ibu Beatriks Tangkere",
+      "kk": 42,
+      "jiwa": 156,
+      "demografi": "Pria: 76, Wanita: 80, OMK: 28, BIAK: 24",
+      "jadwal": "Kamis, 18.30 WITA | WA: 0812-4401-0111",
+      "profil": "Wilayah Rohani St. Bartolomeus aktif dalam kerja bakti kebersihan gereja dan pengembangan koor lingkungan."
+    },
+    {
+      "id": "wr-12",
+      "nama": "WR 12 - St. Simon",
+      "zona": "Kamasi",
+      "ketua": "Bpk. Simon Pangerapan",
+      "pengurus": "Sekretaris: Bpk. Hendrik Mantiri | Bendahara: Ibu Margareth Roring",
+      "kk": 36,
+      "jiwa": 134,
+      "demografi": "Pria: 65, Wanita: 69, OMK: 24, BIAK: 19",
+      "jadwal": "Selasa, 18.30 WITA | WA: 0812-4401-0112",
+      "profil": "Wilayah Rohani St. Simon mengutamakan kerukunan antarumat beragama di wilayah Kamasi bagian timur."
+    },
+    {
+      "id": "wr-13",
+      "nama": "WR 13 - St. Yudas Tadeus",
+      "zona": "Talete I",
+      "ketua": "Bpk. Yudas Rampengan",
+      "pengurus": "Sekretaris: Ibu Angela Manoppo | Bendahara: Ibu Dorothea Lengkey",
+      "kk": 50,
+      "jiwa": 188,
+      "demografi": "Pria: 92, Wanita: 96, OMK: 38, BIAK: 29",
+      "jadwal": "Kamis, 18.30 WITA | WA: 0812-4401-0113",
+      "profil": "Wilayah Rohani St. Yudas Tadeus di Talete Satu memiliki kelompok doa devosi yang rutin berkumpul setiap pekan."
+    },
+    {
+      "id": "wr-14",
+      "nama": "WR 14 - St. Matias",
+      "zona": "Talete I",
+      "ketua": "Bpk. Matias Korompis",
+      "pengurus": "Sekretaris: Sdr. Mikhael Sumilat | Bendahara: Ibu Sofia Paat",
+      "kk": 45,
+      "jiwa": 167,
+      "demografi": "Pria: 82, Wanita: 85, OMK: 33, BIAK: 25",
+      "jadwal": "Selasa, 18.30 WITA | WA: 0812-4401-0114",
+      "profil": "Wilayah Rohani St. Matias berperan aktif mendukung kegiatan kepemudaan OMK dan misdinar paroki."
+    },
+    {
+      "id": "wr-15",
+      "nama": "WR 15 - St. Stefanus",
+      "zona": "Talete II",
+      "ketua": "Bpk. Stefanus Senduk",
+      "pengurus": "Sekretaris: Ibu Brigita Wuisan | Bendahara: Ibu Paula Kaseger",
+      "kk": 47,
+      "jiwa": 175,
+      "demografi": "Pria: 85, Wanita: 90, OMK: 35, BIAK: 26",
+      "jadwal": "Kamis, 18.30 WITA | WA: 0812-4401-0115",
+      "profil": "Wilayah Rohani St. Stefanus berlokasi di Talete Dua dengan pelayanan diakonia aktif bagi keluarga prasejahtera."
+    },
+    {
+      "id": "wr-16",
+      "nama": "WR 16 - St. Fransiskus Asisi",
+      "zona": "Talete II",
+      "ketua": "Bpk. Fransiskus Moniaga",
+      "pengurus": "Sekretaris: Ibu Klara Rompis | Bendahara: Ibu Josephine Tambuwun",
+      "kk": 53,
+      "jiwa": 198,
+      "demografi": "Pria: 97, Wanita: 101, OMK: 41, BIAK: 30",
+      "jadwal": "Selasa, 18.30 WITA | WA: 0812-4401-0116",
+      "profil": "Meneladani St. Fransiskus Asisi, umat WR 16 aktif dalam gerakan peduli lingkungan hidup dan penataan taman gereja."
+    },
+    {
+      "id": "wr-17",
+      "nama": "WR 17 - St. Antonius Padua",
+      "zona": "Paslaten I",
+      "ketua": "Bpk. Antonius Pinontoan",
+      "pengurus": "Sekretaris: Bpk. Albertus Tilaar | Bendahara: Ibu Natalia Walandouw",
+      "kk": 44,
+      "jiwa": 164,
+      "demografi": "Pria: 80, Wanita: 84, OMK: 31, BIAK: 23",
+      "jadwal": "Kamis, 18.30 WITA | WA: 0812-4401-0117",
+      "profil": "Wilayah Rohani St. Antonius Padua di Paslaten Satu dikenal dengan kekompakan dalam perayaan hari raya gerejawi."
+    },
+    {
+      "id": "wr-18",
+      "nama": "WR 18 - St. Yoseph",
+      "zona": "Paslaten I",
+      "ketua": "Bpk. Yoseph Ratu",
+      "pengurus": "Sekretaris: Ibu Felisitas Rumbajan | Bendahara: Ibu Anna Lumempouw",
+      "kk": 51,
+      "jiwa": 190,
+      "demografi": "Pria: 93, Wanita: 97, OMK: 37, BIAK: 28",
+      "jadwal": "Selasa, 18.30 WITA | WA: 0812-4401-0118",
+      "profil": "Wilayah Rohani St. Yoseph menekankan keteladanan hidup berkeluarga dan pembinaan bapak-bapak Katolik."
+    },
+    {
+      "id": "wr-19",
+      "nama": "WR 19 - Sta. Maria Ratu Rosari",
+      "zona": "Paslaten II",
+      "ketua": "Ibu Maria Magdalena Pelealu",
+      "pengurus": "Sekretaris: Sdri. Gabriella Rotinsulu | Bendahara: Ibu Imelda Kumaat",
+      "kk": 48,
+      "jiwa": 179,
+      "demografi": "Pria: 87, Wanita: 92, OMK: 35, BIAK: 27",
+      "jadwal": "Kamis, 18.30 WITA | WA: 0812-4401-0119",
+      "profil": "Wilayah Rohani Sta. Maria Ratu Rosari di Paslaten Dua memiliki tradisi kuat dalam doa rosario dan ziarah rohani."
+    },
+    {
+      "id": "wr-20",
+      "nama": "WR 20 - Sta. Theresia Kanak-Kanak Yesus",
+      "zona": "Paslaten II",
+      "ketua": "Ibu Theresia Lumenta",
+      "pengurus": "Sekretaris: Ibu Sesilia Mamahit | Bendahara: Ibu Filomena Rondonuwu",
+      "kk": 40,
+      "jiwa": 149,
+      "demografi": "Pria: 73, Wanita: 76, OMK: 28, BIAK: 22",
+      "jadwal": "Selasa, 18.30 WITA | WA: 0812-4401-0120",
+      "profil": "Wilayah Rohani Sta. Theresia aktif mendampingi anak-anak sekolah minggu (BIAK) dan remaja Katolik."
+    },
+    {
+      "id": "wr-21",
+      "nama": "WR 21 - St. Ignatius Loyola",
+      "zona": "Walilah",
+      "ketua": "Bpk. Ignatius Kumajas",
+      "pengurus": "Sekretaris: Bpk. Valentinus Pangalila | Bendahara: Ibu Skolastika Wenas",
+      "kk": 37,
+      "jiwa": 138,
+      "demografi": "Pria: 67, Wanita: 71, OMK: 26, BIAK: 20",
+      "jadwal": "Kamis, 18.30 WITA | WA: 0812-4401-0121",
+      "profil": "Wilayah Rohani St. Ignatius Loyola menghimpun umat di kawasan Walilah dengan semangat pendalaman iman."
+    },
+    {
+      "id": "wr-22",
+      "nama": "WR 22 - St. Fransiskus Xaverius",
+      "zona": "Walilah",
+      "ketua": "Bpk. Xaverius Kereh",
+      "pengurus": "Sekretaris: Ibu Kornelia Palar | Bendahara: Ibu Yosefina Sumendap",
+      "kk": 42,
+      "jiwa": 157,
+      "demografi": "Pria: 77, Wanita: 80, OMK: 30, BIAK: 23",
+      "jadwal": "Selasa, 18.30 WITA | WA: 0812-4401-0122",
+      "profil": "Wilayah Rohani St. Fransiskus Xaverius memiliki semangat misioner dan kunjungan rutin kepada umat yang sakit."
+    },
+    {
+      "id": "wr-23",
+      "nama": "WR 23 - Sta. Sesilia",
+      "zona": "Rurukan",
+      "ketua": "Ibu Sesilia Tewuh",
+      "pengurus": "Sekretaris: Sdr. Benediktus Tulung | Bendahara: Ibu Margaretha Kapoh",
+      "kk": 35,
+      "jiwa": 131,
+      "demografi": "Pria: 64, Wanita: 67, OMK: 25, BIAK: 19",
+      "jadwal": "Kamis, 18.30 WITA | WA: 0812-4401-0123",
+      "profil": "Wilayah Rohani Sta. Sesilia terkenal dengan pelayanan seni musik liturgi, mazmur, dan paduan suara wilayah."
+    },
+    {
+      "id": "wr-24",
+      "nama": "WR 24 - St. Mikael Malaikat Agung",
+      "zona": "Rurukan",
+      "ketua": "Bpk. Mikael Rawung",
+      "pengurus": "Sekretaris: Bpk. Rafael Taroreh | Bendahara: Ibu Magdalena Kandouw",
+      "kk": 39,
+      "jiwa": 146,
+      "demografi": "Pria: 72, Wanita: 74, OMK: 27, BIAK: 21",
+      "jadwal": "Selasa, 18.30 WITA | WA: 0812-4401-0124",
+      "profil": "Wilayah Rohani St. Mikael menjadi benteng persekutuan umat di kawasan perbukitan Rurukan dengan semangat kebersamaan tinggi."
+    }
+  ],
+  "kategorial": [
+    {
+      "id": "kat-1",
+      "nama": "Orang Muda Katolik (OMK)",
+      "bidang": "Kategorial Usia & Keluarga",
+      "ketua": "Sdr. Kevin Wuntu",
+      "pengurus": "Sekretaris: Sdri. Jessica Polii | Pendamping: RD. Luis Bayak, Pr.",
+      "anggota": 245,
+      "jadwal": "Sabtu, 19.00 WITA | Aula Paroki",
+      "profil": "Wadah pembinaan, kreativitas, dan pelayanan kaum muda Katolik berusia 13–35 tahun se-Paroki Roh Kudus Tomohon."
+    },
+    {
+      "id": "kat-2",
+      "nama": "Bina Iman Anak Katolik (BIAK)",
+      "bidang": "Kategorial Usia & Keluarga",
+      "ketua": "Ibu Clara Runtuwene",
+      "pengurus": "Sekretaris: Sdri. Nadia Lengkong | Koord. Pembina: Ibu Agnes Kowaas",
+      "anggota": 310,
+      "jadwal": "Minggu, 08.30 WITA | Ruang Katekese",
+      "profil": "Pendampingan iman anak-anak usia dini hingga SD melalui sekolah minggu, katekese ceria, dan nyanyian rohani."
+    },
+    {
+      "id": "kat-3",
+      "nama": "Serikat Kepausan Anak & Remaja Misioner (SEKAMI)",
+      "bidang": "Kategorial Usia & Keluarga",
+      "ketua": "Ibu Theresia Mandagi",
+      "pengurus": "Sekretaris: Sdri. Febiola Mongdong | Bendahara: Ibu Lucia Supit",
+      "anggota": 148,
+      "jadwal": "Minggu, 10.30 WITA | Aula Paroki",
+      "profil": "Menumbuhkan semangat misioner anak dan remaja dengan semboyan Children Helping Children (2D2K)."
+    },
+    {
+      "id": "kat-4",
+      "nama": "Wanita Katolik Republik Indonesia (WKRI)",
+      "bidang": "Sosial & Kemasyarakatan",
+      "ketua": "Ibu Martha Sumampouw",
+      "pengurus": "Sekretaris: Ibu Veronika Lasut | Bendahara: Ibu Christina Wowor",
+      "anggota": 215,
+      "jadwal": "Sabtu ke-2, 15.00 WITA | Aula Paroki",
+      "profil": "Organisasi kemasyarakatan perempuan Katolik yang bergerak dalam pemberdayaan perempuan, pendidikan keluarga, dan bakti sosial."
+    },
+    {
+      "id": "kat-5",
+      "nama": "Pria Katolik Paroki",
+      "bidang": "Kategorial Usia & Keluarga",
+      "ketua": "Bpk. Stefanus Rorong",
+      "pengurus": "Sekretaris: Bpk. Antonius Waworuntu | Bendahara: Bpk. Hendrik Mantiri",
+      "anggota": 185,
+      "jadwal": "Jumat ke-3, 19.00 WITA | Aula Paroki",
+      "profil": "Persekutuan kaum bapak Katolik dalam mendukung kehidupan menggereja, ketahanan keluarga, dan karya sosial paroki."
+    },
+    {
+      "id": "kat-6",
+      "nama": "Legio Maria - Presidium Ratu Para Rasul",
+      "bidang": "Kerasulan & Doa",
+      "ketua": "Ibu Maria Runtu",
+      "pengurus": "Wakil: Ibu Elisabeth Tendean | Sekretaris: Ibu Helena Karundeng",
+      "anggota": 42,
+      "jadwal": "Selasa, 16.00 WITA | Ruang Doa",
+      "profil": "Kerasulan awam di bawah panji Bunda Maria yang melaksanakan kunjungan rumah tangga, kunjungan orang sakit, dan doa rosario."
+    },
+    {
+      "id": "kat-7",
+      "nama": "Legio Maria - Presidium Bintang Timur",
+      "bidang": "Kerasulan & Doa",
+      "ketua": "Ibu Bernadeth Palit",
+      "pengurus": "Wakil: Ibu Cecilia Pangemanan | Sekretaris: Ibu Monika Kalalo",
+      "anggota": 38,
+      "jadwal": "Kamis, 16.00 WITA | Ruang Doa",
+      "profil": "Presidium Legio Maria yang berfokus pada pendampingan katekumen, doa penghiburan bagi keluarga berduka, dan devosi Maria."
+    },
+    {
+      "id": "kat-8",
+      "nama": "Putra-Putri Altar (Misdinar)",
+      "bidang": "Liturgi & Peribadatan",
+      "ketua": "Sdr. Mikhael Sumilat",
+      "pengurus": "Sekretaris: Sdri. Brigita Wuisan | Pembina: Fr. Yoseph",
+      "anggota": 76,
+      "jadwal": "Sabtu, 15.30 WITA | Gereja Pusat",
+      "profil": "Pelayan altar yang mendampingi imam dalam setiap Perayaan Ekaristi harian, mingguan, maupun hari raya besar."
+    },
+    {
+      "id": "kat-9",
+      "nama": "Paguyuban Lektor & Pemazmur Paroki",
+      "bidang": "Liturgi & Peribadatan",
+      "ketua": "Ibu Angela Manoppo",
+      "pengurus": "Sekretaris: Sdri. Anastasia Rumengan | Pelatih: Bpk. Matius Sondakh",
+      "anggota": 64,
+      "jadwal": "Jumat, 18.30 WITA | Gereja Pusat",
+      "profil": "Kelompok pelayan Sabda Tuhan yang bertugas membacakan bacaan Kitab Suci dan menyanyikan Mazmur Tanggapan dalam liturgi."
+    },
+    {
+      "id": "kat-10",
+      "nama": "Paduan Suara Utama Paroki (Koor Roh Kudus)",
+      "bidang": "Liturgi & Peribadatan",
+      "ketua": "Bpk. Benediktus Tulung",
+      "pengurus": "Dirigen: Ibu Sesilia Tewuh | Organis: Sdr. Rafael Taroreh",
+      "anggota": 58,
+      "jadwal": "Rabu & Jumat, 19.00 WITA | Balkon Gereja",
+      "profil": "Paduan suara resmi paroki yang melayani Perayaan Ekaristi hari raya besar, tahbisan, serta festival musik gerejani."
+    },
+    {
+      "id": "kat-11",
+      "nama": "Persekutuan Doa Pembaharuan Karismatik Katolik (PDPKK)",
+      "bidang": "Kerasulan & Doa",
+      "ketua": "Bpk. Yudas Rampengan",
+      "pengurus": "Sekretaris: Ibu Dorothea Lengkey | Bendahara: Ibu Sofia Korompis",
+      "anggota": 95,
+      "jadwal": "Rabu, 18.30 WITA | Aula Paroki",
+      "profil": "Komunitas pujian, penyembahan, dan pendalaman karunia-karunia Roh Kudus bagi pembaruan hidup iman umat."
+    },
+    {
+      "id": "kat-12",
+      "nama": "Komunitas Tritunggal Mahakudus (KTM)",
+      "bidang": "Kerasulan & Doa",
+      "ketua": "Bpk. Albertus Tilaar",
+      "pengurus": "Sekretaris: Ibu Natalia Pinontoan | Bendahara: Ibu Anna Ratu",
+      "anggota": 54,
+      "jadwal": "Selasa ke-1 & ke-3, 19.00 WITA",
+      "profil": "Komunitas penghayatan spiritualitas Karmel dan persatuan dengan Allah Tritunggal melalui doa kontemplatif dan pelayanan."
+    },
+    {
+      "id": "kat-13",
+      "nama": "Komunitas Kerahiman Ilahi (KKI)",
+      "bidang": "Kerasulan & Doa",
+      "ketua": "Ibu Imelda Kumaat",
+      "pengurus": "Sekretaris: Ibu Felisitas Rumbajan | Bendahara: Ibu Paula Kaseger",
+      "anggota": 88,
+      "jadwal": "Setiap Hari Pukul 15.00 WITA | Kapel",
+      "profil": "Devosan Kerahiman Ilahi yang tekun mendaraskan Koronka pukul 15.00 WITA serta melayani doa bagi orang sakit dan sakratul maut."
+    },
+    {
+      "id": "kat-14",
+      "nama": "Marriage Encounter (ME) Distrik Tomohon",
+      "bidang": "Kategorial Usia & Keluarga",
+      "ketua": "Pasutri Bpk. Markus & Ibu Yuliana",
+      "pengurus": "Sekretaris: Pasutri Bpk. Lukas & Ibu Katarina",
+      "anggota": 68,
+      "jadwal": "Minggu ke-2, 16.00 WITA | Rumah Anggota",
+      "profil": "Gerakan pembaruan relasi suami-istri Katolik untuk membangun keluarga Kristiani yang harmonis dan penuh dialog kasih."
+    },
+    {
+      "id": "kat-15",
+      "nama": "Kursus Evangelisasi Pribadi (KEP)",
+      "bidang": "Kerasulan & Doa",
+      "ketua": "Bpk. Ignatius Kumajas",
+      "pengurus": "Sekretaris: Ibu Skolastika Wenas | Bendahara: Ibu Kornelia Palar",
+      "anggota": 112,
+      "jadwal": "Senin, 18.30 WITA | Ruang Katekese",
+      "profil": "Wadah pembinaan kader pewarta awam agar mampu membagikan pengalaman iman dan Kabar Gembira dalam hidup sehari-hari."
+    },
+    {
+      "id": "kat-16",
+      "nama": "Prodiakon Paroki (Pelayan Komuni Tak Biasa)",
+      "bidang": "Liturgi & Peribadatan",
+      "ketua": "Bpk. Petrus Wuntu",
+      "pengurus": "Sekretaris: Bpk. Yohanes Mongdong | Pendamping: RD. Bonifasius Boro",
+      "anggota": 48,
+      "jadwal": "Sabtu ke-1, 16.00 WITA | Pastoran",
+      "profil": "Awam terlatih yang membantu Imam membagikan Komuni Kudus saat Misa dan mengantarkan Komuni kepada umat lansia/sakit."
+    },
+    {
+      "id": "kat-17",
+      "nama": "Tim Dekorasi Altar & Tata Bunga Gereja",
+      "bidang": "Liturgi & Peribadatan",
+      "ketua": "Ibu Rosalia Lontoh",
+      "pengurus": "Sekretaris: Ibu Regina Watuseke | Anggota Inti: Ibu Beatriks Sanger",
+      "anggota": 28,
+      "jadwal": "Sabtu Pagi, 08.00 WITA | Gereja Pusat",
+      "profil": "Pelayan keindahan rumah Tuhan yang menata rangkaian bunga khas Tomohon serta dekorasi liturgi sesuai masa gerejawi."
+    },
+    {
+      "id": "kat-18",
+      "nama": "Paguyuban Lanjut Usia (Adiyuswa) Simeon-Hanna",
+      "bidang": "Kategorial Usia & Keluarga",
+      "ketua": "Bpk. Tomas Karundeng",
+      "pengurus": "Sekretaris: Ibu Margareth Roring | Bendahara: Ibu Josephine Tambuwun",
+      "anggota": 132,
+      "jadwal": "Jumat Pertama, 09.00 WITA | Aula Paroki",
+      "profil": "Komunitas kebersamaan, senam sehat, pemeriksaan kesehatan berkala, dan rekoleksi rohani bagi umat lanjut usia."
+    },
+    {
+      "id": "kat-19",
+      "nama": "Kelompok Kematian & Solidaritas Duka (Rukun Duka)",
+      "bidang": "Sosial & Kemasyarakatan",
+      "ketua": "Bpk. Andreas Pondaag",
+      "pengurus": "Sekretaris: Bpk. Simon Pangerapan | Bendahara: Ibu Klara Rompis",
+      "anggota": 420,
+      "jadwal": "Siaga 24 Jam | Sekretariat Paroki",
+      "profil": "Pelayanan solidaritas penghiburan, pengurusan administrasi pemakaman, dan santunan duka bagi seluruh keluarga umat paroki."
+    },
+    {
+      "id": "kat-20",
+      "nama": "Tim Komsos (Komunikasi Sosial & Multimedia Paroki)",
+      "bidang": "Sosial & Kemasyarakatan",
+      "ketua": "Sdr. Fransiskus Runtuwene",
+      "pengurus": "Editor: Sdri. Gabriella Rotinsulu | Dokumentasi: Sdr. Valentinus",
+      "anggota": 24,
+      "jadwal": "Minggu, 08.00 WITA | Ruang Kontrol",
+      "profil": "Mengelola siaran langsung (live streaming) Misa, dokumentasi fotografi, desain warta paroki, dan pengelolaan website resmi."
+    },
+    {
+      "id": "kat-21",
+      "nama": "Koperasi Kredit (Credit Union) Paroki",
+      "bidang": "Sosial & Kemasyarakatan",
+      "ketua": "Bpk. Paulus Lengkong",
+      "pengurus": "Sekretaris: Ibu Maria Pelealu | Bendahara: Ibu Filomena Rondonuwu",
+      "anggota": 340,
+      "jadwal": "Senin–Sabtu, 09.00–14.00 WITA | Kantor CU",
+      "profil": "Gerakan pemberdayaan ekonomi kerakyatan berbasis solidaritas untuk meningkatkan kesejahteraan keluarga umat Katolik."
+    },
+    {
+      "id": "kat-22",
+      "nama": "Kelompok Katekis & Pembina Iman",
+      "bidang": "Kerasulan & Doa",
+      "ketua": "Bpk. Yakobus Tendean",
+      "pengurus": "Sekretaris: Ibu Theresia Lumenta | Koord. Baptis: Ibu Sesilia Mamahit",
+      "anggota": 36,
+      "jadwal": "Minggu, 10.00 WITA | Ruang Katekese",
+      "profil": "Tenaga pengajar katekumenat calon baptis, persiapan Komuni Pertama, Krisma, serta pendampingan calon pengantin."
+    },
+    {
+      "id": "kat-23",
+      "nama": "Gerakan Mahasiswa Katolik (GMK / PMKRI Cabang)",
+      "bidang": "Kategorial Usia & Keluarga",
+      "ketua": "Sdr. Kevin Wuntu",
+      "pengurus": "Sekretaris: Sdri. Anastasia Kojongian | Kajian: Sdr. Mikhael",
+      "anggota": 85,
+      "jadwal": "Jumat, 19.30 WITA | Wisma Mahasiswa",
+      "profil": "Wadah kaderisasi intelektual, kepemimpinan, dan pengabdian sosial mahasiswa Katolik yang berdomisili di Kota Tomohon."
+    },
+    {
+      "id": "kat-24",
+      "nama": "Tim Sosial Ekonomi & Pengembangan Paroki (PSE)",
+      "bidang": "Sosial & Kemasyarakatan",
+      "ketua": "Bpk. Fransiskus Moniaga",
+      "pengurus": "Sekretaris: Ibu Magdalena Kandouw | Logistik: Bpk. Mikael Rawung",
+      "anggota": 32,
+      "jadwal": "Sabtu ke-4, 10.00 WITA | Sekretariat",
+      "profil": "Mengkoordinasikan aksi puasa pembangunan (APP), bantuan bencana alam, beasiswa pendidikan, dan ketahanan pangan umat."
     }
   ]
 }
