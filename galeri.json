@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:16:41.515Z",
+  "updatedAt": "2026-12-05T13:17:51.381Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -598,6 +598,36 @@
     {
       "id": "kat-21",
       "nama": "WKRI Ranting Sta. Angela",
+      "bidang": "Sosial & Kemasyarakatan",
+      "ketua": "-",
+      "pengurus": "-",
+      "anggota": 0,
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "kat-22",
+      "nama": "WKRI Ranting Sta. Regina",
+      "bidang": "Sosial & Kemasyarakatan",
+      "ketua": "-",
+      "pengurus": "-",
+      "anggota": 0,
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "kat-23",
+      "nama": "WKRI Ranting Sta. Florentina",
+      "bidang": "Sosial & Kemasyarakatan",
+      "ketua": "-",
+      "pengurus": "-",
+      "anggota": 0,
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "kat-24",
+      "nama": "KBK UNIT 1",
       "bidang": "Sosial & Kemasyarakatan",
       "ketua": "-",
       "pengurus": "-",
