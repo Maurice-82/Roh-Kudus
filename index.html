@@ -1,3 +1,4 @@
+<!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
@@ -37,7 +38,7 @@ text-decoration: underline;
 
 .container {
 width: 100%;
-max-width: 1040px;
+max-width: 1080px;
 margin: 0 auto;
 padding: 0 16px;
 }
@@ -87,16 +88,17 @@ text-align: center;
 
 .nav-menu a {
 display: inline-block;
-padding: 8px 15px;
-margin: 3px;
+padding: 8px 13px;
+margin: 3px 2px;
 background-color: #FAF8F5;
 border: 1px solid #DFD8CC;
 border-radius: 6px;
 color: #333333;
 font-family: Arial, Helvetica, sans-serif;
-font-size: 14px;
+font-size: 13.5px;
 font-weight: bold;
 cursor: pointer;
+transition: all 0.2s ease;
 }
 
 .nav-menu a:hover,
@@ -205,6 +207,11 @@ border: none;
 background-color: #FFFFFF;
 color: #8B1E24 !important;
 border: 1px solid #8B1E24;
+}
+
+.btn-win-nav.gold {
+background-color: #C59B27;
+color: #1F1F1F !important;
 }
 
 .btn-win-nav:hover {
@@ -485,6 +492,254 @@ text-align: center;
 }
 
 /* =====================================================================
+GAYA WILAYAH ROHANI, KATEGORIAL, STATISTIK INTERAKTIF & MODAL PROFIL
+===================================================================== */
+.stat-summary-grid {
+display: grid;
+grid-template-columns: repeat(4, 1fr);
+gap: 14px;
+margin-bottom: 22px;
+}
+
+.stat-kpi-card {
+background: linear-gradient(135deg, #6E151B 0%, #8B1E24 100%);
+color: #FFFFFF;
+border: 2px solid #C59B27;
+border-radius: 10px;
+padding: 16px;
+text-align: center;
+box-shadow: 0 4px 12px rgba(92, 17, 22, 0.16);
+}
+
+.stat-kpi-card.gold-theme {
+background: linear-gradient(135deg, #FBF7EC 0%, #F4E9CC 100%);
+color: #3B2806;
+border: 2px solid #C59B27;
+}
+
+.stat-kpi-num {
+font-size: 28px;
+font-weight: bold;
+color: #F3D37A;
+margin: 4px 0;
+display: block;
+}
+
+.stat-kpi-card.gold-theme .stat-kpi-num {
+color: #8B1E24;
+}
+
+.stat-kpi-label {
+font-size: 12px;
+text-transform: uppercase;
+letter-spacing: 0.6px;
+font-weight: bold;
+opacity: 0.92;
+}
+
+.stat-kpi-sub {
+font-size: 11.5px;
+margin-top: 4px;
+opacity: 0.85;
+}
+
+.chart-panel {
+background-color: #FAF8F5;
+border: 1px solid #DFD8CC;
+border-top: 4px solid #C59B27;
+border-radius: 8px;
+padding: 18px;
+margin-bottom: 20px;
+}
+
+.chart-panel-title {
+margin: 0 0 4px 0;
+font-size: 16px;
+color: #8B1E24;
+font-weight: bold;
+}
+
+.chart-panel-sub {
+margin: 0 0 14px 0;
+font-size: 12.5px;
+color: #555555;
+}
+
+.bar-row {
+margin-bottom: 9px;
+font-size: 12.5px;
+}
+
+.bar-label-wrap {
+display: flex;
+justify-content: space-between;
+margin-bottom: 3px;
+font-weight: bold;
+color: #333333;
+}
+
+.bar-track {
+width: 100%;
+height: 14px;
+background-color: #EAE4D8;
+border-radius: 7px;
+overflow: hidden;
+border: 1px solid #D8CFC0;
+}
+
+.bar-fill {
+height: 100%;
+background: linear-gradient(90deg, #8B1E24 0%, #C59B27 100%);
+border-radius: 7px;
+transition: width 0.5s ease;
+}
+
+.bar-fill.alt {
+background: linear-gradient(90deg, #5C1116 0%, #B8333A 100%);
+}
+
+.unit-grid {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 14px;
+margin-top: 14px;
+}
+
+.unit-card {
+background-color: #FAF8F5;
+border: 1px solid #DFD8CC;
+border-left: 5px solid #8B1E24;
+border-radius: 8px;
+padding: 14px;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.unit-card:hover {
+transform: translateY(-2px);
+box-shadow: 0 6px 14px rgba(0, 0, 0, 0.09);
+border-left-color: #C59B27;
+}
+
+.unit-badge {
+display: inline-block;
+background-color: #8B1E24;
+color: #F3D37A;
+font-size: 11px;
+font-weight: bold;
+padding: 2px 8px;
+border-radius: 4px;
+margin-bottom: 6px;
+}
+
+.unit-badge.kat {
+background-color: #5C1116;
+color: #FFFFFF;
+border: 1px solid #C59B27;
+}
+
+.unit-title {
+margin: 0 0 6px 0;
+font-size: 16px;
+color: #8B1E24;
+font-weight: bold;
+}
+
+.unit-meta {
+font-size: 12.5px;
+color: #444444;
+margin-bottom: 10px;
+line-height: 1.5;
+}
+
+.unit-stats-mini {
+background-color: #FFFFFF;
+border: 1px solid #E5DFD3;
+border-radius: 6px;
+padding: 6px 10px;
+font-size: 12px;
+margin-bottom: 10px;
+display: flex;
+justify-content: space-between;
+}
+
+.filter-bar {
+background-color: #FBF7EC;
+border: 1px solid #DFD8CC;
+border-radius: 8px;
+padding: 12px;
+margin-bottom: 16px;
+display: flex;
+flex-wrap: wrap;
+gap: 10px;
+align-items: center;
+}
+
+.subtab-bar {
+display: flex;
+flex-wrap: wrap;
+gap: 6px;
+margin-bottom: 16px;
+border-bottom: 2px solid #DFD8CC;
+padding-bottom: 10px;
+}
+
+.subtab-btn {
+background-color: #FAF8F5;
+border: 1px solid #CFC7B8;
+color: #333333;
+padding: 7px 14px;
+border-radius: 6px;
+font-size: 13px;
+font-weight: bold;
+cursor: pointer;
+}
+
+.subtab-btn.active {
+background-color: #8B1E24;
+color: #FFFFFF;
+border-color: #8B1E24;
+}
+
+/* Modal Profil Unit (Wilayah Rohani / Kategorial) */
+.profil-modal-overlay {
+display: none;
+position: fixed;
+top: 0;
+left: 0;
+width: 100%;
+height: 100%;
+background-color: rgba(20, 16, 14, 0.78);
+z-index: 9500;
+overflow-y: auto;
+padding: 20px 12px;
+}
+
+.profil-modal-box {
+background-color: #FFFFFF;
+max-width: 760px;
+margin: 20px auto 40px auto;
+border-radius: 10px;
+border: 2px solid #C59B27;
+box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
+overflow: hidden;
+}
+
+.profil-modal-header {
+background: linear-gradient(135deg, #5C1116 0%, #8B1E24 100%);
+color: #FFFFFF;
+padding: 18px 22px;
+border-bottom: 3px solid #C59B27;
+}
+
+.profil-modal-body {
+padding: 20px 22px;
+background-color: #FAF8F5;
+}
+
+/* =====================================================================
 GAYA PANEL ADMIN & GITHUB SYNC
 ===================================================================== */
 .btn-admin-trigger {
@@ -496,7 +751,7 @@ border-radius: 6px;
 font-size: 13px;
 font-weight: bold;
 cursor: pointer;
-margin-top: 12px;
+margin-top: 8px;
 }
 
 .btn-admin-trigger:hover {
@@ -519,7 +774,7 @@ padding: 20px 12px;
 
 .admin-modal {
 background-color: #FFFFFF;
-max-width: 920px;
+max-width: 960px;
 margin: 10px auto 40px auto;
 border-radius: 10px;
 border: 2px solid #C59B27;
@@ -554,10 +809,10 @@ padding-bottom: 10px;
 background-color: #EFECE6;
 color: #333333;
 border: 1px solid #CFC7B8;
-padding: 8px 13px;
+padding: 8px 12px;
 margin: 3px 4px 3px 0;
 border-radius: 6px;
-font-size: 13px;
+font-size: 12.5px;
 font-weight: bold;
 cursor: pointer;
 }
@@ -682,6 +937,15 @@ display: block;
 margin-bottom: 4px;
 }
 
+@media screen and (max-width: 860px) {
+.stat-summary-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+.unit-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+}
+
 @media screen and (max-width: 720px) {
 table.two-col, table.two-col tbody, table.two-col tr, table.two-col td.col {
 display: block;
@@ -694,6 +958,10 @@ font-size: 24px;
 .slider-image-wrap,
 .slider-image-wrap img {
 height: 240px;
+}
+.stat-summary-grid,
+.unit-grid {
+grid-template-columns: 1fr;
 }
 }
 </style>
@@ -722,204 +990,173 @@ onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http
 </td>
 <td style="text-align: right; vertical-align: middle;"> <button
 type="button" class="btn-admin-trigger sans" onclick="bukaPanelAdmin()">
-⚙ Kelola Jadwal, Warta &amp; Galeri (Admin) </button> </td>
+⚙ Kelola Jadwal, WR, Kategorial &amp; GitHub (Admin) </button> </td>
 </tr>
 </tbody>
 </table>
-<div class="nav-menu"> <a id="nav-tab-beranda" href="#beranda"
-class="active-tab" onclick="bukaWindowHalaman('beranda', event)">Beranda</a>
-<a id="nav-tab-jadwal-misa" href="#jadwal-misa"
-onclick="bukaWindowHalaman('jadwal-misa', event)">Jadwal Misa</a> <a
-id="nav-tab-warta-paroki" href="#warta-paroki"
-onclick="bukaWindowHalaman('warta-paroki', event)">Warta Paroki</a> <a
-id="nav-tab-profil-paroki" href="#profil-paroki"
-onclick="bukaWindowHalaman('profil-paroki', event)">Profil &amp; Pastor</a>
-<a id="nav-tab-sakramen" href="#sakramen"
-onclick="bukaWindowHalaman('sakramen', event)">Panduan Sakramen</a> <a
-id="nav-tab-kontak" href="#kontak"
-onclick="bukaWindowHalaman('kontak', event)">Sekretariat &amp; Intensi</a>
+<div class="nav-menu">
+<a id="nav-tab-beranda" href="#beranda" class="active-tab" onclick="bukaWindowHalaman('beranda', event)">Beranda</a>
+<a id="nav-tab-jadwal-misa" href="#jadwal-misa" onclick="bukaWindowHalaman('jadwal-misa', event)">Jadwal Misa</a>
+<a id="nav-tab-warta-paroki" href="#warta-paroki" onclick="bukaWindowHalaman('warta-paroki', event)">Warta Paroki</a>
+<a id="nav-tab-wilayah-rohani" href="#wilayah-rohani" onclick="bukaWindowHalaman('wilayah-rohani', event)">Wilayah Rohani (24)</a>
+<a id="nav-tab-kategorial" href="#kategorial" onclick="bukaWindowHalaman('kategorial', event)">Kelompok Kategorial (24)</a>
+<a id="nav-tab-profil-paroki" href="#profil-paroki" onclick="bukaWindowHalaman('profil-paroki', event)">Profil &amp; Pastor</a>
+<a id="nav-tab-sakramen" href="#sakramen" onclick="bukaWindowHalaman('sakramen', event)">Panduan Sakramen</a>
+<a id="nav-tab-kontak" href="#kontak" onclick="bukaWindowHalaman('kontak', event)">Sekretariat &amp; Intensi</a>
 </div>
 </div>
 </div>
-<div class="container"><!-- 2. WINDOW / HALAMAN 1: BERANDA (DAPAT DIEDIT & DISIMPAN KE GITHUB) -->
+
+<div class="container">
+<!-- =====================================================================
+WINDOW 1: BERANDA
+====================================================================== -->
 <div id="beranda" class="page-window">
 <div id="beranda-hero-box" class="hero-box" data-bg-src="Picture1.jpg">
-<span id="beranda-hero-badge" class="hero-badge sans">Selamat Datang di
-Rumah Tuhan • Matani, Kota Tomohon</span>
+<span id="beranda-hero-badge" class="hero-badge sans">Selamat Datang di Rumah Tuhan • Matani, Kota Tomohon</span>
 <h1 id="beranda-hero-title">Gereja Katolik Paroki Roh Kudus Tomohon</h1>
-<div class="hero-quote"> <span id="beranda-hero-quote-text">“Maka
-penuhlah mereka dengan Roh Kudus, lalu mereka mulai berkata-kata dalam
-bahasa-bahasa lain, seperti yang diberikan oleh Roh itu kepada mereka
-untuk mengatakannya.”</span> <br>
-<strong id="beranda-hero-quote-ref" class="sans"
-style="font-size: 13px; color: rgb(226, 190, 87);">— Kisah Para Rasul
-2:4</strong> </div>
-<p id="beranda-hero-desc"
-style="margin: 12px auto 0pt; max-width: 760px; font-size: 15px; color: rgb(250, 248, 245);">Persekutuan
-umat beriman yang hidup dalam kasih Roh Kudus, bertumbuh dalam Perayaan
-Ekaristi, dan diutus mewartakan sukacita Injil di tengah masyarakat
-Kota Tomohon.</p>
+<div class="hero-quote">
+<span id="beranda-hero-quote-text">“Maka penuhlah mereka dengan Roh Kudus, lalu mereka mulai berkata-kata dalam bahasa-bahasa lain, seperti yang diberikan oleh Roh itu kepada mereka untuk mengatakannya.”</span>
+<br>
+<strong id="beranda-hero-quote-ref" class="sans" style="font-size: 13px; color: rgb(226, 190, 87);">— Kisah Para Rasul 2:4</strong>
 </div>
-<!-- SLIDE FOTO GALERI PAROKI (TERINTEGRASI GITHUB) -->
+<p id="beranda-hero-desc" style="margin: 12px auto 0pt; max-width: 760px; font-size: 15px; color: rgb(250, 248, 245);">Persekutuan umat beriman yang hidup dalam kasih Roh Kudus, bertumbuh dalam Perayaan Ekaristi, dan diutus mewartakan sukacita Injil di tengah masyarakat Kota Tomohon.</p>
+</div>
+
+<!-- RINGKASAN STATISTIK UMAT PAROKI REAL-TIME DI BERANDA -->
+<div class="section-box">
+<h2 class="section-title">Statistik Kehidupan Menggereja Paroki (Real-Time)</h2>
+<p class="section-desc">Rekapitulasi data umat dari 24 Wilayah Rohani dan 24 Kelompok Kategorial yang terhubung langsung dengan basis data Paroki.</p>
+<div id="beranda-stat-kpi" class="stat-summary-grid sans"></div>
+<div style="text-align: center; margin-top: 8px;">
+<button type="button" class="btn-win-nav" onclick="bukaWindowHalaman('wilayah-rohani')">📊 Lihat Statistik &amp; Profil 24 Wilayah Rohani</button>
+<button type="button" class="btn-win-nav gold" onclick="bukaWindowHalaman('kategorial')">📊 Lihat Statistik &amp; Profil 24 Kategorial</button>
+</div>
+</div>
+
+<!-- SLIDE FOTO GALERI PAROKI -->
 <div class="gallery-box">
 <table style="width: 100%; border-collapse: collapse;">
 <tbody>
 <tr>
 <td>
-<h2 id="beranda-galeri-title" class="section-title"
-style="border-bottom: medium none; padding-bottom: 0pt;">Galeri Foto
-&amp; Kegiatan Paroki</h2>
+<h2 id="beranda-galeri-title" class="section-title" style="border-bottom: medium none; padding-bottom: 0pt;">Galeri Foto &amp; Kegiatan Paroki</h2>
 </td>
-<td style="text-align: right; vertical-align: bottom;"> <span
-id="galeri-sync-badge" class="sans"
-style="font-size: 11px; color: rgb(102, 102, 102);"></span> <br>
+<td style="text-align: right; vertical-align: bottom;">
+<span id="galeri-sync-badge" class="sans" style="font-size: 11px; color: rgb(102, 102, 102);"></span>
 </td>
 </tr>
 </tbody>
 </table>
-<div
-style="border-bottom: 2px solid rgb(197, 155, 39); margin-bottom: 8px;"></div>
-<p id="beranda-galeri-desc" class="section-desc">Dokumentasi gedung
-gereja, perayaan liturgi, dan kebersamaan umat Paroki Roh Kudus
-Tomohon. Klik tombol di bawah foto untuk mengganti slide.</p>
-<div class="slider-frame" id="galeri-slider-frame"
-onmouseenter="jedaAutoSlide(true)" onmouseleave="jedaAutoSlide(false)">
-<div class="slider-image-wrap"> <img id="slide-gambar-aktif"
-src="Picture1.jpg"
-alt="Gedung Gereja Katolik Paroki Roh Kudus Matani, Tomohon"
-onerror="this.onerror=null; this.src='Picture1.jpg';"> </div>
-<div class="slider-caption-bar sans"> <strong id="slide-judul-aktif"
-style="font-size: 16px; color: rgb(243, 211, 122);">1. Gedung Gereja
-Katolik Paroki Roh Kudus Matani, Tomohon</strong><br>
-<span id="slide-ket-aktif"
-style="font-size: 13px; color: rgb(250, 248, 245);">Tampak depan
-gedung Gereja Pusat Paroki Roh Kudus di Matani, Tomohon dengan menara
-lonceng dan Gua Maria.</span> </div>
+<div style="border-bottom: 2px solid rgb(197, 155, 39); margin-bottom: 8px;"></div>
+<p id="beranda-galeri-desc" class="section-desc">Dokumentasi gedung gereja, perayaan liturgi, dan kebersamaan umat Paroki Roh Kudus Tomohon. Klik tombol di bawah foto untuk mengganti slide.</p>
+<div class="slider-frame" id="galeri-slider-frame" onmouseenter="jedaAutoSlide(true)" onmouseleave="jedaAutoSlide(false)">
+<div class="slider-image-wrap">
+<img id="slide-gambar-aktif" src="Picture1.jpg" alt="Gedung Gereja Katolik Paroki Roh Kudus Matani, Tomohon" onerror="this.onerror=null; this.src='Picture1.jpg';">
+</div>
+<div class="slider-caption-bar sans">
+<strong id="slide-judul-aktif" style="font-size: 16px; color: rgb(243, 211, 122);">1. Gedung Gereja Katolik Paroki Roh Kudus Matani, Tomohon</strong><br>
+<span id="slide-ket-aktif" style="font-size: 13px; color: rgb(250, 248, 245);">Tampak depan gedung Gereja Pusat Paroki Roh Kudus di Matani, Tomohon dengan menara lonceng dan Gua Maria.</span>
+</div>
 </div>
 <table class="slider-controls-table sans">
 <tbody>
 <tr>
-<td style="width: 30%; text-align: left;"> <button type="button"
-class="btn-slide" onclick="gantiSlide(-1)">◀ Foto Sebelumnya</button> </td>
-<td style="width: 40%; text-align: center;"
-id="slide-dots-container"> <span class="slide-dot active"
-onclick="pilihSlide(0)" title="Foto 1"></span> <span class="slide-dot"
-onclick="pilihSlide(1)" title="Foto 2"></span> <span class="slide-dot"
-onclick="pilihSlide(2)" title="Foto 3"></span> <span class="slide-dot"
-onclick="pilihSlide(3)" title="Foto 4"></span> </td>
-<td style="width: 30%; text-align: right;"> <button type="button"
-class="btn-slide" onclick="gantiSlide(1)">Foto Berikutnya ▶</button> </td>
+<td style="width: 30%; text-align: left;"><button type="button" class="btn-slide" onclick="gantiSlide(-1)">◀ Foto Sebelumnya</button></td>
+<td style="width: 40%; text-align: center;" id="slide-dots-container">
+<span class="slide-dot active" onclick="pilihSlide(0)" title="Foto 1"></span>
+<span class="slide-dot" onclick="pilihSlide(1)" title="Foto 2"></span>
+<span class="slide-dot" onclick="pilihSlide(2)" title="Foto 3"></span>
+<span class="slide-dot" onclick="pilihSlide(3)" title="Foto 4"></span>
+</td>
+<td style="width: 30%; text-align: right;"><button type="button" class="btn-slide" onclick="gantiSlide(1)">Foto Berikutnya ▶</button></td>
 </tr>
 </tbody>
 </table>
-<!-- Konfigurasi Publik GitHub untuk Seluruh Data Paroki -->
-<div id="konfigurasi-github-galeri" style="display: none;" data-owner=""
-data-repo="" data-branch="main" data-folder="galeri"
-data-json-path="data-paroki.json"> </div>
-<!-- Daftar Data Slide HTML Bawaan / Cadangan -->
+<div id="konfigurasi-github-galeri" style="display: none;" data-owner="" data-repo="" data-branch="main" data-folder="galeri" data-json-path="data-paroki.json"></div>
 <div id="sumber-slide-html" style="display: none;">
-<div class="slide-data-item" data-src="Picture1.jpg"
-data-judul="Gedung Gereja Katolik Paroki Roh Kudus Matani, Tomohon"
-data-ket="Tampak depan gedung Gereja Pusat Paroki Roh Kudus di Matani, Tomohon dengan menara lonceng dan Gua Maria."></div>
-<div class="slide-data-item"
-data-src="https://placehold.co/960x420/6E151B/F3D37A?text=Perayaan+Ekaristi+Mingguan+%26+Hari+Raya+Pentakosta"
-data-judul="Perayaan Ekaristi Mingguan &amp; Hari Raya Pentakosta"
-data-ket="Suasana perayaan Ekaristi kudus umat Paroki Roh Kudus Tomohon setiap hari Minggu pukul 06.00, 08.30, dan 17.30 WITA."></div>
-<div class="slide-data-item"
-data-src="https://placehold.co/960x420/5C1116/FFFFFF?text=Pelayanan+Sakramen+%26+Katekese+Umat"
-data-judul="Pembinaan Iman, BIAK, &amp; Katekese Sakramen"
-data-ket="Pendampingan iman anak-anak (BIAK), remaja, dan calon penerima Komuni Pertama serta Sakramen Krisma."></div>
-<div class="slide-data-item"
-data-src="https://placehold.co/960x420/7A181E/E2BE57?text=Kebersamaan+14+Wilayah+Rohani+%26+OMK+Tomohon"
-data-judul="Kebersamaan 14 Wilayah Rohani &amp; Orang Muda Katolik (OMK)"
-data-ket="Semangat persaudaraan Si Tou Timou Tumou Tou dalam ibadah wilayah rohani dan pelayanan sosial paroki."></div>
+<div class="slide-data-item" data-src="Picture1.jpg" data-judul="Gedung Gereja Katolik Paroki Roh Kudus Matani, Tomohon" data-ket="Tampak depan gedung Gereja Pusat Paroki Roh Kudus di Matani, Tomohon dengan menara lonceng dan Gua Maria."></div>
+<div class="slide-data-item" data-src="https://placehold.co/960x420/6E151B/F3D37A?text=Perayaan+Ekaristi+Mingguan+%26+Hari+Raya+Pentakosta" data-judul="Perayaan Ekaristi Mingguan &amp; Hari Raya Pentakosta" data-ket="Suasana perayaan Ekaristi kudus umat Paroki Roh Kudus Tomohon setiap hari Minggu pukul 06.00, 08.30, dan 17.30 WITA."></div>
+<div class="slide-data-item" data-src="https://placehold.co/960x420/5C1116/FFFFFF?text=Pelayanan+Sakramen+%26+Katekese+Umat" data-judul="Pembinaan Iman, BIAK, &amp; Katekese Sakramen" data-ket="Pendampingan iman anak-anak (BIAK), remaja, dan calon penerima Komuni Pertama serta Sakramen Krisma."></div>
+<div class="slide-data-item" data-src="https://placehold.co/960x420/7A181E/E2BE57?text=Kebersamaan+24+Wilayah+Rohani+%26+24+Kategorial" data-judul="Kebersamaan 24 Wilayah Rohani &amp; 24 Kelompok Kategorial" data-ket="Semangat persaudaraan Si Tou Timou Tumou Tou dalam ibadah wilayah rohani dan pelayanan kategorial paroki."></div>
 </div>
 </div>
+
 <!-- KARTU PINTASAN HALAMAN -->
 <div class="section-box">
-<h2 id="beranda-akses-title" class="section-title">Akses Cepat Halaman
-Pelayanan Paroki</h2>
-<p id="beranda-akses-desc" class="section-desc">Pilih menu di bawah ini
-untuk membuka halaman informasi masing-masing:</p>
+<h2 id="beranda-akses-title" class="section-title">Akses Cepat Halaman Pelayanan Paroki</h2>
+<p id="beranda-akses-desc" class="section-desc">Pilih menu di bawah ini untuk membuka halaman informasi masing-masing:</p>
 <table class="two-col">
 <tbody>
 <tr>
 <td class="col">
 <div class="quick-card">
 <h3 id="beranda-card1-title">Jadwal Misa Harian &amp; Mingguan</h3>
-<p id="beranda-card1-desc">Informasi lengkap jam Misa Harian
-(05.30 WITA), Sabtu Sore, Minggu Pagi &amp; Sore, serta Jumat Pertama.</p>
-<button type="button" class="btn-win-nav"
-onclick="bukaWindowHalaman('jadwal-misa')">Buka Window Jadwal Misa →</button>
+<p id="beranda-card1-desc">Informasi lengkap jam Misa Harian (05.30 WITA), Sabtu Sore, Minggu Pagi &amp; Sore, serta Jumat Pertama.</p>
+<button type="button" class="btn-win-nav" onclick="bukaWindowHalaman('jadwal-misa')">Buka Window Jadwal Misa →</button>
 </div>
 </td>
 <td class="col">
 <div class="quick-card">
 <h3 id="beranda-card2-title">Warta Paroki &amp; Pengumuman</h3>
-<p id="beranda-card2-desc">Pengumuman pendaftaran sakramen,
-jadwal petugas koor &amp; lektor akhir pekan, serta kegiatan Wilayah
-Rohani.</p>
-<button type="button" class="btn-win-nav"
-onclick="bukaWindowHalaman('warta-paroki')">Buka Window Warta Paroki →</button>
+<p id="beranda-card2-desc">Pengumuman pendaftaran sakramen, jadwal petugas koor &amp; lektor akhir pekan, serta kegiatan Wilayah Rohani.</p>
+<button type="button" class="btn-win-nav" onclick="bukaWindowHalaman('warta-paroki')">Buka Window Warta Paroki →</button>
 </div>
 </td>
 </tr>
 <tr>
 <td class="col">
 <div class="quick-card">
-<h3 id="beranda-card3-title">Profil Pastor, DPP &amp; Wilayah
-Rohani</h3>
-<p id="beranda-card3-desc">Mengenal Pastor Paroki, susunan Dewan
-Pastoral Paroki (DPP), serta daftar 14 Wilayah Rohani.</p>
-<button type="button" class="btn-win-nav"
-onclick="bukaWindowHalaman('profil-paroki')">Buka Window Profil &amp;
-Pastor →</button> </div>
+<h3 id="beranda-card3-title">24 Wilayah Rohani &amp; 24 Kelompok Kategorial</h3>
+<p id="beranda-card3-desc">Direktori profil lengkap, susunan pengurus, jadwal kegiatan, serta grafik statistik 24 Wilayah Rohani &amp; 24 Kelompok Kategorial.</p>
+<button type="button" class="btn-win-nav" onclick="bukaWindowHalaman('wilayah-rohani')">24 Wilayah Rohani</button>
+<button type="button" class="btn-win-nav gold" onclick="bukaWindowHalaman('kategorial')">24 Kategorial</button>
+</div>
 </td>
 <td class="col">
 <div class="quick-card">
 <h3 id="beranda-card4-title">Panduan Sakramen &amp; Intensi Misa</h3>
-<p id="beranda-card4-desc">Syarat administrasi Baptis, Komuni
-Pertama, Krisma, Perkawinan, dan formulir permohonan intensi doa.</p>
-<button type="button" class="btn-win-nav"
-onclick="bukaWindowHalaman('sakramen')">Buka Sakramen</button> <button
-type="button" class="btn-win-nav outline"
-onclick="bukaWindowHalaman('kontak')">Kirim Intensi</button> </div>
+<p id="beranda-card4-desc">Syarat administrasi Baptis, Komuni Pertama, Krisma, Perkawinan, dan formulir permohonan intensi doa.</p>
+<button type="button" class="btn-win-nav" onclick="bukaWindowHalaman('sakramen')">Buka Sakramen</button>
+<button type="button" class="btn-win-nav outline" onclick="bukaWindowHalaman('kontak')">Kirim Intensi</button>
+</div>
 </td>
 </tr>
 </tbody>
 </table>
 </div>
 </div>
-<!-- 3. WINDOW / HALAMAN 2: JADWAL MISA -->
+
+<!-- =====================================================================
+WINDOW 2: JADWAL MISA
+====================================================================== -->
 <div id="jadwal-misa" class="section-box page-window">
 <div class="window-toolbar sans">
 <table class="window-toolbar-table">
 <tbody>
 <tr>
-<td><strong>Halaman Aktif:</strong> Jadwal Perayaan Ekaristi
-(Misa) &amp; Devosi</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Kembali ke Beranda</button> <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('jadwal-misa')">↗ Buka Window Baru</button> </td>
+<td><strong>Halaman Aktif:</strong> Jadwal Perayaan Ekaristi (Misa) &amp; Devosi</td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">← Kembali ke Beranda</button>
+<button type="button" class="btn-win-nav" onclick="bukaDiTabBaru('jadwal-misa')">↗ Buka Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2 class="section-title">Jadwal Perayaan Ekaristi (Misa) &amp; Devosi</h2>
-<p class="section-desc"> Seluruh jadwal menggunakan waktu setempat <strong>Waktu
-Indonesia Tengah (WITA)</strong>. Umat diharapkan hadir 15 menit
-sebelum Perayaan Ekaristi dimulai. </p>
-<h3 class="sub-heading sans">A. Jadwal Misa Mingguan (Sabtu Sore &amp;
-Hari Minggu)</h3>
+<p class="section-desc">Seluruh jadwal menggunakan waktu setempat <strong>Waktu Indonesia Tengah (WITA)</strong>. Umat diharapkan hadir 15 menit sebelum Perayaan Ekaristi dimulai.</p>
+<h3 class="sub-heading sans">A. Jadwal Misa Mingguan (Sabtu Sore &amp; Hari Minggu)</h3>
 <table class="data-table" id="tabel-misa-mingguan">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 22%;">Hari / Waktu</th>
 <th style="width: 18%;">Jam (WITA)</th>
 <th style="width: 28%;">Jenis Perayaan</th>
 <th style="width: 32%;">Tempat &amp; Keterangan</th>
 </tr>
-</thead> <tbody id="tbody-misa-mingguan">
+</thead>
+<tbody id="tbody-misa-mingguan">
 <tr>
 <td><strong>Misa I</strong></td>
 <td><strong>09.00 WITA</strong></td>
@@ -936,13 +1173,15 @@ Hari Minggu)</h3>
 </table>
 <h3 class="sub-heading sans">B. Jadwal Misa Harian (Senin – Sabtu)</h3>
 <table class="data-table" id="tabel-misa-harian">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 22%;">Hari</th>
 <th style="width: 18%;">Jam (WITA)</th>
 <th style="width: 28%;">Jenis Perayaan</th>
 <th style="width: 32%;">Tempat &amp; Keterangan</th>
 </tr>
-</thead> <tbody id="tbody-misa-harian">
+</thead>
+<tbody id="tbody-misa-harian">
 <tr>
 <td><strong>Senin – Sabtu</strong></td>
 <td><strong>05.30 WITA</strong></td>
@@ -957,144 +1196,269 @@ Hari Minggu)</h3>
 </tr>
 </tbody>
 </table>
-<h3 class="sub-heading sans">C. Jadwal Misa Jumat Pertama, Wilayah
-Rohani &amp; Devosi</h3>
+<h3 class="sub-heading sans">C. Jadwal Misa Jumat Pertama, Wilayah Rohani &amp; Devosi</h3>
 <table class="data-table" id="tabel-misa-khusus">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 25%;">Kegiatan Liturgi</th>
 <th style="width: 25%;">Jadwal Pelaksanaan</th>
 <th style="width: 50%;">Keterangan Pelayanan</th>
 </tr>
-</thead> <tbody id="tbody-misa-khusus">
+</thead>
+<tbody id="tbody-misa-khusus">
 <tr>
 <td><strong>Misa Jumat Pertama &amp; Adorasi</strong></td>
 <td>Setiap Jumat Pertama, Pukul 18.00 WITA</td>
-<td>Dilanjutkan Adorasi Sakramen Mahakudus. Sakramen Tobat
-dilayani mulai pukul 17.00 WITA.</td>
+<td>Dilanjutkan Adorasi Sakramen Mahakudus. Sakramen Tobat dilayani mulai pukul 17.00 WITA.</td>
 </tr>
 <tr>
 <td><strong>Misa Wilayah Rohani (WR)</strong></td>
 <td>Selasa &amp; Kamis, Pukul 18.30 WITA</td>
-<td>Bergilir di rumah umat / balai Wilayah Rohani sesuai jadwal
-bulanan dari Sekretariat.</td>
+<td>Bergilir di rumah umat / balai Wilayah Rohani sesuai jadwal bulanan dari Sekretariat.</td>
 </tr>
 <tr>
 <td><strong>Doa Rosario &amp; Jalan Salib</strong></td>
 <td>Mei &amp; Oktober (17.30 WITA) / Jumat Prapaskah (16.30 WITA)</td>
-<td>Doa Rosario bersama di Gua Maria Paroki; Jalan Salib di dalam
-Gereja Pusat.</td>
+<td>Doa Rosario bersama di Gua Maria Paroki; Jalan Salib di dalam Gereja Pusat.</td>
 </tr>
 </tbody>
 </table>
 </div>
-<!-- 4. WINDOW / HALAMAN 3: WARTA PAROKI -->
+
+<!-- =====================================================================
+WINDOW 3: WARTA PAROKI
+====================================================================== -->
 <div id="warta-paroki" class="section-box page-window">
 <div class="window-toolbar sans">
 <table class="window-toolbar-table">
 <tbody>
 <tr>
-<td><strong>Halaman Aktif:</strong> Warta Paroki &amp; Pengumuman
-Umat</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Kembali ke Beranda</button> <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('warta-paroki')">↗ Buka Window Baru</button> </td>
+<td><strong>Halaman Aktif:</strong> Warta Paroki &amp; Pengumuman Umat</td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">← Kembali ke Beranda</button>
+<button type="button" class="btn-win-nav" onclick="bukaDiTabBaru('warta-paroki')">↗ Buka Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2 class="section-title">Warta Paroki &amp; Pengumuman Umat</h2>
-<p class="section-desc"> Informasi terbaru seputar kegiatan liturgi,
-pembinaan iman, sakramen, dan karya pastoral Paroki Roh Kudus Tomohon. </p>
+<p class="section-desc">Informasi terbaru seputar kegiatan liturgi, pembinaan iman, sakramen, dan karya pastoral Paroki Roh Kudus Tomohon.</p>
 <div id="daftar-warta-paroki">
-<div class="news-item"> <span class="news-meta sans">SAKRAMEN •
-Desember 2026</span>
+<div class="news-item">
+<span class="news-meta sans">SAKRAMEN • Desember 2026</span>
 <h3>1. Pendaftaran Kelas Katekumen Komuni Pertama &amp; Krisma 2027</h3>
-<p>Diberitahukan kepada seluruh umat bahwa pendaftaran peserta
-persiapan penerimaan Sakramen Komuni Pertama (minimal usia 10 tahun /
-kelas 4 SD) dan Sakramen Krisma (minimal usia 14 tahun / kelas 2 SMP)
-telah dibuka di Sekretariat Paroki atau melalui Ketua Wilayah Rohani
-masing-masing dengan melampirkan fotokopi Surat Baptis.</p>
+<p>Diberitahukan kepada seluruh umat bahwa pendaftaran peserta persiapan penerimaan Sakramen Komuni Pertama (minimal usia 10 tahun / kelas 4 SD) dan Sakramen Krisma (minimal usia 14 tahun / kelas 2 SMP) telah dibuka di Sekretariat Paroki atau melalui Ketua Wilayah Rohani masing-masing dengan melampirkan fotokopi Surat Baptis.</p>
 </div>
-<div class="news-item"> <span class="news-meta sans">LITURGI • Minggu
-Ini</span>
+<div class="news-item">
+<span class="news-meta sans">LITURGI • Minggu Ini</span>
 <h3>2. Jadwal Petugas Liturgi, Lektor &amp; Koor Akhir Pekan</h3>
-<p>Petugas pelayanan Perayaan Ekaristi akhir pekan ini: Sabtu Sore
-(18.00 WITA) oleh Koor WR St. Petrus; Minggu Pagi I (06.00 WITA) oleh
-Koor WR St. Paulus; Minggu Pagi II (08.30 WITA) oleh Koor Gabungan WKRI
-Paroki; dan Minggu Sore (17.30 WITA) oleh Koor Orang Muda Katolik
-(OMK). Petugas dimohon hadir 30 menit sebelum misa.</p>
+<p>Petugas pelayanan Perayaan Ekaristi akhir pekan ini: Sabtu Sore (18.00 WITA) oleh Koor WR St. Petrus; Minggu Pagi I (06.00 WITA) oleh Koor WR St. Paulus; Minggu Pagi II (08.30 WITA) oleh Koor Gabungan WKRI Paroki; dan Minggu Sore (17.30 WITA) oleh Koor Orang Muda Katolik (OMK). Petugas dimohon hadir 30 menit sebelum misa.</p>
 </div>
-<div class="news-item"> <span class="news-meta sans">WILAYAH ROHANI •
-Sabtu Mendatang</span>
+<div class="news-item">
+<span class="news-meta sans">WILAYAH ROHANI • Sabtu Mendatang</span>
 <h3>3. Kerja Bakti &amp; Penataan Taman Bunga Lingkungan Gereja</h3>
-<p>Dewan Pastoral Paroki (DPP) mengundang seluruh umat Wilayah Rohani I
-sampai VII untuk ambil bagian dalam kerja bakti kebersihan halaman
-gereja dan penataan taman Gua Maria pada hari Sabtu mendatang pukul
-07.00 WITA. Mohon membawa peralatan kebersihan secukupnya.</p>
+<p>Dewan Pastoral Paroki (DPP) mengundang seluruh umat Wilayah Rohani I sampai XXIV untuk ambil bagian dalam kerja bakti kebersihan halaman gereja dan penataan taman Gua Maria pada hari Sabtu mendatang pukul 07.00 WITA. Mohon membawa peralatan kebersihan secukupnya.</p>
 </div>
-<div class="news-item"> <span class="news-meta sans">KEPEMUDAAN •
-Bulan Ini</span>
+<div class="news-item">
+<span class="news-meta sans">KEPEMUDAAN • Bulan Ini</span>
 <h3>4. Temu Akbar &amp; Rekoleksi Orang Muda Katolik (OMK)</h3>
-<p>Mengundang seluruh kaum muda Katolik se-Paroki Roh Kudus Tomohon
-dalam kegiatan Temu Akbar &amp; Rekoleksi OMK bertema “Menyala dalam
-Roh, Bergerak dalam Kasih” bertempat di Aula Paroki. Pendaftaran
-melalui koordinator OMK Wilayah Rohani.</p>
+<p>Mengundang seluruh kaum muda Katolik se-Paroki Roh Kudus Tomohon dalam kegiatan Temu Akbar &amp; Rekoleksi OMK bertema “Menyala dalam Roh, Bergerak dalam Kasih” bertempat di Aula Paroki. Pendaftaran melalui koordinator OMK Wilayah Rohani.</p>
 </div>
 </div>
 </div>
-<!-- 5. WINDOW / HALAMAN 4: PROFIL PAROKI -->
+
+<!-- =====================================================================
+WINDOW 4: WILAYAH ROHANI (24 WILAYAH ROHANI + PROFIL + STATISTIK)
+====================================================================== -->
+<div id="wilayah-rohani" class="section-box page-window">
+<div class="window-toolbar sans">
+<table class="window-toolbar-table">
+<tbody>
+<tr>
+<td><strong>Halaman Aktif:</strong> Direktori &amp; Statistik 24 Wilayah Rohani (WR)</td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">← Beranda</button>
+<button type="button" class="btn-win-nav gold" onclick="bukaPanelAdminDenganTab('wr')">✎ Edit Data WR (Admin)</button>
+<button type="button" class="btn-win-nav" onclick="bukaDiTabBaru('wilayah-rohani')">↗ Window Baru</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2 class="section-title">24 Wilayah Rohani Paroki Roh Kudus Tomohon</h2>
+<p class="section-desc">Komunitas basis gerejani umat Katolik yang tersebar dalam 24 Wilayah Rohani. Klik pada kartu atau tombol <strong>Profil &amp; Pengurus</strong> untuk membuka detail dan tautan langsung masing-masing Wilayah Rohani.</p>
+
+<!-- KPI STATISTIK WR -->
+<div id="wr-stat-kpi" class="stat-summary-grid sans"></div>
+
+<!-- SUB-TAB NAVIGASI WR: DIREKTORI KARTU | TABEL RINGKAS | STATISTIK & GRAFIK -->
+<div class="subtab-bar sans">
+<button type="button" id="wr-subbtn-kartu" class="subtab-btn active" onclick="pilihSubtabWR('kartu')">🗂 Kartu &amp; Link Profil (24 WR)</button>
+<button type="button" id="wr-subbtn-statistik" class="subtab-btn" onclick="pilihSubtabWR('statistik')">📊 Grafik &amp; Statistik Lengkap WR</button>
+<button type="button" id="wr-subbtn-tabel" class="subtab-btn" onclick="pilihSubtabWR('tabel')">📋 Tabel Rekapitulasi WR</button>
+</div>
+
+<!-- SUB-PANEL 1: KARTU & PENCARIAN WR -->
+<div id="wr-panel-kartu">
+<div class="filter-bar sans">
+<input id="cari-wr-input" type="text" class="form-control" style="max-width: 340px;" placeholder="🔍 Cari nama WR, pelindung, ketua, atau lingkungan..." oninput="renderHalamanWilayahRohani()">
+<select id="filter-wr-zona" class="form-control" style="max-width: 240px;" onchange="renderHalamanWilayahRohani()">
+<option value="SEMUA">Semua Zona / Kelurahan</option>
+<option value="Matani">Zona Matani</option>
+<option value="Kolongan">Zona Kolongan</option>
+<option value="Kamasi">Zona Kamasi</option>
+<option value="Talete">Zona Talete</option>
+<option value="Paslaten">Zona Paslaten</option>
+<option value="Walilah">Zona Walilah / Rurukan</option>
+</select>
+<span id="wr-filter-count" style="font-size: 12.5px; font-weight: bold; color: #8B1E24;"></span>
+</div>
+<div id="wr-cards-grid" class="unit-grid sans"></div>
+</div>
+
+<!-- SUB-PANEL 2: GRAFIK & STATISTIK INTERAKTIF WR -->
+<div id="wr-panel-statistik" style="display: none;">
+<div id="wr-statistik-container" class="sans"></div>
+</div>
+
+<!-- SUB-PANEL 3: TABEL REKAPITULASI WR -->
+<div id="wr-panel-tabel" style="display: none;">
+<table class="data-table">
+<thead>
+<tr>
+<th style="width: 8%;">No</th>
+<th style="width: 24%;">Nama Wilayah Rohani</th>
+<th style="width: 20%;">Ketua WR</th>
+<th style="width: 16%;">Zona / Lingkungan</th>
+<th style="width: 10%;">KK</th>
+<th style="width: 10%;">Jiwa</th>
+<th style="width: 12%;">Profil</th>
+</tr>
+</thead>
+<tbody id="wr-tabel-body"></tbody>
+</table>
+</div>
+</div>
+
+<!-- =====================================================================
+WINDOW 5: KELOMPOK KATEGORIAL (24 KATEGORIAL + PROFIL + STATISTIK)
+====================================================================== -->
+<div id="kategorial" class="section-box page-window">
+<div class="window-toolbar sans">
+<table class="window-toolbar-table">
+<tbody>
+<tr>
+<td><strong>Halaman Aktif:</strong> Direktori &amp; Statistik 24 Kelompok Kategorial</td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">← Beranda</button>
+<button type="button" class="btn-win-nav gold" onclick="bukaPanelAdminDenganTab('kategorial')">✎ Edit Kategorial (Admin)</button>
+<button type="button" class="btn-win-nav" onclick="bukaDiTabBaru('kategorial')">↗ Window Baru</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+
+<h2 class="section-title">24 Kelompok Kategorial &amp; Komunitas Paroki</h2>
+<p class="section-desc">Wadah pembinaan iman, kerasulan awam, liturgi, dan pelayanan sosial berdasarkan usia serta panggilan hidup. Klik tombol <strong>Profil &amp; Pengurus</strong> pada setiap kelompok untuk melihat detail dan tautan profil.</p>
+
+<!-- KPI STATISTIK KATEGORIAL -->
+<div id="kat-stat-kpi" class="stat-summary-grid sans"></div>
+
+<!-- SUB-TAB NAVIGASI KATEGORIAL -->
+<div class="subtab-bar sans">
+<button type="button" id="kat-subbtn-kartu" class="subtab-btn active" onclick="pilihSubtabKat('kartu')">🗂 Kartu &amp; Link Profil (24 Kategorial)</button>
+<button type="button" id="kat-subbtn-statistik" class="subtab-btn" onclick="pilihSubtabKat('statistik')">📊 Grafik &amp; Statistik Kategorial</button>
+<button type="button" id="kat-subbtn-tabel" class="subtab-btn" onclick="pilihSubtabKat('tabel')">📋 Tabel Rekapitulasi Kategorial</button>
+</div>
+
+<!-- SUB-PANEL 1: KARTU & PENCARIAN KATEGORIAL -->
+<div id="kat-panel-kartu">
+<div class="filter-bar sans">
+<input id="cari-kat-input" type="text" class="form-control" style="max-width: 340px;" placeholder="🔍 Cari nama kelompok, koordinator, atau bidang..." oninput="renderHalamanKategorial()">
+<select id="filter-kat-bidang" class="form-control" style="max-width: 240px;" onchange="renderHalamanKategorial()">
+<option value="SEMUA">Semua Bidang Pelayanan</option>
+<option value="Liturgi & Peribadatan">Liturgi &amp; Peribadatan</option>
+<option value="Kategorial Usia & Keluarga">Kategorial Usia &amp; Keluarga</option>
+<option value="Kerasulan & Doa">Kerasulan &amp; Doa</option>
+<option value="Sosial & Kemasyarakatan">Sosial &amp; Kemasyarakatan</option>
+</select>
+<span id="kat-filter-count" style="font-size: 12.5px; font-weight: bold; color: #8B1E24;"></span>
+</div>
+<div id="kat-cards-grid" class="unit-grid sans"></div>
+</div>
+
+<!-- SUB-PANEL 2: GRAFIK & STATISTIK KATEGORIAL -->
+<div id="kat-panel-statistik" style="display: none;">
+<div id="kat-statistik-container" class="sans"></div>
+</div>
+
+<!-- SUB-PANEL 3: TABEL REKAPITULASI KATEGORIAL -->
+<div id="kat-panel-tabel" style="display: none;">
+<table class="data-table">
+<thead>
+<tr>
+<th style="width: 7%;">No</th>
+<th style="width: 26%;">Nama Kelompok Kategorial</th>
+<th style="width: 19%;">Bidang</th>
+<th style="width: 20%;">Ketua / Koordinator</th>
+<th style="width: 14%;">Anggota Aktif</th>
+<th style="width: 14%;">Profil</th>
+</tr>
+</thead>
+<tbody id="kat-tabel-body"></tbody>
+</table>
+</div>
+</div>
+
+<!-- =====================================================================
+WINDOW 6: PROFIL PAROKI
+====================================================================== -->
 <div id="profil-paroki" class="section-box page-window">
 <div class="window-toolbar sans">
 <table class="window-toolbar-table">
 <tbody>
 <tr>
-<td><strong>Halaman Aktif:</strong> Profil Paroki, Pastor &amp;
-Wilayah Rohani</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Kembali ke Beranda</button> <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('profil-paroki')">↗ Buka Window Baru</button> </td>
+<td><strong>Halaman Aktif:</strong> Profil Paroki, Pastor &amp; Dewan Pastoral Paroki</td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">← Kembali ke Beranda</button>
+<button type="button" class="btn-win-nav" onclick="bukaDiTabBaru('profil-paroki')">↗ Buka Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
 </div>
-<h2 class="section-title">Profil Paroki, Pastor &amp; Wilayah Rohani</h2>
-<p> Berada di jantung Kota Tomohon yang sejuk di dataran tinggi
-Minahasa, <strong>Paroki Roh Kudus Tomohon</strong> merupakan bagian
-dari Kevikepan Tomohon, Keuskupan Manado. Paroki ini menjadi pusat
-persekutuan iman Katolik yang berakar pada Ekaristi serta semangat
-persaudaraan <em>“Si Tou Timou Tumou Tou”</em>. </p>
+<h2 class="section-title">Profil Paroki, Pastor &amp; Dewan Pastoral Paroki (DPP)</h2>
+<p>Berada di jantung Kota Tomohon yang sejuk di dataran tinggi Minahasa, <strong>Paroki Roh Kudus Tomohon</strong> merupakan bagian dari Kevikepan Tomohon, Keuskupan Manado. Paroki ini menjadi pusat persekutuan iman Katolik yang berakar pada Ekaristi serta semangat persaudaraan <em>“Si Tou Timou Tumou Tou”</em>.</p>
 <table class="two-col">
 <tbody>
 <tr>
 <td class="col">
 <div class="info-card">
 <h3>Visi Paroki</h3>
-<p style="margin: 0pt; font-size: 14px;"> Menjadi komunitas basis
-umat beriman yang hidup dalam tuntunan Roh Kudus, berakar pada
-Ekaristi, dan menjadi saksi kasih Kristus di tengah masyarakat. </p>
+<p style="margin: 0pt; font-size: 14px;">Menjadi komunitas basis umat beriman yang hidup dalam tuntunan Roh Kudus, berakar pada Ekaristi, dan menjadi saksi kasih Kristus di tengah masyarakat.</p>
 </div>
 </td>
 <td class="col">
 <div class="info-card">
 <h3>Misi Paroki</h3>
-<p style="margin: 0pt; font-size: 14px;"> Mengembangkan liturgi
-yang hidup, memperdalam katekese keluarga, memberdayakan OMK, dan
-menggalang solidaritas sosial lintas umat. </p>
+<p style="margin: 0pt; font-size: 14px;">Mengembangkan liturgi yang hidup, memperdalam katekese keluarga, memberdayakan OMK, dan menggalang solidaritas sosial lintas umat.</p>
 </div>
 </td>
 </tr>
 </tbody>
 </table>
-<h3 class="sub-heading sans">Gembala Paroki &amp; Pengurus Inti Dewan
-Pastoral Paroki (DPP)</h3>
+<h3 class="sub-heading sans">Gembala Paroki &amp; Pengurus Inti Dewan Pastoral Paroki (DPP)</h3>
 <table class="data-table">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 38%;">Jabatan Pelayanan</th>
 <th style="width: 62%;">Nama Lengkap</th>
 </tr>
-</thead> <tbody>
+</thead>
+<tbody>
 <tr>
 <td><strong>Pastor Paroki</strong></td>
 <td>RD. Bonifasius Boro Bin Ola, Pr.</td>
@@ -1104,101 +1468,73 @@ Pastoral Paroki (DPP)</h3>
 <td>RD. Luis Bayak, Pr.</td>
 </tr>
 <tr>
-<td><strong>DPP Bidang 1</strong></td>
-<td><br>
-</td>
+<td><strong>DPP Bidang 1 (Liturgi &amp; Peribadatan)</strong></td>
+<td><em>Diisi melalui Sekretariat DPP</em></td>
 </tr>
 <tr>
-<td><strong>DPP Bidang 2</strong></td>
-<td><br>
-</td>
+<td><strong>DPP Bidang 2 (Pewartaan &amp; Katekese)</strong></td>
+<td><em>Diisi melalui Sekretariat DPP</em></td>
 </tr>
 <tr>
-<td><strong>DPP Bidang 3</strong></td>
-<td><br>
-</td>
+<td><strong>DPP Bidang 3 (Persekutuan &amp; Wilayah Rohani)</strong></td>
+<td><em>Diisi melalui Sekretariat DPP</em></td>
 </tr>
 <tr>
-<td><strong>DPP Bidang 4</strong></td>
-<td><br>
-</td>
+<td><strong>DPP Bidang 4 (Pelayanan Kasih &amp; Sosial)</strong></td>
+<td><em>Diisi melalui Sekretariat DPP</em></td>
 </tr>
 <tr>
-<td><strong>DPP Bidang 5</strong></td>
-<td><br>
-</td>
+<td><strong>DPP Bidang 5 (Kelompok Kategorial &amp; OMK)</strong></td>
+<td><em>Diisi melalui Sekretariat DPP</em></td>
 </tr>
 <tr>
-<td><strong>DPP Bidang 6</strong></td>
-<td><br>
-</td>
+<td><strong>DPP Bidang 6 (Harta Benda &amp; Sarana Prasarana)</strong></td>
+<td><em>Diisi melalui Sekretariat DPP</em></td>
 </tr>
 </tbody>
 </table>
-<h3 class="sub-heading sans">Daftar Wilayah Rohani (WR) Naungan Paroki</h3>
-<table class="data-table">
+
+<h3 class="sub-heading sans">Tautan Cepat 24 Wilayah Rohani &amp; 24 Kelompok Kategorial</h3>
+<p class="section-desc">Klik langsung nama Wilayah Rohani atau Kelompok Kategorial di bawah ini untuk membuka kartu profil lengkapnya:</p>
+<table class="two-col">
 <tbody>
 <tr>
-<td><br>
+<td class="col">
+<div class="info-card">
+<h3>24 Wilayah Rohani (WR 1 – WR 24)</h3>
+<div id="profil-quick-links-wr" class="sans" style="font-size: 12.5px; line-height: 1.9;"></div>
+</div>
 </td>
-<td><br>
-</td>
-<td><br>
-</td>
-</tr>
-<tr>
-<td><br>
-</td>
-<td><br>
-</td>
-<td><br>
-</td>
-</tr>
-<tr>
-<td><br>
-</td>
-<td><br>
-</td>
-<td><br>
-</td>
-</tr>
-<tr>
-<td><br>
-</td>
-<td><br>
-</td>
-<td><br>
-</td>
-</tr>
-<tr>
-<td><br>
-</td>
-<td><br>
-</td>
-<td><br>
+<td class="col">
+<div class="info-card">
+<h3>24 Kelompok Kategorial</h3>
+<div id="profil-quick-links-kat" class="sans" style="font-size: 12.5px; line-height: 1.9;"></div>
+</div>
 </td>
 </tr>
 </tbody>
 </table>
 </div>
-<!-- 6. WINDOW / HALAMAN 5: PANDUAN SAKRAMEN -->
+
+<!-- =====================================================================
+WINDOW 7: PANDUAN SAKRAMEN
+====================================================================== -->
 <div id="sakramen" class="section-box page-window">
 <div class="window-toolbar sans">
 <table class="window-toolbar-table">
 <tbody>
 <tr>
 <td><strong>Halaman Aktif:</strong> Panduan Penerimaan Sakramen</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Kembali ke Beranda</button> <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('sakramen')">↗ Buka Window Baru</button> </td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">← Kembali ke Beranda</button>
+<button type="button" class="btn-win-nav" onclick="bukaDiTabBaru('sakramen')">↗ Buka Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
 </div>
 <h2 class="section-title">Panduan Penerimaan Sakramen</h2>
-<p class="section-desc"> Persyaratan administrasi pelayanan sakramen
-melalui Sekretariat Paroki Roh Kudus Tomohon: </p>
+<p class="section-desc">Persyaratan administrasi pelayanan sakramen melalui Sekretariat Paroki Roh Kudus Tomohon:</p>
 <table class="two-col">
 <tbody>
 <tr>
@@ -1207,8 +1543,7 @@ melalui Sekretariat Paroki Roh Kudus Tomohon: </p>
 <h3>1. Sakramen Baptis (Bayi &amp; Dewasa)</h3>
 <ul>
 <li>Formulir pendaftaran ditandatangani Ketua Wilayah Rohani.</li>
-<li>Fotokopi Akta Kelahiran anak &amp; Surat Nikah Gereja orang
-tua.</li>
+<li>Fotokopi Akta Kelahiran anak &amp; Surat Nikah Gereja orang tua.</li>
 <li>Fotokopi Surat Baptis Wali Baptis (sudah menerima Krisma).</li>
 <li>Mengikuti rekoleksi/pembekalan orang tua &amp; wali baptis.</li>
 </ul>
@@ -1242,10 +1577,8 @@ tua.</li>
 <div class="info-card">
 <h3>4. Sakramen Perkawinan &amp; KPP</h3>
 <ul>
-<li>Mendaftar minimal <strong>3 bulan sebelum</strong> hari
-pernikahan.</li>
-<li>Surat Baptis terbaru (berlaku 6 bulan) &amp; Surat
-Keterangan Belum Menikah.</li>
+<li>Mendaftar minimal <strong>3 bulan sebelum</strong> hari pernikahan.</li>
+<li>Surat Baptis terbaru (berlaku 6 bulan) &amp; Surat Keterangan Belum Menikah.</li>
 <li>Sertifikat Kursus Persiapan Perkawinan (KPP) Kevikepan.</li>
 <li>Mengikuti Penyelidikan Kanonik bersama Pastor Paroki.</li>
 </ul>
@@ -1257,10 +1590,8 @@ Keterangan Belum Menikah.</li>
 <div class="info-card">
 <h3>5. Pengurapan Orang Sakit</h3>
 <ul>
-<li>Pelayanan darurat 24 jam bagi umat yang sakit keras atau
-lansia.</li>
-<li>Keluarga dapat langsung menghubungi Sekretariat atau Pastor
-Paroki.</li>
+<li>Pelayanan darurat 24 jam bagi umat yang sakit keras atau lansia.</li>
+<li>Keluarga dapat langsung menghubungi Sekretariat atau Pastor Paroki.</li>
 <li>Komuni Orang Sakit rutin setiap Jumat Pertama.</li>
 </ul>
 </div>
@@ -1269,8 +1600,7 @@ Paroki.</li>
 <div class="info-card">
 <h3>6. Sakramen Tobat (Pengakuan Dosa)</h3>
 <ul>
-<li>Setiap Jumat Pertama pukul 17.00 – 17.45 WITA di ruang
-pengakuan.</li>
+<li>Setiap Jumat Pertama pukul 17.00 – 17.45 WITA di ruang pengakuan.</li>
 <li>Jadwal khusus masa Adven dan Prapaskah sesuai pengumuman.</li>
 <li>Dapat membuat janji pribadi dengan Pastor di Pastoran.</li>
 </ul>
@@ -1280,78 +1610,55 @@ pengakuan.</li>
 </tbody>
 </table>
 </div>
-<!-- 7. WINDOW / HALAMAN 6: SEKRETARIAT & KONTAK -->
+
+<!-- =====================================================================
+WINDOW 8: SEKRETARIAT & KONTAK
+====================================================================== -->
 <div id="kontak" class="section-box page-window">
 <div class="window-toolbar sans">
 <table class="window-toolbar-table">
 <tbody>
 <tr>
-<td><strong>Halaman Aktif:</strong> Sekretariat Paroki &amp;
-Permohonan Intensi Misa</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Kembali ke Beranda</button> <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('kontak')">↗ Buka Window Baru</button> </td>
+<td><strong>Halaman Aktif:</strong> Sekretariat Paroki &amp; Permohonan Intensi Misa</td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">← Kembali ke Beranda</button>
+<button type="button" class="btn-win-nav" onclick="bukaDiTabBaru('kontak')">↗ Buka Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
 </div>
-<h2 class="section-title">Sekretariat Paroki &amp; Permohonan Intensi
-Misa</h2>
+<h2 class="section-title">Sekretariat Paroki &amp; Permohonan Intensi Misa</h2>
 <table class="two-col">
 <tbody>
 <tr>
 <td class="col">
 <div class="info-card">
 <h3>Informasi Kantor Sekretariat</h3>
-<p style="font-size: 14px; margin-bottom: 10px;"> <strong>Alamat
-Gereja &amp; Pastoran:</strong><br>
-Jl. Raya Tomohon, Kel. Matani, Kec. Tomohon Tengah, Kota Tomohon,
-Sulawesi Utara 95441 </p>
-<p style="font-size: 14px; margin-bottom: 10px;"> <strong>Jam
-Pelayanan Sekretariat:</strong><br>
-Senin – Jumat: 08.30 – 16.00 WITA<br>
-Sabtu: 08.30 – 13.00 WITA<br>
-<em>(Minggu &amp; Hari Libur Nasional Tutup)</em> </p>
-<p style="margin: 0pt; font-size: 14px;"> <strong>Telepon /
-WhatsApp:</strong> +62 812-4455-7890<br>
-<strong>Email:</strong> sekretariat@parokirohkudustomohon.or.id </p>
+<p style="font-size: 14px; margin-bottom: 10px;"><strong>Alamat Gereja &amp; Pastoran:</strong><br>Jl. Raya Tomohon, Kel. Matani, Kec. Tomohon Tengah, Kota Tomohon, Sulawesi Utara 95441</p>
+<p style="font-size: 14px; margin-bottom: 10px;"><strong>Jam Pelayanan Sekretariat:</strong><br>Senin – Jumat: 08.30 – 16.00 WITA<br>Sabtu: 08.30 – 13.00 WITA<br><em>(Minggu &amp; Hari Libur Nasional Tutup)</em></p>
+<p style="margin: 0pt; font-size: 14px;"><strong>Telepon / WhatsApp:</strong> +62 812-4455-7890<br><strong>Email:</strong> sekretariat@parokirohkudustomohon.or.id</p>
 </div>
 </td>
 <td class="col">
 <div class="info-card">
 <h3>Formulir Intensi Misa / Pesan</h3>
 <form id="intention-form" action="#" method="post">
-<div class="form-group"> <label for="nama">Nama Lengkap
-Pemohon:</label> <input id="nama" name="nama" class="form-control"
-placeholder="Contoh: Yohanes Wuntu" required="" type="text"> </div>
-<div class="form-group"> <label for="whatsapp">Nomor WhatsApp:</label>
-<input id="whatsapp" name="whatsapp" class="form-control"
-placeholder="Contoh: 08123456789" required="" type="text"> </div>
-<div class="form-group"> <label for="jadwal">Jadwal Misa yang
-Dituju:</label>
+<div class="form-group"><label for="nama">Nama Lengkap Pemohon:</label><input id="nama" name="nama" class="form-control" placeholder="Contoh: Yohanes Wuntu" required="" type="text"></div>
+<div class="form-group"><label for="whatsapp">Nomor WhatsApp:</label><input id="whatsapp" name="whatsapp" class="form-control" placeholder="Contoh: 08123456789" required="" type="text"></div>
+<div class="form-group">
+<label for="jadwal">Jadwal Misa yang Dituju:</label>
 <select id="jadwal" name="jadwal" class="form-control">
-<option value="Misa Harian Pagi (05.30 WITA)">Misa Harian Pagi
-(05.30 WITA)</option>
-<option value="Sabtu Sore Antisipasi (18.00 WITA)">Sabtu Sore
-Antisipasi (18.00 WITA)</option>
-<option value="Minggu Pagi I (06.00 WITA)">Minggu Pagi I (06.00
-WITA)</option>
-<option value="Minggu Pagi II Utama (08.30 WITA)">Minggu Pagi
-II Utama (08.30 WITA)</option>
-<option value="Minggu Sore (17.30 WITA)">Minggu Sore (17.30
-WITA)</option>
+<option value="Misa Harian Pagi (05.30 WITA)">Misa Harian Pagi (05.30 WITA)</option>
+<option value="Sabtu Sore Antisipasi (18.00 WITA)">Sabtu Sore Antisipasi (18.00 WITA)</option>
+<option value="Minggu Pagi I (06.00 WITA)">Minggu Pagi I (06.00 WITA)</option>
+<option value="Minggu Pagi II Utama (08.30 WITA)">Minggu Pagi II Utama (08.30 WITA)</option>
+<option value="Minggu Sore (17.30 WITA)">Minggu Sore (17.30 WITA)</option>
 </select>
 </div>
-<div class="form-group"> <label for="ujud">Ujud Doa / Intensi
-Misa:</label> <textarea id="ujud" name="ujud" rows="3"
-class="form-control"
-placeholder="Tuliskan nama yang didoakan dan ujud intensi..."
-required=""></textarea> </div>
-<button type="submit" class="btn-submit">Kirim Permohonan
-Intensi</button>
-<p id="status-pesan"
-style="margin-top: 10px; font-size: 13px; color: rgb(27, 94, 32); font-weight: bold;"></p>
+<div class="form-group"><label for="ujud">Ujud Doa / Intensi Misa:</label><textarea id="ujud" name="ujud" rows="3" class="form-control" placeholder="Tuliskan nama yang didoakan dan ujud intensi..." required=""></textarea></div>
+<button type="submit" class="btn-submit">Kirim Permohonan Intensi</button>
+<p id="status-pesan" style="margin-top: 10px; font-size: 13px; color: rgb(27, 94, 32); font-weight: bold;"></p>
 </form>
 </div>
 </td>
@@ -1360,227 +1667,167 @@ style="margin-top: 10px; font-size: 13px; color: rgb(27, 94, 32); font-weight: b
 </table>
 </div>
 </div>
+
+<!-- =====================================================================
+MODAL DETAIL PROFIL WILAYAH ROHANI / KELOMPOK KATEGORIAL + LINK SHARING
+====================================================================== -->
+<div id="profil-unit-overlay" class="profil-modal-overlay sans" onclick="if(event.target===this) tutupProfilUnit()">
+<div class="profil-modal-box">
+<div class="profil-modal-header">
+<table style="width: 100%; border-collapse: collapse;">
+<tbody>
+<tr>
+<td>
+<span id="modal-unit-badge" style="background-color: #C59B27; color: #1F1F1F; font-size: 11px; font-weight: bold; padding: 3px 9px; border-radius: 4px;">PROFIL UNIT</span>
+<h3 id="modal-unit-title" style="margin: 6px 0 2px 0; font-size: 21px; color: #FFFFFF;">Nama Unit</h3>
+<span id="modal-unit-sub" style="font-size: 12.5px; color: #F3D37A;">Keterangan Unit</span>
+</td>
+<td style="text-align: right; vertical-align: top;">
+<button type="button" class="btn-small" style="background-color: #FFFFFF; color: #8B1E24;" onclick="tutupProfilUnit()">✕ Tutup</button>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="profil-modal-body" id="modal-unit-body"></div>
+</div>
+</div>
+
 <!-- 8. FOOTER -->
 <div class="footer">
 <div class="container sans">
 <div style="margin-bottom: 10px;">
-<div class="parish-logo-wrap" style="width: 54px; height: 54px;"> <img
-src="1.png" alt="Logo Paroki Roh Kudus Tomohon" class="parish-logo-img"
-onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 115%22><path d=%22M50 4 L94 18 L94 58 C94 84 74 102 50 111 C26 102 6 84 6 58 L6 18 Z%22 fill=%22%237A181E%22 stroke=%22%23E2BE57%22 stroke-width=%224%22/><rect x=%2246%22 y=%2222%22 width=%228%22 height=%2226%22 fill=%22%23E2BE57%22/><rect x=%2239%22 y=%2229%22 width=%2222%22 height=%227%22 fill=%22%23E2BE57%22/><path d=%22M26 56 C38 48 45 55 50 61 C55 55 62 48 74 56 C65 65 57 67 50 68 C43 67 35 65 26 56 Z%22 fill=%22%23FFFFFF%22/><path d=%22M50 70 L32 94 M50 70 L42 98 M50 70 L50 101 M50 70 L58 98 M50 70 L68 94%22 stroke=%22%23E2BE57%22 stroke-width=%222.5%22/></svg>';">
+<div class="parish-logo-wrap" style="width: 54px; height: 54px;">
+<img src="1.png" alt="Logo Paroki Roh Kudus Tomohon" class="parish-logo-img" onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 115%22><path d=%22M50 4 L94 18 L94 58 C94 84 74 102 50 111 C26 102 6 84 6 58 L6 18 Z%22 fill=%22%237A181E%22 stroke=%22%23E2BE57%22 stroke-width=%224%22/><rect x=%2246%22 y=%2222%22 width=%228%22 height=%2226%22 fill=%22%23E2BE57%22/><rect x=%2239%22 y=%2229%22 width=%2222%22 height=%227%22 fill=%22%23E2BE57%22/><path d=%22M26 56 C38 48 45 55 50 61 C55 55 62 48 74 56 C65 65 57 67 50 68 C43 67 35 65 26 56 Z%22 fill=%22%23FFFFFF%22/><path d=%22M50 70 L32 94 M50 70 L42 98 M50 70 L50 101 M50 70 L58 98 M50 70 L68 94%22 stroke=%22%23E2BE57%22 stroke-width=%222.5%22/></svg>';">
 </div>
 </div>
-<p
-style="margin: 0pt 0pt 6px; font-size: 15px; color: rgb(255, 255, 255);">
-<strong>Gereja Katolik Paroki Roh Kudus Tomohon • Keuskupan Manado</strong>
-</p>
-<p style="margin: 0pt 0pt 10px; color: rgb(197, 155, 39);"> “Datanglah
-ya Roh Kudus, penuhilah hati umat-Mu, dan nyalakanlah di dalamnya api
-cinta-Mu.” </p>
-<p style="margin: 0pt 0pt 10px; color: rgb(197, 14, 20);"> CopyLeft by
-: Maurice Hansen Montolalu </p>
-<button type="button" class="btn-admin-trigger sans"
-onclick="bukaPanelAdmin()"> ⚙ Kelola Jadwal, Warta &amp; Galeri
-(Admin) </button> </div>
+<p style="margin: 0pt 0pt 6px; font-size: 15px; color: rgb(255, 255, 255);"><strong>Gereja Katolik Paroki Roh Kudus Tomohon • Keuskupan Manado</strong></p>
+<p style="margin: 0pt 0pt 10px; color: rgb(197, 155, 39);">“Datanglah ya Roh Kudus, penuhilah hati umat-Mu, dan nyalakanlah di dalamnya api cinta-Mu.”</p>
+<p style="margin: 0pt 0pt 10px; color: rgb(197, 14, 20);">CopyLeft by : Maurice Hansen Montolalu</p>
+<button type="button" class="btn-admin-trigger sans" onclick="bukaPanelAdmin()">⚙ Kelola Jadwal, WR, Kategorial &amp; GitHub (Admin)</button>
 </div>
-<!-- 9. PANEL MODAL AKSES ADMIN -->
-<div id="admin-overlay" class="admin-overlay sans"
-style="display: none;">
+</div>
+
+<!-- =====================================================================
+9. PANEL MODAL AKSES ADMIN (TERMASUK TAB 8: 24 WR & TAB 9: 24 KATEGORIAL)
+====================================================================== -->
+<div id="admin-overlay" class="admin-overlay sans" style="display: none;">
 <div class="admin-modal">
 <div class="admin-header">
 <table class="admin-header-table">
 <tbody>
 <tr>
-<td> <strong style="font-size: 18px;">Panel Admin Paroki Roh
-Kudus Tomohon</strong><br>
-<span style="font-size: 12px; color: rgb(243, 211, 122);">Semua
-Perubahan &amp; PIN Admin Tersimpan Otomatis ke GitHub</span> <br>
+<td>
+<strong style="font-size: 18px;">Panel Admin Paroki Roh Kudus Tomohon</strong><br>
+<span style="font-size: 12px; color: rgb(243, 211, 122);">Semua Perubahan (Beranda, Misa, Warta, 24 WR, 24 Kategorial, Galeri &amp; PIN) Tersimpan Otomatis ke GitHub</span>
 </td>
-<td style="text-align: right; vertical-align: top;"> <button
-type="button" class="btn-small"
-style="background-color: rgb(255, 255, 255); color: rgb(139, 30, 36);"
-onclick="tutupPanelAdmin()"> ✕ Tutup </button> <br>
+<td style="text-align: right; vertical-align: top;">
+<button type="button" class="btn-small" style="background-color: rgb(255, 255, 255); color: rgb(139, 30, 36);" onclick="tutupPanelAdmin()">✕ Tutup</button>
 </td>
 </tr>
 </tbody>
 </table>
 </div>
-<div class="admin-body"><!-- FORM LOGIN PIN ADMIN (TANPA TOMBOL DEMO) -->
+<div class="admin-body">
+<!-- FORM LOGIN PIN ADMIN -->
 <div id="admin-login-box" class="admin-card" style="display: none;">
-<h3 style="margin: 0pt 0pt 8px; color: rgb(139, 30, 36);">Masuk Akses
-Pengurus / Sekretariat Paroki</h3>
-<div class="admin-notice"> <strong>Akses Terbatas:</strong> Silakan
-masukkan PIN Admin Paroki untuk mengelola konten beranda, jadwal misa,
-warta paroki, galeri foto, maupun pengaturan PIN. </div>
+<h3 style="margin: 0pt 0pt 8px; color: rgb(139, 30, 36);">Masuk Akses Pengurus / Sekretariat Paroki</h3>
+<div class="admin-notice"><strong>Akses Terbatas:</strong> Silakan masukkan PIN Admin Paroki untuk mengelola konten beranda, jadwal misa, warta paroki, 24 Wilayah Rohani, 24 Kelompok Kategorial, galeri foto, maupun pengaturan PIN. (PIN bawaan awal: <code>123456</code>)</div>
 <form onsubmit="prosesLoginAdmin(event)">
-<div class="form-group"> <label for="input-pin-admin">Masukkan PIN
-Admin:</label> <input id="input-pin-admin" class="form-control"
-placeholder="Masukkan PIN Admin" style="max-width: 260px;" required=""
-type="password"> </div>
-<p id="pesan-login-admin"
-style="margin: 4px 0pt 10px; color: rgb(183, 28, 28); font-size: 13px; font-weight: bold;"></p>
-<button type="submit" class="btn-submit">Masuk dengan PIN</button> </form>
+<div class="form-group"><label for="input-pin-admin">Masukkan PIN Admin:</label><input id="input-pin-admin" class="form-control" placeholder="Masukkan PIN Admin" style="max-width: 260px;" required="" type="password"></div>
+<p id="pesan-login-admin" style="margin: 4px 0pt 10px; color: rgb(183, 28, 28); font-size: 13px; font-weight: bold;"></p>
+<button type="submit" class="btn-submit">Masuk dengan PIN</button>
+</form>
 </div>
+
 <!-- DASHBOARD UTAMA ADMIN -->
-<div id="admin-dashboard-box" style="display: none;"><!-- PENGATURAN KONEKSI GITHUB GLOBAL UNTUK SEMUA TAB -->
+<div id="admin-dashboard-box" style="display: none;">
+<!-- PENGATURAN KONEKSI GITHUB GLOBAL -->
 <div class="github-box">
 <table style="width: 100%; border-collapse: collapse;">
 <tbody>
 <tr>
-<td> <strong style="font-size: 14px; color: rgb(36, 41, 46);">☁
-Koneksi Penyimpanan Otomatis ke GitHub</strong> <br>
-</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-small btn-secondary" onclick="toggleFormGithubGlobal()">⚙
-Tampilkan / Sembunyikan Pengaturan GitHub</button> <br>
-</td>
+<td><strong style="font-size: 14px; color: rgb(36, 41, 46);">☁ Koneksi Penyimpanan Otomatis ke GitHub</strong></td>
+<td style="text-align: right;"><button type="button" class="btn-small btn-secondary" onclick="toggleFormGithubGlobal()">⚙ Tampilkan / Sembunyikan Pengaturan GitHub</button></td>
 </tr>
 </tbody>
 </table>
-<p style="margin: 4px 0pt 8px; font-size: 12px; color: rgb(68, 68, 68);">
-Jika koneksi GitHub sudah diisi, <strong>semua tombol Simpan Perubahan</strong>
-(termasuk perubahan <strong>PIN Admin</strong>, Konten Beranda, Jadwal
-Misa, Warta, dan Galeri) akan otomatis disimpan ke file <code>data-paroki.json</code>
-di GitHub. </p>
+<p style="margin: 4px 0pt 8px; font-size: 12px; color: rgb(68, 68, 68);">Jika koneksi GitHub sudah diisi, <strong>semua tombol Simpan Perubahan</strong> (termasuk 24 Wilayah Rohani, 24 Kelompok Kategorial, Statistik, PIN Admin, Beranda, Jadwal Misa, Warta, dan Galeri) akan otomatis disimpan ke file <code>data-paroki.json</code> di GitHub.</p>
 <div id="github-global-form-wrap">
 <table class="two-col">
 <tbody>
 <tr>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Username / Organisasi
-GitHub:</label> <input id="gh-owner" class="form-control"
-placeholder="Contoh: parokirohkudustomohon" type="text"> <br>
-</td>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Nama Repositori:</label> <input
-id="gh-repo" class="form-control" placeholder="Contoh: website-paroki"
-type="text"> <br>
-</td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Username / Organisasi GitHub:</label><input id="gh-owner" class="form-control" placeholder="Contoh: parokirohkudustomohon" type="text"></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Nama Repositori:</label><input id="gh-repo" class="form-control" placeholder="Contoh: website-paroki" type="text"></td>
 </tr>
 <tr>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Branch (Cabang):</label> <input
-id="gh-branch" class="form-control" value="main" placeholder="main"
-type="text"> <br>
-</td>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Folder Foto Galeri:</label>
-<input id="gh-folder" class="form-control" value="galeri"
-placeholder="galeri" type="text"> <br>
-</td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Branch (Cabang):</label><input id="gh-branch" class="form-control" value="main" placeholder="main" type="text"></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Folder Foto Galeri:</label><input id="gh-folder" class="form-control" value="galeri" placeholder="galeri" type="text"></td>
 </tr>
 <tr>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">File Database JSON di
-GitHub:</label> <input id="gh-json-path" class="form-control"
-value="data-paroki.json" placeholder="data-paroki.json" type="text"> <br>
-</td>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">GitHub Personal Access
-Token (PAT):</label> <input id="gh-token" class="form-control"
-placeholder="ghp_xxxxxxxxxxxx (izin repo / contents)" type="password">
-<br>
-</td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">File Database JSON di GitHub:</label><input id="gh-json-path" class="form-control" value="data-paroki.json" placeholder="data-paroki.json" type="text"></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">GitHub Personal Access Token (PAT):</label><input id="gh-token" class="form-control" placeholder="ghp_xxxxxxxxxxxx (izin repo / contents)" type="password"></td>
 </tr>
 </tbody>
 </table>
 </div>
-<div style="margin-top: 8px;"> <button type="button" class="btn-github"
-onclick="simpanPengaturanGithub()">💾 Simpan Pengaturan GitHub</button>
-<button type="button" class="btn-gold"
-onclick="simpanSemuaDataKeGithub('Sinkronisasi manual')">☁ Simpan
-Semua Perubahan ke GitHub Sekarang</button> <button type="button"
-class="btn-secondary" onclick="muatSemuaDataDariGithub(true)">⬇ Ambil
-Data Terbaru dari GitHub</button> </div>
-<p id="github-status-msg"
-style="margin: 8px 0pt 0pt; font-size: 12px; font-weight: bold; color: rgb(27, 94, 32);"></p>
+<div style="margin-top: 8px;">
+<button type="button" class="btn-github" onclick="simpanPengaturanGithub()">💾 Simpan Pengaturan GitHub</button>
+<button type="button" class="btn-gold" onclick="simpanSemuaDataKeGithub('Sinkronisasi manual')">☁ Simpan Semua Perubahan ke GitHub Sekarang</button>
+<button type="button" class="btn-secondary" onclick="muatSemuaDataDariGithub(true)">⬇ Ambil Data Terbaru dari GitHub</button>
 </div>
-<div style="margin-bottom: 14px;"> <button type="button"
-class="btn-secondary" onclick="unduhHtmlTerbaru()">⬇ Unduh Cadangan
-index.html</button> <button type="button" class="btn-secondary"
-onclick="salinKodeHtmlTerbaru()">📋 Salin Kode HTML</button> <button
-type="button" class="btn-secondary" onclick="resetDataAwalHtml()">↺
-Reset ke Data Awal HTML</button> <button type="button"
-class="btn-small btn-delete" style="padding: 9px 12px;"
-onclick="keluarAdmin()">Keluar Admin</button> </div>
-<p id="admin-global-status"
-style="margin: 0pt 0pt 12px; font-size: 13px; font-weight: bold; color: rgb(27, 94, 32);"></p>
-<div class="admin-tabs"> <button type="button" id="tab-btn-beranda"
-class="admin-tab-btn active" onclick="pilihTabAdmin('beranda')">1.
-Konten Beranda</button> <button type="button" id="tab-btn-mingguan"
-class="admin-tab-btn" onclick="pilihTabAdmin('mingguan')">2. Misa
-Mingguan</button> <button type="button" id="tab-btn-harian"
-class="admin-tab-btn" onclick="pilihTabAdmin('harian')">3. Misa Harian</button>
-<button type="button" id="tab-btn-khusus" class="admin-tab-btn"
-onclick="pilihTabAdmin('khusus')">4. Jumat Pertama</button> <button
-type="button" id="tab-btn-warta" class="admin-tab-btn"
-onclick="pilihTabAdmin('warta')">5. Warta Paroki</button> <button
-type="button" id="tab-btn-galeri" class="admin-tab-btn"
-onclick="pilihTabAdmin('galeri')">6. Slide Galeri</button> <button
-type="button" id="tab-btn-pin" class="admin-tab-btn"
-onclick="pilihTabAdmin('pin')">7. Ganti PIN</button> </div>
-<!-- TAB 1: KELOLA KONTEN BERANDA -->
+<p id="github-status-msg" style="margin: 8px 0pt 0pt; font-size: 12px; font-weight: bold; color: rgb(27, 94, 32);"></p>
+</div>
+
+<div style="margin-bottom: 14px;">
+<button type="button" class="btn-secondary" onclick="unduhHtmlTerbaru()">⬇ Unduh Cadangan index.html</button>
+<button type="button" class="btn-secondary" onclick="salinKodeHtmlTerbaru()">📋 Salin Kode HTML</button>
+<button type="button" class="btn-secondary" onclick="resetDataAwalHtml()">↺ Reset ke Data Awal</button>
+<button type="button" class="btn-small btn-delete" style="padding: 9px 12px;" onclick="keluarAdmin()">Keluar Admin</button>
+</div>
+<p id="admin-global-status" style="margin: 0pt 0pt 12px; font-size: 13px; font-weight: bold; color: rgb(27, 94, 32);"></p>
+
+<div class="admin-tabs">
+<button type="button" id="tab-btn-beranda" class="admin-tab-btn active" onclick="pilihTabAdmin('beranda')">1. Beranda</button>
+<button type="button" id="tab-btn-mingguan" class="admin-tab-btn" onclick="pilihTabAdmin('mingguan')">2. Misa Mingguan</button>
+<button type="button" id="tab-btn-harian" class="admin-tab-btn" onclick="pilihTabAdmin('harian')">3. Misa Harian</button>
+<button type="button" id="tab-btn-khusus" class="admin-tab-btn" onclick="pilihTabAdmin('khusus')">4. Jumat Pertama</button>
+<button type="button" id="tab-btn-warta" class="admin-tab-btn" onclick="pilihTabAdmin('warta')">5. Warta Paroki</button>
+<button type="button" id="tab-btn-galeri" class="admin-tab-btn" onclick="pilihTabAdmin('galeri')">6. Slide Galeri</button>
+<button type="button" id="tab-btn-wr" class="admin-tab-btn" onclick="pilihTabAdmin('wr')">7. Wilayah Rohani (24)</button>
+<button type="button" id="tab-btn-kategorial" class="admin-tab-btn" onclick="pilihTabAdmin('kategorial')">8. Kategorial (24)</button>
+<button type="button" id="tab-btn-pin" class="admin-tab-btn" onclick="pilihTabAdmin('pin')">9. Ganti PIN</button>
+</div>
+
+<!-- TAB 1: BERANDA -->
 <div id="tab-panel-beranda" class="admin-card" style="display: block;">
-<h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Edit Konten
-Halaman Beranda</h3>
+<h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Edit Konten Halaman Beranda</h3>
 <div class="beranda-edit-group">
 <h4>A. Banner Sambutan Utama (Hero)</h4>
-<div class="form-group"> <label for="in-beranda-badge">Teks Lencana
-Atas (Badge):</label> <input id="in-beranda-badge" class="form-control"
-type="text"> </div>
-<div class="form-group"> <label for="in-beranda-title">Judul Utama
-Banner:</label> <input id="in-beranda-title" class="form-control"
-type="text"> </div>
-<div class="form-group"> <label for="in-beranda-quote-text">Isi
-Kutipan Ayat Kitab Suci:</label> <textarea id="in-beranda-quote-text"
-rows="2" class="form-control"></textarea> </div>
+<div class="form-group"><label for="in-beranda-badge">Teks Lencana Atas (Badge):</label><input id="in-beranda-badge" class="form-control" type="text"></div>
+<div class="form-group"><label for="in-beranda-title">Judul Utama Banner:</label><input id="in-beranda-title" class="form-control" type="text"></div>
+<div class="form-group"><label for="in-beranda-quote-text">Isi Kutipan Ayat Kitab Suci:</label><textarea id="in-beranda-quote-text" rows="2" class="form-control"></textarea></div>
 <table class="two-col">
 <tbody>
 <tr>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;" for="in-beranda-quote-ref">Sumber
-Ayat:</label> <input id="in-beranda-quote-ref" class="form-control"
-placeholder="Contoh: — Kisah Para Rasul 2:4" type="text"> <br>
-</td>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;" for="in-beranda-bg-src">Gambar
-Latar Belakang Banner (File / URL):</label> <input
-id="in-beranda-bg-src" class="form-control"
-placeholder="Contoh: Picture1.jpg" type="text"> <br>
-</td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;" for="in-beranda-quote-ref">Sumber Ayat:</label><input id="in-beranda-quote-ref" class="form-control" type="text"></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;" for="in-beranda-bg-src">Gambar Latar Belakang Banner:</label><input id="in-beranda-bg-src" class="form-control" type="text"></td>
 </tr>
 </tbody>
 </table>
-<div class="form-group" style="margin-top: 8px; margin-bottom: 0pt;"> <label
-for="in-beranda-desc">Paragraf Sambutan di Bawah Kutipan:</label> <textarea
-id="in-beranda-desc" rows="2" class="form-control"></textarea> </div>
+<div class="form-group" style="margin-top: 8px; margin-bottom: 0pt;"><label for="in-beranda-desc">Paragraf Sambutan di Bawah Kutipan:</label><textarea id="in-beranda-desc" rows="2" class="form-control"></textarea></div>
 </div>
 <div class="beranda-edit-group">
 <h4>B. Judul &amp; Keterangan Seksi Galeri &amp; Akses Cepat</h4>
 <table class="two-col">
 <tbody>
 <tr>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;"
-for="in-beranda-galeri-title">Judul Seksi Galeri:</label> <input
-id="in-beranda-galeri-title" class="form-control" type="text"> <br>
-</td>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;"
-for="in-beranda-akses-title">Judul Seksi Akses Cepat:</label> <input
-id="in-beranda-akses-title" class="form-control" type="text"> <br>
-</td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;" for="in-beranda-galeri-title">Judul Seksi Galeri:</label><input id="in-beranda-galeri-title" class="form-control" type="text"></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;" for="in-beranda-akses-title">Judul Seksi Akses Cepat:</label><input id="in-beranda-akses-title" class="form-control" type="text"></td>
 </tr>
 <tr>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;"
-for="in-beranda-galeri-desc">Keterangan Seksi Galeri:</label> <textarea
-id="in-beranda-galeri-desc" rows="2" class="form-control"></textarea> <br>
-</td>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;" for="in-beranda-akses-desc">Keterangan
-Seksi Akses Cepat:</label> <textarea id="in-beranda-akses-desc"
-rows="2" class="form-control"></textarea> <br>
-</td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;" for="in-beranda-galeri-desc">Keterangan Seksi Galeri:</label><textarea id="in-beranda-galeri-desc" rows="2" class="form-control"></textarea></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;" for="in-beranda-akses-desc">Keterangan Seksi Akses Cepat:</label><textarea id="in-beranda-akses-desc" rows="2" class="form-control"></textarea></td>
 </tr>
 </tbody>
 </table>
@@ -1590,297 +1837,254 @@ rows="2" class="form-control"></textarea> <br>
 <table class="two-col">
 <tbody>
 <tr>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Kartu 1 - Judul:</label> <input
-id="in-beranda-card1-title" class="form-control" type="text"> <label
-style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 1 -
-Deskripsi:</label> <textarea id="in-beranda-card1-desc" rows="2"
-class="form-control"></textarea> <br>
-</td>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Kartu 2 - Judul:</label> <input
-id="in-beranda-card2-title" class="form-control" type="text"> <label
-style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 2 -
-Deskripsi:</label> <textarea id="in-beranda-card2-desc" rows="2"
-class="form-control"></textarea> <br>
-</td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Kartu 1 - Judul:</label><input id="in-beranda-card1-title" class="form-control" type="text"><label style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 1 - Deskripsi:</label><textarea id="in-beranda-card1-desc" rows="2" class="form-control"></textarea></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Kartu 2 - Judul:</label><input id="in-beranda-card2-title" class="form-control" type="text"><label style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 2 - Deskripsi:</label><textarea id="in-beranda-card2-desc" rows="2" class="form-control"></textarea></td>
 </tr>
 <tr>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Kartu 3 - Judul:</label> <input
-id="in-beranda-card3-title" class="form-control" type="text"> <label
-style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 3 -
-Deskripsi:</label> <textarea id="in-beranda-card3-desc" rows="2"
-class="form-control"></textarea> <br>
-</td>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Kartu 4 - Judul:</label> <input
-id="in-beranda-card4-title" class="form-control" type="text"> <label
-style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 4 -
-Deskripsi:</label> <textarea id="in-beranda-card4-desc" rows="2"
-class="form-control"></textarea> <br>
-</td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Kartu 3 - Judul:</label><input id="in-beranda-card3-title" class="form-control" type="text"><label style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 3 - Deskripsi:</label><textarea id="in-beranda-card3-desc" rows="2" class="form-control"></textarea></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Kartu 4 - Judul:</label><input id="in-beranda-card4-title" class="form-control" type="text"><label style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 4 - Deskripsi:</label><textarea id="in-beranda-card4-desc" rows="2" class="form-control"></textarea></td>
 </tr>
 </tbody>
 </table>
 </div>
-<div style="margin-top: 10px;"> <button type="button"
-class="btn-submit" onclick="simpanKontenBeranda()">✔ Simpan Perubahan
-Konten Beranda &amp; GitHub</button> <button type="button"
-class="btn-secondary" onclick="isiFormKontenBeranda()">↺ Muat Ulang
-Form</button> </div>
+<div style="margin-top: 10px;">
+<button type="button" class="btn-submit" onclick="simpanKontenBeranda()">✔ Simpan Perubahan Konten Beranda &amp; GitHub</button>
+<button type="button" class="btn-secondary" onclick="isiFormKontenBeranda()">↺ Muat Ulang Form</button>
 </div>
-<!-- TAB 2: KELOLA MISA MINGGUAN -->
+</div>
+
+<!-- TAB 2: MISA MINGGUAN -->
 <div id="tab-panel-mingguan" class="admin-card" style="display: none;">
-<h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Kelola
-Jadwal Misa Mingguan</h3>
+<h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Kelola Jadwal Misa Mingguan</h3>
 <input id="edit-idx-mingguan" value="-1" type="hidden">
 <table class="two-col">
 <tbody>
 <tr>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Hari / Waktu:</label> <input
-id="in-mingguan-hari" class="form-control"
-placeholder="Contoh: Minggu Pagi II" type="text"> <br>
-</td>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Jam (WITA):</label> <input
-id="in-mingguan-jam" class="form-control"
-placeholder="Contoh: 08.30 WITA" type="text"> <br>
-</td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Hari / Waktu:</label><input id="in-mingguan-hari" class="form-control" placeholder="Contoh: Minggu Pagi II" type="text"></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Jam (WITA):</label><input id="in-mingguan-jam" class="form-control" placeholder="Contoh: 08.30 WITA" type="text"></td>
 </tr>
 <tr>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Jenis Perayaan:</label> <input
-id="in-mingguan-jenis" class="form-control"
-placeholder="Contoh: Misa Utama Paroki &amp; BIAK" type="text"> <br>
-</td>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Tempat &amp; Keterangan:</label>
-<input id="in-mingguan-ket" class="form-control"
-placeholder="Contoh: Gereja Pusat (Koor OMK)" type="text"> <br>
-</td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Jenis Perayaan:</label><input id="in-mingguan-jenis" class="form-control" placeholder="Contoh: Misa Utama Paroki &amp; BIAK" type="text"></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Tempat &amp; Keterangan:</label><input id="in-mingguan-ket" class="form-control" placeholder="Contoh: Gereja Pusat (Koor OMK)" type="text"></td>
 </tr>
 </tbody>
 </table>
-<div style="margin: 8px 0pt 14px;"> <button type="button"
-class="btn-submit" onclick="simpanMisaMingguan()">✔ Simpan Jadwal
-Mingguan &amp; GitHub</button> <button type="button"
-class="btn-secondary" onclick="batalEditMisa('mingguan')">Batal /
-Bersihkan Form</button> </div>
+<div style="margin: 8px 0pt 14px;">
+<button type="button" class="btn-submit" onclick="simpanMisaMingguan()">✔ Simpan Jadwal Mingguan &amp; GitHub</button>
+<button type="button" class="btn-secondary" onclick="batalEditMisa('mingguan')">Batal / Bersihkan Form</button>
+</div>
 <table class="data-table">
-<thead> <tr>
-<th>Hari<br>
-</th>
-<th>Jam<br>
-</th>
-<th>Perayaan<br>
-</th>
-<th>Keterangan<br>
-</th>
-<th style="width: 125px;">Aksi<br>
-</th>
-</tr>
-</thead> <tbody id="admin-list-mingguan">
-</tbody>
+<thead><tr><th>Hari</th><th>Jam</th><th>Perayaan</th><th>Keterangan</th><th style="width: 125px;">Aksi</th></tr></thead>
+<tbody id="admin-list-mingguan"></tbody>
 </table>
 </div>
-<!-- TAB 3: KELOLA MISA HARIAN -->
+
+<!-- TAB 3: MISA HARIAN -->
 <div id="tab-panel-harian" class="admin-card" style="display: none;">
-<h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Kelola
-Jadwal Misa Harian</h3>
+<h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Kelola Jadwal Misa Harian</h3>
 <input id="edit-idx-harian" value="-1" type="hidden">
 <table class="two-col">
 <tbody>
 <tr>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Hari:</label> <input
-id="in-harian-hari" class="form-control"
-placeholder="Contoh: Senin – Sabtu" type="text"> <br>
-</td>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Jam (WITA):</label> <input
-id="in-harian-jam" class="form-control"
-placeholder="Contoh: 05.30 WITA" type="text"> <br>
-</td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Hari:</label><input id="in-harian-hari" class="form-control" placeholder="Contoh: Senin – Sabtu" type="text"></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Jam (WITA):</label><input id="in-harian-jam" class="form-control" placeholder="Contoh: 05.30 WITA" type="text"></td>
 </tr>
 <tr>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Jenis Perayaan:</label> <input
-id="in-harian-jenis" class="form-control"
-placeholder="Contoh: Misa Harian Pagi" type="text"> <br>
-</td>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Kapel / Gereja &amp;
-Keterangan:</label> <input id="in-harian-ket" class="form-control"
-placeholder="Contoh: Kapel Pusat Paroki" type="text"> <br>
-</td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Jenis Perayaan:</label><input id="in-harian-jenis" class="form-control" placeholder="Contoh: Misa Harian Pagi" type="text"></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Kapel / Gereja &amp; Keterangan:</label><input id="in-harian-ket" class="form-control" placeholder="Contoh: Kapel Pusat Paroki" type="text"></td>
 </tr>
 </tbody>
 </table>
-<div style="margin: 8px 0pt 14px;"> <button type="button"
-class="btn-submit" onclick="simpanMisaHarian()">✔ Simpan Jadwal Harian
-&amp; GitHub</button> <button type="button" class="btn-secondary"
-onclick="batalEditMisa('harian')">Batal / Bersihkan Form</button> </div>
+<div style="margin: 8px 0pt 14px;">
+<button type="button" class="btn-submit" onclick="simpanMisaHarian()">✔ Simpan Jadwal Harian &amp; GitHub</button>
+<button type="button" class="btn-secondary" onclick="batalEditMisa('harian')">Batal / Bersihkan Form</button>
+</div>
 <table class="data-table">
-<thead> <tr>
-<th>Hari<br>
-</th>
-<th>Jam<br>
-</th>
-<th>Perayaan<br>
-</th>
-<th>Kapel / Gereja<br>
-</th>
-<th style="width: 125px;">Aksi<br>
-</th>
-</tr>
-</thead> <tbody id="admin-list-harian">
-</tbody>
+<thead><tr><th>Hari</th><th>Jam</th><th>Perayaan</th><th>Kapel / Gereja</th><th style="width: 125px;">Aksi</th></tr></thead>
+<tbody id="admin-list-harian"></tbody>
 </table>
 </div>
-<!-- TAB 4: KELOLA MISA JUMAT PERTAMA & DEVOSI -->
+
+<!-- TAB 4: MISA KHUSUS -->
 <div id="tab-panel-khusus" class="admin-card" style="display: none;">
-<h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Kelola
-Jadwal Jumat Pertama, WR &amp; Devosi</h3>
+<h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Kelola Jadwal Jumat Pertama, WR &amp; Devosi</h3>
 <input id="edit-idx-khusus" value="-1" type="hidden">
-<div class="form-group"> <label>Nama Kegiatan Liturgi:</label> <input
-id="in-khusus-kegiatan" class="form-control"
-placeholder="Contoh: Misa Jumat Pertama &amp; Adorasi" type="text"> </div>
-<div class="form-group"> <label>Jadwal Pelaksanaan (Hari &amp; Jam
-WITA):</label> <input id="in-khusus-jadwal" class="form-control"
-placeholder="Contoh: Setiap Jumat Pertama, Pukul 18.00 WITA"
-type="text"> </div>
-<div class="form-group"> <label>Keterangan Pelayanan:</label> <input
-id="in-khusus-ket" class="form-control"
-placeholder="Contoh: Dilanjutkan Adorasi Sakramen Mahakudus"
-type="text"> </div>
-<div style="margin: 8px 0pt 14px;"> <button type="button"
-class="btn-submit" onclick="simpanMisaKhusus()">✔ Simpan Jadwal Khusus
-&amp; GitHub</button> <button type="button" class="btn-secondary"
-onclick="batalEditMisa('khusus')">Batal / Bersihkan Form</button> </div>
+<div class="form-group"><label>Nama Kegiatan Liturgi:</label><input id="in-khusus-kegiatan" class="form-control" type="text"></div>
+<div class="form-group"><label>Jadwal Pelaksanaan (Hari &amp; Jam WITA):</label><input id="in-khusus-jadwal" class="form-control" type="text"></div>
+<div class="form-group"><label>Keterangan Pelayanan:</label><input id="in-khusus-ket" class="form-control" type="text"></div>
+<div style="margin: 8px 0pt 14px;">
+<button type="button" class="btn-submit" onclick="simpanMisaKhusus()">✔ Simpan Jadwal Khusus &amp; GitHub</button>
+<button type="button" class="btn-secondary" onclick="batalEditMisa('khusus')">Batal / Bersihkan Form</button>
+</div>
 <table class="data-table">
-<thead> <tr>
-<th>Kegiatan Liturgi<br>
-</th>
-<th>Jadwal Pelaksanaan<br>
-</th>
-<th>Keterangan<br>
-</th>
-<th style="width: 125px;">Aksi<br>
-</th>
-</tr>
-</thead> <tbody id="admin-list-khusus">
-</tbody>
+<thead><tr><th>Kegiatan Liturgi</th><th>Jadwal Pelaksanaan</th><th>Keterangan</th><th style="width: 125px;">Aksi</th></tr></thead>
+<tbody id="admin-list-khusus"></tbody>
 </table>
 </div>
-<!-- TAB 5: KELOLA WARTA PAROKI -->
+
+<!-- TAB 5: WARTA PAROKI -->
 <div id="tab-panel-warta" class="admin-card" style="display: none;">
-<h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Kelola Warta
-Paroki &amp; Pengumuman</h3>
+<h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Kelola Warta Paroki &amp; Pengumuman</h3>
 <input id="edit-idx-warta" value="-1" type="hidden">
 <table class="two-col">
 <tbody>
 <tr>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Kategori Warta:</label> <input
-id="in-warta-kategori" class="form-control"
-placeholder="Contoh: LITURGI / SAKRAMEN / OMK" type="text"> <br>
-</td>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Tanggal / Waktu:</label> <input
-id="in-warta-tanggal" class="form-control"
-placeholder="Contoh: Minggu Ini / 6 Desember 2026" type="text"> <br>
-</td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Kategori Warta:</label><input id="in-warta-kategori" class="form-control" type="text"></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Tanggal / Waktu:</label><input id="in-warta-tanggal" class="form-control" type="text"></td>
 </tr>
 </tbody>
 </table>
-<div class="form-group"> <label>Judul Warta / Pengumuman:</label> <input
-id="in-warta-judul" class="form-control"
-placeholder="Contoh: Jadwal Petugas Liturgi &amp; Koor Akhir Pekan"
-type="text"> </div>
-<div class="form-group"> <label>Ringkasan / Isi Warta Paroki:</label> <textarea
-id="in-warta-isi" rows="3" class="form-control"
-placeholder="Tuliskan isi pengumuman paroki secara lengkap..."></textarea>
+<div class="form-group"><label>Judul Warta / Pengumuman:</label><input id="in-warta-judul" class="form-control" type="text"></div>
+<div class="form-group"><label>Ringkasan / Isi Warta Paroki:</label><textarea id="in-warta-isi" rows="3" class="form-control"></textarea></div>
+<div style="margin: 8px 0pt 14px;">
+<button type="button" class="btn-submit" onclick="simpanWartaParoki()">✔ Simpan Warta Paroki &amp; GitHub</button>
+<button type="button" class="btn-secondary" onclick="batalEditWarta()">Batal / Bersihkan Form</button>
 </div>
-<div style="margin: 8px 0pt 14px;"> <button type="button"
-class="btn-submit" onclick="simpanWartaParoki()">✔ Simpan Warta Paroki
-&amp; GitHub</button> <button type="button" class="btn-secondary"
-onclick="batalEditWarta()">Batal / Bersihkan Form</button> </div>
 <div id="admin-list-warta"></div>
 </div>
-<!-- TAB 6: KELOLA SLIDE GALERI BERANDA -->
+
+<!-- TAB 6: SLIDE GALERI -->
 <div id="tab-panel-galeri" class="admin-card" style="display: none;">
-<h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Kelola Slide
-Foto Galeri Beranda</h3>
+<h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Kelola Slide Foto Galeri Beranda</h3>
 <input id="edit-idx-galeri" value="-1" type="hidden">
-<div class="form-group"
-style="border: 1px dashed rgb(197, 155, 39); padding: 10px; background-color: rgb(251, 247, 236);">
-<label for="in-galeri-file">Pilih File Foto dari Komputer/HP (Otomatis
-Unggah ke GitHub):</label> <input id="in-galeri-file" accept="image/*"
-style="font-size: 13px; margin-bottom: 6px;" type="file"> <button
-type="button" class="btn-github" onclick="unggahFotoKeGithub()">☁
-Unggah Foto Terpilih ke GitHub</button> <span id="upload-foto-status"
-style="display: block; font-size: 12px; color: rgb(85, 85, 85); margin-top: 4px;"></span>
+<div class="form-group" style="border: 1px dashed rgb(197, 155, 39); padding: 10px; background-color: rgb(251, 247, 236);">
+<label for="in-galeri-file">Pilih File Foto dari Komputer/HP (Otomatis Unggah ke GitHub):</label>
+<input id="in-galeri-file" accept="image/*" style="font-size: 13px; margin-bottom: 6px;" type="file">
+<button type="button" class="btn-github" onclick="unggahFotoKeGithub()">☁ Unggah Foto Terpilih ke GitHub</button>
+<span id="upload-foto-status" style="display: block; font-size: 12px; color: rgb(85, 85, 85); margin-top: 4px;"></span>
 </div>
-<div class="form-group"> <label>URL Gambar / Path File (Otomatis
-terisi setelah unggah ke GitHub):</label> <input id="in-galeri-src"
-class="form-control"
-placeholder="Contoh: https://raw.githubusercontent.com/user/repo/main/galeri/foto1.jpg"
-type="text"> </div>
-<div class="form-group"> <label>Judul Foto Slide:</label> <input
-id="in-galeri-judul" class="form-control"
-placeholder="Contoh: Perayaan Ekaristi Hari Minggu" type="text"> </div>
-<div class="form-group"> <label>Keterangan Singkat Foto:</label> <input
-id="in-galeri-ket" class="form-control"
-placeholder="Contoh: Suasana perayaan misa bersama umat di Gereja Pusat Matani."
-type="text"> </div>
-<div style="margin: 8px 0pt 14px;"> <button type="button"
-class="btn-submit" onclick="simpanSlideGaleri()">✔ Simpan Slide Galeri
-&amp; GitHub</button> <button type="button" class="btn-secondary"
-onclick="batalEditGaleri()">Batal / Bersihkan Form</button> </div>
+<div class="form-group"><label>URL Gambar / Path File:</label><input id="in-galeri-src" class="form-control" type="text"></div>
+<div class="form-group"><label>Judul Foto Slide:</label><input id="in-galeri-judul" class="form-control" type="text"></div>
+<div class="form-group"><label>Keterangan Singkat Foto:</label><input id="in-galeri-ket" class="form-control" type="text"></div>
+<div style="margin: 8px 0pt 14px;">
+<button type="button" class="btn-submit" onclick="simpanSlideGaleri()">✔ Simpan Slide Galeri &amp; GitHub</button>
+<button type="button" class="btn-secondary" onclick="batalEditGaleri()">Batal / Bersihkan Form</button>
+</div>
 <table class="data-table">
-<thead> <tr>
-<th style="width: 24%;">Pratinjau &amp; URL<br>
-</th>
-<th style="width: 28%;">Judul Slide<br>
-</th>
-<th style="width: 33%;">Keterangan<br>
-</th>
-<th style="width: 15%;">Aksi<br>
-</th>
-</tr>
-</thead> <tbody id="admin-list-galeri">
-</tbody>
+<thead><tr><th style="width: 24%;">Pratinjau &amp; URL</th><th style="width: 28%;">Judul Slide</th><th style="width: 33%;">Keterangan</th><th style="width: 15%;">Aksi</th></tr></thead>
+<tbody id="admin-list-galeri"></tbody>
 </table>
 </div>
-<!-- TAB 7: GANTI PIN ADMIN (TERSIMPAN KE GITHUB) -->
+
+<!-- TAB 7: KELOLA 24 WILAYAH ROHANI (PROFIL & STATISTIK -> GITHUB) -->
+<div id="tab-panel-wr" class="admin-card" style="display: none;">
+<h3 style="margin: 0pt 0pt 8px; color: rgb(139, 30, 36);">Kelola Profil &amp; Statistik 24 Wilayah Rohani (Tersimpan ke GitHub)</h3>
+<p style="font-size: 12.5px; color: #555555; margin-bottom: 12px;">Klik tombol <strong>Edit</strong> pada Wilayah Rohani di daftar bawah untuk memperbarui nama pelindung, susunan pengurus, jadwal ibadah, serta data statistik KK &amp; Jiwa. Statistik grafik akan diperbarui secara otomatis.</p>
+<input id="edit-idx-wr" value="-1" type="hidden">
+<div style="background-color: #FAF8F5; border: 1px solid #DFD8CC; border-left: 4px solid #C59B27; padding: 14px; border-radius: 6px; margin-bottom: 14px;">
+<table class="two-col">
+<tbody>
+<tr>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Nama Wilayah Rohani:</label><input id="in-wr-nama" class="form-control" placeholder="Contoh: WR 1 - St. Petrus" type="text"></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Zona / Kelurahan:</label><input id="in-wr-zona" class="form-control" placeholder="Contoh: Matani I" type="text"></td>
+</tr>
+<tr>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Ketua Wilayah Rohani:</label><input id="in-wr-ketua" class="form-control" placeholder="Nama Ketua WR" type="text"></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Sekretaris &amp; Bendahara:</label><input id="in-wr-pengurus" class="form-control" placeholder="Sekretaris: ... | Bendahara: ..." type="text"></td>
+</tr>
+<tr>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Jumlah Kepala Keluarga (KK):</label><input id="in-wr-kk" class="form-control" type="number" min="0" placeholder="Contoh: 45"></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Jumlah Jiwa (Umat):</label><input id="in-wr-jiwa" class="form-control" type="number" min="0" placeholder="Contoh: 168"></td>
+</tr>
+<tr>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Pria / Wanita / OMK / Anak (Opsional):</label><input id="in-wr-demografi" class="form-control" placeholder="Contoh: Pria: 82, Wanita: 86, OMK: 34, BIAK: 28" type="text"></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Jadwal Ibadah &amp; Kontak WA:</label><input id="in-wr-jadwal" class="form-control" placeholder="Contoh: Kamis 18.30 WITA | WA: 0812..." type="text"></td>
+</tr>
+</tbody>
+</table>
+<div class="form-group" style="margin-top: 6px; margin-bottom: 0;">
+<label style="font-size: 12px; font-weight: bold;">Profil Singkat &amp; Sejarah / Wilayah Pelayanan:</label>
+<textarea id="in-wr-profil" rows="2" class="form-control" placeholder="Deskripsi singkat profil Wilayah Rohani..."></textarea>
+</div>
+<div style="margin-top: 10px;">
+<button type="button" class="btn-submit" onclick="simpanWilayahRohani()">✔ Simpan Wilayah Rohani &amp; GitHub</button>
+<button type="button" class="btn-secondary" onclick="batalEditWR()">Batal / Bersihkan Form</button>
+</div>
+</div>
+<table class="data-table">
+<thead>
+<tr>
+<th style="width: 24%;">Wilayah Rohani</th>
+<th style="width: 22%;">Ketua WR</th>
+<th style="width: 16%;">Zona</th>
+<th style="width: 16%;">Statistik (KK/Jiwa)</th>
+<th style="width: 22%;">Aksi</th>
+</tr>
+</thead>
+<tbody id="admin-list-wr"></tbody>
+</table>
+</div>
+
+<!-- TAB 8: KELOLA 24 KELOMPOK KATEGORIAL (PROFIL & STATISTIK -> GITHUB) -->
+<div id="tab-panel-kategorial" class="admin-card" style="display: none;">
+<h3 style="margin: 0pt 0pt 8px; color: rgb(139, 30, 36);">Kelola Profil &amp; Statistik 24 Kelompok Kategorial (Tersimpan ke GitHub)</h3>
+<p style="font-size: 12.5px; color: #555555; margin-bottom: 12px;">Kelola profil, nama koordinator, jadwal pertemuan, serta jumlah anggota aktif untuk 24 Kelompok Kategorial Paroki.</p>
+<input id="edit-idx-kat" value="-1" type="hidden">
+<div style="background-color: #FAF8F5; border: 1px solid #DFD8CC; border-left: 4px solid #C59B27; padding: 14px; border-radius: 6px; margin-bottom: 14px;">
+<table class="two-col">
+<tbody>
+<tr>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Nama Kelompok Kategorial:</label><input id="in-kat-nama" class="form-control" placeholder="Contoh: Orang Muda Katolik (OMK)" type="text"></td>
+<td class="col">
+<label style="font-size: 12px; font-weight: bold;">Bidang Pelayanan:</label>
+<select id="in-kat-bidang" class="form-control">
+<option value="Liturgi & Peribadatan">Liturgi &amp; Peribadatan</option>
+<option value="Kategorial Usia & Keluarga">Kategorial Usia &amp; Keluarga</option>
+<option value="Kerasulan & Doa">Kerasulan &amp; Doa</option>
+<option value="Sosial & Kemasyarakatan">Sosial &amp; Kemasyarakatan</option>
+</select>
+</td>
+</tr>
+<tr>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Ketua / Koordinator:</label><input id="in-kat-ketua" class="form-control" placeholder="Nama Ketua / Koordinator" type="text"></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Pengurus Inti &amp; Pendamping:</label><input id="in-kat-pengurus" class="form-control" placeholder="Sekretaris: ... | Pendamping: ..." type="text"></td>
+</tr>
+<tr>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Jumlah Anggota Aktif:</label><input id="in-kat-anggota" class="form-control" type="number" min="0" placeholder="Contoh: 120"></td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">Jadwal Kegiatan &amp; Kontak WA:</label><input id="in-kat-jadwal" class="form-control" placeholder="Contoh: Setiap Sabtu 19.00 WITA | WA: 0812..." type="text"></td>
+</tr>
+</tbody>
+</table>
+<div class="form-group" style="margin-top: 6px; margin-bottom: 0;">
+<label style="font-size: 12px; font-weight: bold;">Profil, Visi &amp; Program Kerja Utama:</label>
+<textarea id="in-kat-profil" rows="2" class="form-control" placeholder="Deskripsi profil dan kegiatan kelompok kategorial..."></textarea>
+</div>
+<div style="margin-top: 10px;">
+<button type="button" class="btn-submit" onclick="simpanKategorial()">✔ Simpan Kelompok Kategorial &amp; GitHub</button>
+<button type="button" class="btn-secondary" onclick="batalEditKat()">Batal / Bersihkan Form</button>
+</div>
+</div>
+<table class="data-table">
+<thead>
+<tr>
+<th style="width: 26%;">Kelompok Kategorial</th>
+<th style="width: 20%;">Bidang</th>
+<th style="width: 20%;">Koordinator</th>
+<th style="width: 12%;">Anggota</th>
+<th style="width: 22%;">Aksi</th>
+</tr>
+</thead>
+<tbody id="admin-list-kat"></tbody>
+</table>
+</div>
+
+<!-- TAB 9: GANTI PIN ADMIN -->
 <div id="tab-panel-pin" class="admin-card" style="display: none;">
-<h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Pengaturan
-Keamanan PIN Admin (Tersimpan ke GitHub)</h3>
-<p style="font-size: 13px; color: rgb(85, 85, 85);"> PIN Admin baru
-akan dienkripsi (SHA-256) dan otomatis disimpan ke <strong>GitHub</strong>
-(<code>data-paroki.json</code>) serta browser lokal sehingga langsung
-berlaku di semua perangkat pengurus. </p>
-<div class="form-group"> <label for="in-pin-baru">PIN Baru (minimal 4
-angka/karakter):</label> <input id="in-pin-baru" class="form-control"
-style="max-width: 260px;" placeholder="Masukkan PIN baru"
-type="password"> </div>
-<div class="form-group"> <label for="in-pin-konfirmasi">Konfirmasi PIN
-Baru:</label> <input id="in-pin-konfirmasi" class="form-control"
-style="max-width: 260px;" placeholder="Ketik ulang PIN baru"
-type="password"> </div>
-<button type="button" class="btn-submit" onclick="simpanPinBaru()">✔
-Simpan PIN Baru &amp; Sinkron ke GitHub</button> </div>
+<h3 style="margin: 0pt 0pt 10px; color: rgb(139, 30, 36);">Pengaturan Keamanan PIN Admin (Tersimpan ke GitHub)</h3>
+<p style="font-size: 13px; color: rgb(85, 85, 85);">PIN Admin baru akan dienkripsi (SHA-256) dan otomatis disimpan ke <strong>GitHub</strong> (<code>data-paroki.json</code>) serta browser lokal sehingga langsung berlaku di semua perangkat pengurus.</p>
+<div class="form-group"><label for="in-pin-baru">PIN Baru (minimal 4 angka/karakter):</label><input id="in-pin-baru" class="form-control" style="max-width: 260px;" placeholder="Masukkan PIN baru" type="password"></div>
+<div class="form-group"><label for="in-pin-konfirmasi">Konfirmasi PIN Baru:</label><input id="in-pin-konfirmasi" class="form-control" style="max-width: 260px;" placeholder="Ketik ulang PIN baru" type="password"></div>
+<button type="button" class="btn-submit" onclick="simpanPinBaru()">✔ Simpan PIN Baru &amp; Sinkron ke GitHub</button>
 </div>
 </div>
 </div>
 </div>
+
 <!-- =====================================================================
-SCRIPT PENGELOLA WINDOW TAB, BERANDA, JADWAL, WARTA, GALERI & GITHUB
-===================================================================== -->
+SCRIPT PENGELOLA WINDOW TAB, 24 WR, 24 KATEGORIAL, STATISTIK & GITHUB
+====================================================================== -->
 <script type="text/javascript">
-var STORAGE_KEY_DATA = "paroki_roh_kudus_tomohon_data_v5";
+var STORAGE_KEY_DATA = "paroki_roh_kudus_tomohon_data_v6";
 var STORAGE_KEY_PIN = "paroki_roh_kudus_tomohon_pin_v2";
 var STORAGE_KEY_GH_CFG = "paroki_roh_kudus_gh_cfg_v1";
 var STORAGE_KEY_GH_TOKEN = "paroki_roh_kudus_gh_token_v1";
@@ -1895,7 +2099,7 @@ var intervalAutoSlide = null;
 var slideDijeda = false;
 
 function escapeHtml(teks) {
-if (!teks) return "";
+if (teks === null || teks === undefined) return "";
 return String(teks)
 .replace(/&/g, "&amp;")
 .replace(/</g, "&lt;")
@@ -1908,7 +2112,70 @@ return btoa(unescape(encodeURIComponent(str)));
 }
 
 // =====================================================================
-// HASH PIN ADMIN (SHA-256 + FALLBACK) UNTUK PENYIMPANAN AMAN DI GITHUB
+// DATA DUMMY DEFAULT: 24 WILAYAH ROHANI & 24 KELOMPOK KATEGORIAL
+// =====================================================================
+function buatDataDummy24WilayahRohani() {
+var daftarWR = [
+{ id: "wr-1", nama: "WR 1 - St. Petrus", zona: "Matani I", ketua: "Bpk. Petrus Wuntu", pengurus: "Sekretaris: Ibu Maria Runtu | Bendahara: Ibu Agnes Polii", kk: 48, jiwa: 176, demografi: "Pria: 86, Wanita: 90, OMK: 34, BIAK: 26", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0101", profil: "Wilayah Rohani St. Petrus meliputi umat di Kelurahan Matani Satu bagian utara. Aktif dalam ibadah sabda mingguan, koor wilayah, dan pelayanan sosial diakonia." },
+{ id: "wr-2", nama: "WR 2 - St. Paulus", zona: "Matani I", ketua: "Bpk. Paulus Lengkong", pengurus: "Sekretaris: Sdri. Clara Wenas | Bendahara: Ibu Martha Sumampouw", kk: 44, jiwa: 162, demografi: "Pria: 79, Wanita: 83, OMK: 31, BIAK: 24", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0102", profil: "Wilayah Rohani St. Paulus berada di sekitar pusat Kelurahan Matani Satu dengan semangat pewartaan dan katekese keluarga." },
+{ id: "wr-3", nama: "WR 3 - St. Yohanes Penginjil", zona: "Matani II", ketua: "Bpk. Yohanes Mongdong", pengurus: "Sekretaris: Ibu Theresia Kowaas | Bendahara: Ibu Lucia Tumbel", kk: 52, jiwa: 194, demografi: "Pria: 95, Wanita: 99, OMK: 40, BIAK: 30", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0103", profil: "Wilayah Rohani St. Yohanes Penginjil dikenal dengan pembinaan kitab suci keluarga dan partisipasi aktif OMK dalam liturgi paroki." },
+{ id: "wr-4", nama: "WR 4 - St. Andreas", zona: "Matani II", ketua: "Bpk. Andreas Pondaag", pengurus: "Sekretaris: Bpk. Stefanus Rorong | Bendahara: Ibu Veronika Lasut", kk: 39, jiwa: 145, demografi: "Pria: 71, Wanita: 74, OMK: 27, BIAK: 21", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0104", profil: "Komunitas umat di Matani Dua bagian selatan yang menjunjung tinggi gotong royong dan devosi kepada Bunda Maria." },
+{ id: "wr-5", nama: "WR 5 - St. Yakobus", zona: "Matani III", ketua: "Bpk. Yakobus Tendean", pengurus: "Sekretaris: Ibu Elisabeth Mandagi | Bendahara: Ibu Christina Wowor", kk: 46, jiwa: 171, demografi: "Pria: 84, Wanita: 87, OMK: 32, BIAK: 25", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0105", profil: "Wilayah Rohani St. Yakobus di Matani Tiga aktif menyelenggarakan doa rosario bergilir dan kunjungan kasih bagi lansia." },
+{ id: "wr-6", nama: "WR 6 - St. Tomas", zona: "Matani III", ketua: "Bpk. Tomas Karundeng", pengurus: "Sekretaris: Sdr. Fransiskus Runtuwene | Bendahara: Ibu Helena Supit", kk: 41, jiwa: 153, demografi: "Pria: 75, Wanita: 78, OMK: 29, BIAK: 22", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0106", profil: "Wilayah Rohani St. Tomas membina keluarga muda Katolik serta mendampingi kegiatan BIAK secara rutin setiap hari Minggu." },
+{ id: "wr-7", nama: "WR 7 - St. Matius", zona: "Kolongan", ketua: "Bpk. Matius Sondakh", pengurus: "Sekretaris: Ibu Bernadeth Palit | Bendahara: Ibu Cecilia Pangemanan", kk: 55, jiwa: 205, demografi: "Pria: 101, Wanita: 104, OMK: 43, BIAK: 31", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0107", profil: "Salah satu wilayah rohani terbesar di Kelurahan Kolongan dengan tradisi paduan suara dan pelayanan lektor yang kuat." },
+{ id: "wr-8", nama: "WR 8 - St. Markus", zona: "Kolongan", ketua: "Bpk. Markus Tumewu", pengurus: "Sekretaris: Bpk. Antonius Waworuntu | Bendahara: Ibu Yuliana Kaunang", kk: 43, jiwa: 159, demografi: "Pria: 78, Wanita: 81, OMK: 30, BIAK: 23", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0108", profil: "Wilayah Rohani St. Markus menghimpun umat di sekitar Kolongan Satu dan aktif dalam solidaritas dana duka serta kesehatan umat." },
+{ id: "wr-9", nama: "WR 9 - St. Lukas", zona: "Kolongan", ketua: "Bpk. Lukas Kalalo", pengurus: "Sekretaris: Ibu Monika Turangan | Bendahara: Ibu Katarina Mamuaja", kk: 49, jiwa: 182, demografi: "Pria: 89, Wanita: 93, OMK: 36, BIAK: 27", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0109", profil: "Wilayah Rohani St. Lukas meneladani semangat pelayanan kasih kepada sesama dan pendampingan katekumen." },
+{ id: "wr-10", nama: "WR 10 - St. Filipus", zona: "Kamasi", ketua: "Bpk. Filipus Rumengan", pengurus: "Sekretaris: Sdri. Anastasia Kojongian | Bendahara: Ibu Rosalia Lontoh", kk: 38, jiwa: 141, demografi: "Pria: 69, Wanita: 72, OMK: 25, BIAK: 20", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0110", profil: "Wilayah Rohani St. Filipus berlokasi di Kelurahan Kamasi dengan semangat persaudaraan lingkungan yang akrab." },
+{ id: "wr-11", nama: "WR 11 - St. Bartolomeus", zona: "Kamasi", ketua: "Bpk. Bartolomeus Sanger", pengurus: "Sekretaris: Ibu Regina Watuseke | Bendahara: Ibu Beatriks Tangkere", kk: 42, jiwa: 156, demografi: "Pria: 76, Wanita: 80, OMK: 28, BIAK: 24", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0111", profil: "Wilayah Rohani St. Bartolomeus aktif dalam kerja bakti kebersihan gereja dan pengembangan koor lingkungan." },
+{ id: "wr-12", nama: "WR 12 - St. Simon", zona: "Kamasi", ketua: "Bpk. Simon Pangerapan", pengurus: "Sekretaris: Bpk. Hendrik Mantiri | Bendahara: Ibu Margareth Roring", kk: 36, jiwa: 134, demografi: "Pria: 65, Wanita: 69, OMK: 24, BIAK: 19", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0112", profil: "Wilayah Rohani St. Simon mengutamakan kerukunan antarumat beragama di wilayah Kamasi bagian timur." },
+{ id: "wr-13", nama: "WR 13 - St. Yudas Tadeus", zona: "Talete I", ketua: "Bpk. Yudas Rampengan", pengurus: "Sekretaris: Ibu Angela Manoppo | Bendahara: Ibu Dorothea Lengkey", kk: 50, jiwa: 188, demografi: "Pria: 92, Wanita: 96, OMK: 38, BIAK: 29", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0113", profil: "Wilayah Rohani St. Yudas Tadeus di Talete Satu memiliki kelompok doa devosi yang rutin berkumpul setiap pekan." },
+{ id: "wr-14", nama: "WR 14 - St. Matias", zona: "Talete I", ketua: "Bpk. Matias Korompis", pengurus: "Sekretaris: Sdr. Mikhael Sumilat | Bendahara: Ibu Sofia Paat", kk: 45, jiwa: 167, demografi: "Pria: 82, Wanita: 85, OMK: 33, BIAK: 25", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0114", profil: "Wilayah Rohani St. Matias berperan aktif mendukung kegiatan kepemudaan OMK dan misdinar paroki." },
+{ id: "wr-15", nama: "WR 15 - St. Stefanus", zona: "Talete II", ketua: "Bpk. Stefanus Senduk", pengurus: "Sekretaris: Ibu Brigita Wuisan | Bendahara: Ibu Paula Kaseger", kk: 47, jiwa: 175, demografi: "Pria: 85, Wanita: 90, OMK: 35, BIAK: 26", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0115", profil: "Wilayah Rohani St. Stefanus berlokasi di Talete Dua dengan pelayanan diakonia aktif bagi keluarga prasejahtera." },
+{ id: "wr-16", nama: "WR 16 - St. Fransiskus Asisi", zona: "Talete II", ketua: "Bpk. Fransiskus Moniaga", pengurus: "Sekretaris: Ibu Klara Rompis | Bendahara: Ibu Josephine Tambuwun", kk: 53, jiwa: 198, demografi: "Pria: 97, Wanita: 101, OMK: 41, BIAK: 30", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0116", profil: "Meneladani St. Fransiskus Asisi, umat WR 16 aktif dalam gerakan peduli lingkungan hidup dan penataan taman gereja." },
+{ id: "wr-17", nama: "WR 17 - St. Antonius Padua", zona: "Paslaten I", ketua: "Bpk. Antonius Pinontoan", pengurus: "Sekretaris: Bpk. Albertus Tilaar | Bendahara: Ibu Natalia Walandouw", kk: 44, jiwa: 164, demografi: "Pria: 80, Wanita: 84, OMK: 31, BIAK: 23", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0117", profil: "Wilayah Rohani St. Antonius Padua di Paslaten Satu dikenal dengan kekompakan dalam perayaan hari raya gerejawi." },
+{ id: "wr-18", nama: "WR 18 - St. Yoseph", zona: "Paslaten I", ketua: "Bpk. Yoseph Ratu", pengurus: "Sekretaris: Ibu Felisitas Rumbajan | Bendahara: Ibu Anna Lumempouw", kk: 51, jiwa: 190, demografi: "Pria: 93, Wanita: 97, OMK: 37, BIAK: 28", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0118", profil: "Wilayah Rohani St. Yoseph menekankan keteladanan hidup berkeluarga dan pembinaan bapak-bapak Katolik." },
+{ id: "wr-19", nama: "WR 19 - Sta. Maria Ratu Rosari", zona: "Paslaten II", ketua: "Ibu Maria Magdalena Pelealu", pengurus: "Sekretaris: Sdri. Gabriella Rotinsulu | Bendahara: Ibu Imelda Kumaat", kk: 48, jiwa: 179, demografi: "Pria: 87, Wanita: 92, OMK: 35, BIAK: 27", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0119", profil: "Wilayah Rohani Sta. Maria Ratu Rosari di Paslaten Dua memiliki tradisi kuat dalam doa rosario dan ziarah rohani." },
+{ id: "wr-20", nama: "WR 20 - Sta. Theresia Kanak-Kanak Yesus", zona: "Paslaten II", ketua: "Ibu Theresia Lumenta", pengurus: "Sekretaris: Ibu Sesilia Mamahit | Bendahara: Ibu Filomena Rondonuwu", kk: 40, jiwa: 149, demografi: "Pria: 73, Wanita: 76, OMK: 28, BIAK: 22", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0120", profil: "Wilayah Rohani Sta. Theresia aktif mendampingi anak-anak sekolah minggu (BIAK) dan remaja Katolik." },
+{ id: "wr-21", nama: "WR 21 - St. Ignatius Loyola", zona: "Walilah", ketua: "Bpk. Ignatius Kumajas", pengurus: "Sekretaris: Bpk. Valentinus Pangalila | Bendahara: Ibu Skolastika Wenas", kk: 37, jiwa: 138, demografi: "Pria: 67, Wanita: 71, OMK: 26, BIAK: 20", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0121", profil: "Wilayah Rohani St. Ignatius Loyola menghimpun umat di kawasan Walilah dengan semangat pendalaman iman." },
+{ id: "wr-22", nama: "WR 22 - St. Fransiskus Xaverius", zona: "Walilah", ketua: "Bpk. Xaverius Kereh", pengurus: "Sekretaris: Ibu Kornelia Palar | Bendahara: Ibu Yosefina Sumendap", kk: 42, jiwa: 157, demografi: "Pria: 77, Wanita: 80, OMK: 30, BIAK: 23", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0122", profil: "Wilayah Rohani St. Fransiskus Xaverius memiliki semangat misioner dan kunjungan rutin kepada umat yang sakit." },
+{ id: "wr-23", nama: "WR 23 - Sta. Sesilia", zona: "Rurukan", ketua: "Ibu Sesilia Tewuh", pengurus: "Sekretaris: Sdr. Benediktus Tulung | Bendahara: Ibu Margaretha Kapoh", kk: 35, jiwa: 131, demografi: "Pria: 64, Wanita: 67, OMK: 25, BIAK: 19", jadwal: "Kamis, 18.30 WITA | WA: 0812-4401-0123", profil: "Wilayah Rohani Sta. Sesilia terkenal dengan pelayanan seni musik liturgi, mazmur, dan paduan suara wilayah." },
+{ id: "wr-24", nama: "WR 24 - St. Mikael Malaikat Agung", zona: "Rurukan", ketua: "Bpk. Mikael Rawung", pengurus: "Sekretaris: Bpk. Rafael Taroreh | Bendahara: Ibu Magdalena Kandouw", kk: 39, jiwa: 146, demografi: "Pria: 72, Wanita: 74, OMK: 27, BIAK: 21", jadwal: "Selasa, 18.30 WITA | WA: 0812-4401-0124", profil: "Wilayah Rohani St. Mikael menjadi benteng persekutuan umat di kawasan perbukitan Rurukan dengan semangat kebersamaan tinggi." }
+];
+return daftarWR;
+}
+
+function buatDataDummy24Kategorial() {
+var daftarKat = [
+{ id: "kat-1", nama: "Orang Muda Katolik (OMK)", bidang: "Kategorial Usia & Keluarga", ketua: "Sdr. Kevin Wuntu", pengurus: "Sekretaris: Sdri. Jessica Polii | Pendamping: RD. Luis Bayak, Pr.", anggota: 245, jadwal: "Sabtu, 19.00 WITA | Aula Paroki", profil: "Wadah pembinaan, kreativitas, dan pelayanan kaum muda Katolik berusia 13–35 tahun se-Paroki Roh Kudus Tomohon." },
+{ id: "kat-2", nama: "Bina Iman Anak Katolik (BIAK)", bidang: "Kategorial Usia & Keluarga", ketua: "Ibu Clara Runtuwene", pengurus: "Sekretaris: Sdri. Nadia Lengkong | Koord. Pembina: Ibu Agnes Kowaas", anggota: 310, jadwal: "Minggu, 08.30 WITA | Ruang Katekese", profil: "Pendampingan iman anak-anak usia dini hingga SD melalui sekolah minggu, katekese ceria, dan nyanyian rohani." },
+{ id: "kat-3", nama: "Serikat Kepausan Anak & Remaja Misioner (SEKAMI)", bidang: "Kategorial Usia & Keluarga", ketua: "Ibu Theresia Mandagi", pengurus: "Sekretaris: Sdri. Febiola Mongdong | Bendahara: Ibu Lucia Supit", anggota: 148, jadwal: "Minggu, 10.30 WITA | Aula Paroki", profil: "Menumbuhkan semangat misioner anak dan remaja dengan semboyan Children Helping Children (2D2K)." },
+{ id: "kat-4", nama: "Wanita Katolik Republik Indonesia (WKRI)", bidang: "Sosial & Kemasyarakatan", ketua: "Ibu Martha Sumampouw", pengurus: "Sekretaris: Ibu Veronika Lasut | Bendahara: Ibu Christina Wowor", anggota: 215, jadwal: "Sabtu ke-2, 15.00 WITA | Aula Paroki", profil: "Organisasi kemasyarakatan perempuan Katolik yang bergerak dalam pemberdayaan perempuan, pendidikan keluarga, dan bakti sosial." },
+{ id: "kat-5", nama: "Pria Katolik Paroki", bidang: "Kategorial Usia & Keluarga", ketua: "Bpk. Stefanus Rorong", pengurus: "Sekretaris: Bpk. Antonius Waworuntu | Bendahara: Bpk. Hendrik Mantiri", anggota: 185, jadwal: "Jumat ke-3, 19.00 WITA | Aula Paroki", profil: "Persekutuan kaum bapak Katolik dalam mendukung kehidupan menggereja, ketahanan keluarga, dan karya sosial paroki." },
+{ id: "kat-6", nama: "Legio Maria - Presidium Ratu Para Rasul", bidang: "Kerasulan & Doa", ketua: "Ibu Maria Runtu", pengurus: "Wakil: Ibu Elisabeth Tendean | Sekretaris: Ibu Helena Karundeng", anggota: 42, jadwal: "Selasa, 16.00 WITA | Ruang Doa", profil: "Kerasulan awam di bawah panji Bunda Maria yang melaksanakan kunjungan rumah tangga, kunjungan orang sakit, dan doa rosario." },
+{ id: "kat-7", nama: "Legio Maria - Presidium Bintang Timur", bidang: "Kerasulan & Doa", ketua: "Ibu Bernadeth Palit", pengurus: "Wakil: Ibu Cecilia Pangemanan | Sekretaris: Ibu Monika Kalalo", anggota: 38, jadwal: "Kamis, 16.00 WITA | Ruang Doa", profil: "Presidium Legio Maria yang berfokus pada pendampingan katekumen, doa penghiburan bagi keluarga berduka, dan devosi Maria." },
+{ id: "kat-8", nama: "Putra-Putri Altar (Misdinar)", bidang: "Liturgi & Peribadatan", ketua: "Sdr. Mikhael Sumilat", pengurus: "Sekretaris: Sdri. Brigita Wuisan | Pembina: Fr. Yoseph", anggota: 76, jadwal: "Sabtu, 15.30 WITA | Gereja Pusat", profil: "Pelayan altar yang mendampingi imam dalam setiap Perayaan Ekaristi harian, mingguan, maupun hari raya besar." },
+{ id: "kat-9", nama: "Paguyuban Lektor & Pemazmur Paroki", bidang: "Liturgi & Peribadatan", ketua: "Ibu Angela Manoppo", pengurus: "Sekretaris: Sdri. Anastasia Rumengan | Pelatih: Bpk. Matius Sondakh", anggota: 64, jadwal: "Jumat, 18.30 WITA | Gereja Pusat", profil: "Kelompok pelayan Sabda Tuhan yang bertugas membacakan bacaan Kitab Suci dan menyanyikan Mazmur Tanggapan dalam liturgi." },
+{ id: "kat-10", nama: "Paduan Suara Utama Paroki (Koor Roh Kudus)", bidang: "Liturgi & Peribadatan", ketua: "Bpk. Benediktus Tulung", pengurus: "Dirigen: Ibu Sesilia Tewuh | Organis: Sdr. Rafael Taroreh", anggota: 58, jadwal: "Rabu & Jumat, 19.00 WITA | Balkon Gereja", profil: "Paduan suara resmi paroki yang melayani Perayaan Ekaristi hari raya besar, tahbisan, serta festival musik gerejani." },
+{ id: "kat-11", nama: "Persekutuan Doa Pembaharuan Karismatik Katolik (PDPKK)", bidang: "Kerasulan & Doa", ketua: "Bpk. Yudas Rampengan", pengurus: "Sekretaris: Ibu Dorothea Lengkey | Bendahara: Ibu Sofia Korompis", anggota: 95, jadwal: "Rabu, 18.30 WITA | Aula Paroki", profil: "Komunitas pujian, penyembahan, dan pendalaman karunia-karunia Roh Kudus bagi pembaruan hidup iman umat." },
+{ id: "kat-12", nama: "Komunitas Tritunggal Mahakudus (KTM)", bidang: "Kerasulan & Doa", ketua: "Bpk. Albertus Tilaar", pengurus: "Sekretaris: Ibu Natalia Pinontoan | Bendahara: Ibu Anna Ratu", anggota: 54, jadwal: "Selasa ke-1 & ke-3, 19.00 WITA", profil: "Komunitas penghayatan spiritualitas Karmel dan persatuan dengan Allah Tritunggal melalui doa kontemplatif dan pelayanan." },
+{ id: "kat-13", nama: "Komunitas Kerahiman Ilahi (KKI)", bidang: "Kerasulan & Doa", ketua: "Ibu Imelda Kumaat", pengurus: "Sekretaris: Ibu Felisitas Rumbajan | Bendahara: Ibu Paula Kaseger", anggota: 88, jadwal: "Setiap Hari Pukul 15.00 WITA | Kapel", profil: "Devosan Kerahiman Ilahi yang tekun mendaraskan Koronka pukul 15.00 WITA serta melayani doa bagi orang sakit dan sakratul maut." },
+{ id: "kat-14", nama: "Marriage Encounter (ME) Distrik Tomohon", bidang: "Kategorial Usia & Keluarga", ketua: "Pasutri Bpk. Markus & Ibu Yuliana", pengurus: "Sekretaris: Pasutri Bpk. Lukas & Ibu Katarina", anggota: 68, jadwal: "Minggu ke-2, 16.00 WITA | Rumah Anggota", profil: "Gerakan pembaruan relasi suami-istri Katolik untuk membangun keluarga Kristiani yang harmonis dan penuh dialog kasih." },
+{ id: "kat-15", nama: "Kursus Evangelisasi Pribadi (KEP)", bidang: "Kerasulan & Doa", ketua: "Bpk. Ignatius Kumajas", pengurus: "Sekretaris: Ibu Skolastika Wenas | Bendahara: Ibu Kornelia Palar", anggota: 112, jadwal: "Senin, 18.30 WITA | Ruang Katekese", profil: "Wadah pembinaan kader pewarta awam agar mampu membagikan pengalaman iman dan Kabar Gembira dalam hidup sehari-hari." },
+{ id: "kat-16", nama: "Prodiakon Paroki (Pelayan Komuni Tak Biasa)", bidang: "Liturgi & Peribadatan", ketua: "Bpk. Petrus Wuntu", pengurus: "Sekretaris: Bpk. Yohanes Mongdong | Pendamping: RD. Bonifasius Boro", anggota: 48, jadwal: "Sabtu ke-1, 16.00 WITA | Pastoran", profil: "Awam terlatih yang membantu Imam membagikan Komuni Kudus saat Misa dan mengantarkan Komuni kepada umat lansia/sakit." },
+{ id: "kat-17", nama: "Tim Dekorasi Altar & Tata Bunga Gereja", bidang: "Liturgi & Peribadatan", ketua: "Ibu Rosalia Lontoh", pengurus: "Sekretaris: Ibu Regina Watuseke | Anggota Inti: Ibu Beatriks Sanger", anggota: 28, jadwal: "Sabtu Pagi, 08.00 WITA | Gereja Pusat", profil: "Pelayan keindahan rumah Tuhan yang menata rangkaian bunga khas Tomohon serta dekorasi liturgi sesuai masa gerejawi." },
+{ id: "kat-18", nama: "Paguyuban Lanjut Usia (Adiyuswa) Simeon-Hanna", bidang: "Kategorial Usia & Keluarga", ketua: "Bpk. Tomas Karundeng", pengurus: "Sekretaris: Ibu Margareth Roring | Bendahara: Ibu Josephine Tambuwun", anggota: 132, jadwal: "Jumat Pertama, 09.00 WITA | Aula Paroki", profil: "Komunitas kebersamaan, senam sehat, pemeriksaan kesehatan berkala, dan rekoleksi rohani bagi umat lanjut usia." },
+{ id: "kat-19", nama: "Kelompok Kematian & Solidaritas Duka (Rukun Duka)", bidang: "Sosial & Kemasyarakatan", ketua: "Bpk. Andreas Pondaag", pengurus: "Sekretaris: Bpk. Simon Pangerapan | Bendahara: Ibu Klara Rompis", anggota: 420, jadwal: "Siaga 24 Jam | Sekretariat Paroki", profil: "Pelayanan solidaritas penghiburan, pengurusan administrasi pemakaman, dan santunan duka bagi seluruh keluarga umat paroki." },
+{ id: "kat-20", nama: "Tim Komsos (Komunikasi Sosial & Multimedia Paroki)", bidang: "Sosial & Kemasyarakatan", ketua: "Sdr. Fransiskus Runtuwene", pengurus: "Editor: Sdri. Gabriella Rotinsulu | Dokumentasi: Sdr. Valentinus", anggota: 24, jadwal: "Minggu, 08.00 WITA | Ruang Kontrol", profil: "Mengelola siaran langsung (live streaming) Misa, dokumentasi fotografi, desain warta paroki, dan pengelolaan website resmi." },
+{ id: "kat-21", nama: "Koperasi Kredit (Credit Union) Paroki", bidang: "Sosial & Kemasyarakatan", ketua: "Bpk. Paulus Lengkong", pengurus: "Sekretaris: Ibu Maria Pelealu | Bendahara: Ibu Filomena Rondonuwu", anggota: 340, jadwal: "Senin–Sabtu, 09.00–14.00 WITA | Kantor CU", profil: "Gerakan pemberdayaan ekonomi kerakyatan berbasis solidaritas untuk meningkatkan kesejahteraan keluarga umat Katolik." },
+{ id: "kat-22", nama: "Kelompok Katekis & Pembina Iman", bidang: "Kerasulan & Doa", ketua: "Bpk. Yakobus Tendean", pengurus: "Sekretaris: Ibu Theresia Lumenta | Koord. Baptis: Ibu Sesilia Mamahit", anggota: 36, jadwal: "Minggu, 10.00 WITA | Ruang Katekese", profil: "Tenaga pengajar katekumenat calon baptis, persiapan Komuni Pertama, Krisma, serta pendampingan calon pengantin." },
+{ id: "kat-23", nama: "Gerakan Mahasiswa Katolik (GMK / PMKRI Cabang)", bidang: "Kategorial Usia & Keluarga", ketua: "Sdr. Kevin Wuntu", pengurus: "Sekretaris: Sdri. Anastasia Kojongian | Kajian: Sdr. Mikhael", anggota: 85, jadwal: "Jumat, 19.30 WITA | Wisma Mahasiswa", profil: "Wadah kaderisasi intelektual, kepemimpinan, dan pengabdian sosial mahasiswa Katolik yang berdomisili di Kota Tomohon." },
+{ id: "kat-24", nama: "Tim Sosial Ekonomi & Pengembangan Paroki (PSE)", bidang: "Sosial & Kemasyarakatan", ketua: "Bpk. Fransiskus Moniaga", pengurus: "Sekretaris: Ibu Magdalena Kandouw | Logistik: Bpk. Mikael Rawung", anggota: 32, jadwal: "Sabtu ke-4, 10.00 WITA | Sekretariat", profil: "Mengkoordinasikan aksi puasa pembangunan (APP), bantuan bencana alam, beasiswa pendidikan, dan ketahanan pangan umat." }
+];
+return daftarKat;
+}
+
+// =====================================================================
+// HASH PIN ADMIN (SHA-256 + FALLBACK)
 // =====================================================================
 function buatHashPin(pinTeks) {
 var bahan = "PRK_TOMOHON_SALT_" + String(pinTeks);
@@ -1924,7 +2191,6 @@ hex += (h.length === 1 ? "0" + h : h);
 return "sha256:" + hex;
 });
 }
-// Fallback untuk konteks non-HTTPS lokal
 var hash = 5381;
 for (var j = 0; j < bahan.length; j++) {
 hash = ((hash << 5) + hash) + bahan.charCodeAt(j);
@@ -2016,13 +2282,7 @@ var folder = document.getElementById("gh-folder").value.trim().replace(/^\/+|\/+
 var jsonPath = document.getElementById("gh-json-path").value.trim().replace(/^\/+/, "") || "data-paroki.json";
 var token = document.getElementById("gh-token").value.trim();
 
-var cfg = {
-owner: owner,
-repo: repo,
-branch: branch,
-folder: folder,
-jsonPath: jsonPath
-};
+var cfg = { owner: owner, repo: repo, branch: branch, folder: folder, jsonPath: jsonPath };
 
 try {
 localStorage.setItem(STORAGE_KEY_GH_CFG, JSON.stringify(cfg));
@@ -2047,7 +2307,7 @@ tampilkanStatusAdmin("Pengaturan koneksi GitHub berhasil disimpan.");
 }
 
 // =====================================================================
-// MENGAMBIL SELURUH DATA PAROKI & PIN DARI GITHUB (data-paroki.json)
+// SINKRONISASI BACA & TULIS SELURUH DATA PAROKI KE GITHUB
 // =====================================================================
 function muatSemuaDataDariGithub(dariAdmin) {
 var cfg = ambilKonfigurasiGithub();
@@ -2061,7 +2321,7 @@ return;
 }
 
 if (badge) badge.innerHTML = "Memuat data terbaru dari GitHub...";
-if (dariAdmin) setStatusGithub("⏳ Mengambil seluruh data paroki & PIN dari GitHub...", false);
+if (dariAdmin) setStatusGithub("⏳ Mengambil seluruh data paroki (Beranda, Misa, Warta, 24 WR, 24 Kategorial, Galeri & PIN) dari GitHub...", false);
 
 var rawUrl = "https://raw.githubusercontent.com/" +
 encodeURIComponent(cfg.owner) + "/" +
@@ -2082,9 +2342,7 @@ dataAktif.galeri = jsonData;
 } else if (jsonData && typeof jsonData === "object") {
 if (jsonData.adminPinHash) {
 dataAktif.adminPinHash = jsonData.adminPinHash;
-try {
-localStorage.setItem(STORAGE_KEY_PIN, jsonData.adminPinHash);
-} catch (e) {}
+try { localStorage.setItem(STORAGE_KEY_PIN, jsonData.adminPinHash); } catch (e) {}
 }
 if (jsonData.beranda) dataAktif.beranda = jsonData.beranda;
 if (Array.isArray(jsonData.mingguan)) dataAktif.mingguan = jsonData.mingguan;
@@ -2092,6 +2350,8 @@ if (Array.isArray(jsonData.harian)) dataAktif.harian = jsonData.harian;
 if (Array.isArray(jsonData.khusus)) dataAktif.khusus = jsonData.khusus;
 if (Array.isArray(jsonData.warta)) dataAktif.warta = jsonData.warta;
 if (Array.isArray(jsonData.galeri) && jsonData.galeri.length > 0) dataAktif.galeri = jsonData.galeri;
+if (Array.isArray(jsonData.wilayahRohani) && jsonData.wilayahRohani.length > 0) dataAktif.wilayahRohani = jsonData.wilayahRohani;
+if (Array.isArray(jsonData.kategorial) && jsonData.kategorial.length > 0) dataAktif.kategorial = jsonData.kategorial;
 }
 
 try {
@@ -2105,7 +2365,7 @@ renderDaftarAdmin();
 }
 if (badge) badge.innerHTML = "☁ Tersinkron dengan GitHub";
 if (dariAdmin) {
-setStatusGithub("✔ Berhasil memuat seluruh data terbaru (Beranda, Misa, Warta, Galeri & PIN Admin) dari GitHub.", false);
+setStatusGithub("✔ Berhasil memuat seluruh data terbaru dari GitHub.", false);
 }
 })
 .catch(function(err) {
@@ -2116,9 +2376,6 @@ setStatusGithub("⚠ Info GitHub: " + escapeHtml(err.message), true);
 });
 }
 
-// =====================================================================
-// MENYIMPAN SELURUH DATA PAROKI & PIN KE GITHUB
-// =====================================================================
 function simpanSemuaDataKeGithub(konteksPerubahan) {
 var cfg = ambilKonfigurasiGithub();
 if (!cfg.owner || !cfg.repo || !cfg.token) {
@@ -2152,7 +2409,9 @@ mingguan: dataAktif.mingguan,
 harian: dataAktif.harian,
 khusus: dataAktif.khusus,
 warta: dataAktif.warta,
-galeri: dataAktif.galeri
+galeri: dataAktif.galeri,
+wilayahRohani: dataAktif.wilayahRohani,
+kategorial: dataAktif.kategorial
 };
 var jsonString = JSON.stringify(paketData, null, 2);
 var payload = {
@@ -2193,7 +2452,7 @@ setStatusGithub("✖ Gagal menyimpan ke GitHub: " + escapeHtml(err.message), tru
 }
 
 // =====================================================================
-// MENGUNGGAH FILE FOTO DARI KOMPUTER/HP KE GITHUB REPOSITORY
+// UNGGAH FOTO GALERI KE GITHUB
 // =====================================================================
 function unggahFotoKeGithub() {
 var cfg = ambilKonfigurasiGithub();
@@ -2225,7 +2484,6 @@ var reader = new FileReader();
 reader.onload = function(e) {
 var dataUrl = e.target.result;
 var base64Content = dataUrl.split(",")[1];
-
 var namaBersih = file.name.replace(/[^a-zA-Z0-9._-]/g, "_");
 var timestamp = new Date().toISOString().replace(/[-:T.Z]/g, "").slice(0, 14);
 var namaFileFinal = timestamp + "_" + namaBersih;
@@ -2250,9 +2508,7 @@ branch: cfg.branch
 })
 .then(function(res) {
 return res.json().then(function(data) {
-if (!res.ok) {
-throw new Error(data.message || "Gagal mengunggah ke GitHub");
-}
+if (!res.ok) throw new Error(data.message || "Gagal mengunggah ke GitHub");
 return data;
 });
 })
@@ -2266,7 +2522,6 @@ document.getElementById("in-galeri-src").value = rawImageUrl;
 if (!document.getElementById("in-galeri-judul").value.trim()) {
 document.getElementById("in-galeri-judul").value = file.name.replace(/\.[^/.]+$/, "").replace(/[_-]/g, " ");
 }
-
 statusUpload.style.color = "#1B5E20";
 statusUpload.innerHTML = "✔ Foto berhasil diunggah ke GitHub! Klik 'Simpan Slide Galeri & GitHub' di bawah.";
 fileInput.value = "";
@@ -2280,27 +2535,23 @@ reader.readAsDataURL(file);
 }
 
 // =====================================================================
-// NAVIGASI WINDOW PER TAB
+// NAVIGASI WINDOW PER TAB & DEEP-LINK PROFIL WR / KATEGORIAL
 // =====================================================================
 function bukaWindowHalaman(idHalaman, event) {
-if (event) {
-event.preventDefault();
-}
-var daftarHalaman = ["beranda", "jadwal-misa", "warta-paroki", "profil-paroki", "sakramen", "kontak"];
-if (daftarHalaman.indexOf(idHalaman) === -1) {
-idHalaman = "beranda";
+if (event) event.preventDefault();
+
+var bersihId = idHalaman.split("?")[0];
+var daftarHalaman = ["beranda", "jadwal-misa", "warta-paroki", "wilayah-rohani", "kategorial", "profil-paroki", "sakramen", "kontak"];
+if (daftarHalaman.indexOf(bersihId) === -1) {
+bersihId = "beranda";
 }
 
 for (var i = 0; i < daftarHalaman.length; i++) {
 var id = daftarHalaman[i];
 var elWin = document.getElementById(id);
 var elTab = document.getElementById("nav-tab-" + id);
-if (elWin) {
-elWin.style.display = (id === idHalaman) ? "block" : "none";
-}
-if (elTab) {
-elTab.className = (id === idHalaman) ? "active-tab" : "";
-}
+if (elWin) elWin.style.display = (id === bersihId) ? "block" : "none";
+if (elTab) elTab.className = (id === bersihId) ? "active-tab" : "";
 }
 
 try {
@@ -2317,18 +2568,445 @@ var baseUrl = window.location.href.split("#")[0];
 window.open(baseUrl + "#" + idHalaman, "_blank");
 }
 
+function pilihSubtabWR(mode) {
+var modes = ["kartu", "statistik", "tabel"];
+for (var i = 0; i < modes.length; i++) {
+var m = modes[i];
+var panel = document.getElementById("wr-panel-" + m);
+var btn = document.getElementById("wr-subbtn-" + m);
+if (panel) panel.style.display = (m === mode) ? "block" : "none";
+if (btn) btn.className = (m === mode) ? "subtab-btn active" : "subtab-btn";
+}
+}
+
+function pilihSubtabKat(mode) {
+var modes = ["kartu", "statistik", "tabel"];
+for (var i = 0; i < modes.length; i++) {
+var m = modes[i];
+var panel = document.getElementById("kat-panel-" + m);
+var btn = document.getElementById("kat-subbtn-" + m);
+if (panel) panel.style.display = (m === mode) ? "block" : "none";
+if (btn) btn.className = (m === mode) ? "subtab-btn active" : "subtab-btn";
+}
+}
+
+// =====================================================================
+// MODAL PROFIL DETAIL WILAYAH ROHANI & KELOMPOK KATEGORIAL + LINK
+// =====================================================================
+function bukaProfilUnit(jenis, idx) {
+var item = (jenis === "wr") ? dataAktif.wilayahRohani[idx] : dataAktif.kategorial[idx];
+if (!item) return;
+
+var baseUrl = window.location.href.split("#")[0];
+var linkLangsung = (jenis === "wr")
+? (baseUrl + "#wilayah-rohani?profil=" + encodeURIComponent(item.id || ("wr-" + (idx + 1))))
+: (baseUrl + "#kategorial?profil=" + encodeURIComponent(item.id || ("kat-" + (idx + 1))));
+
+try {
+if (window.history && window.history.replaceState) {
+window.history.replaceState(null, "", "#" + linkLangsung.split("#")[1]);
+}
+} catch (e) {}
+
+var badgeEl = document.getElementById("modal-unit-badge");
+var titleEl = document.getElementById("modal-unit-title");
+var subEl = document.getElementById("modal-unit-sub");
+var bodyEl = document.getElementById("modal-unit-body");
+
+if (jenis === "wr") {
+var totalJiwaParoki = hitungTotalStatistik().totalJiwa || 1;
+var persentaseUmat = ((Number(item.jiwa) || 0) / totalJiwaParoki * 100).toFixed(1);
+var rataAnggotaKK = item.kk > 0 ? (Number(item.jiwa) / Number(item.kk)).toFixed(1) : "0";
+
+badgeEl.innerHTML = "WILAYAH ROHANI #" + (idx + 1) + " • ZONA " + escapeHtml(item.zona || "-").toUpperCase();
+titleEl.innerHTML = escapeHtml(item.nama);
+subEl.innerHTML = "Ketua WR: " + escapeHtml(item.ketua);
+
+bodyEl.innerHTML =
+'<div class="stat-summary-grid" style="grid-template-columns: repeat(3, 1fr); margin-bottom: 14px;">' +
+'<div class="stat-kpi-card"><span class="stat-kpi-label">Kepala Keluarga</span><span class="stat-kpi-num">' + escapeHtml(item.kk) + ' KK</span><span class="stat-kpi-sub">Rata-rata ' + rataAnggotaKK + ' jiwa/KK</span></div>' +
+'<div class="stat-kpi-card gold-theme"><span class="stat-kpi-label">Total Jiwa Umat</span><span class="stat-kpi-num">' + escapeHtml(item.jiwa) + '</span><span class="stat-kpi-sub">' + persentaseUmat + '% dari total umat paroki</span></div>' +
+'<div class="stat-kpi-card"><span class="stat-kpi-label">Jadwal Ibadah</span><span style="display:block; font-size: 13px; font-weight: bold; color: #F3D37A; margin-top: 8px;">' + escapeHtml(item.jadwal || "-") + '</span></div>' +
+'</div>' +
+'<div class="info-card" style="margin-bottom: 12px;">' +
+'<h3>Profil &amp; Gambaran Wilayah Rohani</h3>' +
+'<p style="font-size: 14px; margin-bottom: 10px;">' + escapeHtml(item.profil || "-") + '</p>' +
+'<p style="font-size: 13px; margin: 4px 0;"><strong>Susunan Pengurus Inti:</strong> ' + escapeHtml(item.pengurus || "-") + '</p>' +
+'<p style="font-size: 13px; margin: 4px 0;"><strong>Komposisi Demografi:</strong> ' + escapeHtml(item.demografi || "-") + '</p>' +
+'</div>' +
+'<div style="background-color: #FBF7EC; border: 1px solid #C59B27; border-radius: 6px; padding: 10px 12px; font-size: 12px;">' +
+'<strong>🔗 Tautan Profil Langsung (Dapat Dibagikan):</strong><br>' +
+'<input type="text" readonly class="form-control" style="font-size: 12px; margin: 6px 0;" value="' + escapeHtml(linkLangsung) + '" onclick="this.select()">' +
+'<button type="button" class="btn-win-nav" onclick="salinTeksLangsung(\'' + escapeHtml(linkLangsung).replace(/'/g, "\\'") + '\')">📋 Salin Link Profil</button> ' +
+'<button type="button" class="btn-win-nav gold" onclick="tutupProfilUnit(); bukaPanelAdminDenganTab(\'wr\', ' + idx + ')">✎ Edit Profil &amp; Statistik WR Ini</button>' +
+'</div>';
+} else {
+var totalAnggotaKat = hitungTotalStatistik().totalAnggotaKat || 1;
+var persenKat = ((Number(item.anggota) || 0) / totalAnggotaKat * 100).toFixed(1);
+
+badgeEl.innerHTML = "KELOMPOK KATEGORIAL #" + (idx + 1) + " • " + escapeHtml(item.bidang || "-").toUpperCase();
+titleEl.innerHTML = escapeHtml(item.nama);
+subEl.innerHTML = "Koordinator / Ketua: " + escapeHtml(item.ketua);
+
+bodyEl.innerHTML =
+'<div class="stat-summary-grid" style="grid-template-columns: repeat(3, 1fr); margin-bottom: 14px;">' +
+'<div class="stat-kpi-card"><span class="stat-kpi-label">Anggota Aktif</span><span class="stat-kpi-num">' + escapeHtml(item.anggota) + '</span><span class="stat-kpi-sub">' + persenKat + '% partisipasi kategorial</span></div>' +
+'<div class="stat-kpi-card gold-theme"><span class="stat-kpi-label">Bidang Pelayanan</span><span style="display:block; font-size: 13px; font-weight: bold; color: #8B1E24; margin-top: 8px;">' + escapeHtml(item.bidang || "-") + '</span></div>' +
+'<div class="stat-kpi-card"><span class="stat-kpi-label">Jadwal Pertemuan</span><span style="display:block; font-size: 13px; font-weight: bold; color: #F3D37A; margin-top: 8px;">' + escapeHtml(item.jadwal || "-") + '</span></div>' +
+'</div>' +
+'<div class="info-card" style="margin-bottom: 12px;">' +
+'<h3>Profil &amp; Program Kerja Utama</h3>' +
+'<p style="font-size: 14px; margin-bottom: 10px;">' + escapeHtml(item.profil || "-") + '</p>' +
+'<p style="font-size: 13px; margin: 4px 0;"><strong>Pengurus &amp; Pendamping:</strong> ' + escapeHtml(item.pengurus || "-") + '</p>' +
+'</div>' +
+'<div style="background-color: #FBF7EC; border: 1px solid #C59B27; border-radius: 6px; padding: 10px 12px; font-size: 12px;">' +
+'<strong>🔗 Tautan Profil Langsung (Dapat Dibagikan):</strong><br>' +
+'<input type="text" readonly class="form-control" style="font-size: 12px; margin: 6px 0;" value="' + escapeHtml(linkLangsung) + '" onclick="this.select()">' +
+'<button type="button" class="btn-win-nav" onclick="salinTeksLangsung(\'' + escapeHtml(linkLangsung).replace(/'/g, "\\'") + '\')">📋 Salin Link Profil</button> ' +
+'<button type="button" class="btn-win-nav gold" onclick="tutupProfilUnit(); bukaPanelAdminDenganTab(\'kategorial\', ' + idx + ')">✎ Edit Profil &amp; Statistik Kategorial Ini</button>' +
+'</div>';
+}
+
+document.getElementById("profil-unit-overlay").style.display = "block";
+}
+
+function tutupProfilUnit() {
+document.getElementById("profil-unit-overlay").style.display = "none";
+}
+
+function salinTeksLangsung(teks) {
+var ta = document.createElement("textarea");
+ta.value = teks;
+ta.style.position = "fixed";
+ta.style.left = "-9999px";
+document.body.appendChild(ta);
+ta.select();
+try {
+document.execCommand("copy");
+alert("Tautan profil berhasil disalin:\n" + teks);
+} catch (e) {}
+document.body.removeChild(ta);
+}
+
+// =====================================================================
+// PERHITUNGAN & RENDER STATISTIK MENARIK (WR & KATEGORIAL)
+// =====================================================================
+function hitungTotalStatistik() {
+var listWR = (dataAktif && dataAktif.wilayahRohani) ? dataAktif.wilayahRohani : [];
+var listKat = (dataAktif && dataAktif.kategorial) ? dataAktif.kategorial : [];
+
+var totalKK = 0;
+var totalJiwa = 0;
+for (var i = 0; i < listWR.length; i++) {
+totalKK += Number(listWR[i].kk) || 0;
+totalJiwa += Number(listWR[i].jiwa) || 0;
+}
+
+var totalAnggotaKat = 0;
+for (var j = 0; j < listKat.length; j++) {
+totalAnggotaKat += Number(listKat[j].anggota) || 0;
+}
+
+return {
+jumlahWR: listWR.length,
+totalKK: totalKK,
+totalJiwa: totalJiwa,
+rataJiwaWR: listWR.length > 0 ? Math.round(totalJiwa / listWR.length) : 0,
+jumlahKat: listKat.length,
+totalAnggotaKat: totalAnggotaKat,
+rataAnggotaKat: listKat.length > 0 ? Math.round(totalAnggotaKat / listKat.length) : 0
+};
+}
+
+function renderHalamanWilayahRohani() {
+var listWR = (dataAktif && dataAktif.wilayahRohani) ? dataAktif.wilayahRohani : [];
+var stat = hitungTotalStatistik();
+
+// 1. Render 4 Kartu KPI WR
+var kpiWrap = document.getElementById("wr-stat-kpi");
+if (kpiWrap) {
+kpiWrap.innerHTML =
+'<div class="stat-kpi-card"><span class="stat-kpi-label">Total Wilayah Rohani</span><span class="stat-kpi-num">' + stat.jumlahWR + ' WR</span><span class="stat-kpi-sub">Tersebar di 6 Zona Kelurahan</span></div>' +
+'<div class="stat-kpi-card gold-theme"><span class="stat-kpi-label">Total Kepala Keluarga</span><span class="stat-kpi-num">' + stat.totalKK.toLocaleString("id-ID") + ' KK</span><span class="stat-kpi-sub">Rata-rata ' + (stat.jumlahWR > 0 ? Math.round(stat.totalKK / stat.jumlahWR) : 0) + ' KK / WR</span></div>' +
+'<div class="stat-kpi-card"><span class="stat-kpi-label">Total Umat (Jiwa)</span><span class="stat-kpi-num">' + stat.totalJiwa.toLocaleString("id-ID") + '</span><span class="stat-kpi-sub">Rata-rata ' + stat.rataJiwaWR + ' jiwa / WR</span></div>' +
+'<div class="stat-kpi-card gold-theme"><span class="stat-kpi-label">Rasio Jiwa per KK</span><span class="stat-kpi-num">' + (stat.totalKK > 0 ? (stat.totalJiwa / stat.totalKK).toFixed(2) : "0") + '</span><span class="stat-kpi-sub">Anggota keluarga rata-rata</span></div>';
+}
+
+// 2. Filter Kartu WR
+var kataKunci = (document.getElementById("cari-wr-input") ? document.getElementById("cari-wr-input").value : "").toLowerCase().trim();
+var zonaFilter = document.getElementById("filter-wr-zona") ? document.getElementById("filter-wr-zona").value : "SEMUA";
+
+var gridEl = document.getElementById("wr-cards-grid");
+var countEl = document.getElementById("wr-filter-count");
+var htmlCards = "";
+var tampilCount = 0;
+
+for (var i = 0; i < listWR.length; i++) {
+var wr = listWR[i];
+var cocokZona = (zonaFilter === "SEMUA") || ((wr.zona || "").toLowerCase().indexOf(zonaFilter.toLowerCase()) !== -1);
+var teksGabung = (wr.nama + " " + wr.ketua + " " + wr.zona + " " + wr.profil).toLowerCase();
+var cocokCari = (!kataKunci) || (teksGabung.indexOf(kataKunci) !== -1);
+
+if (cocokZona && cocokCari) {
+tampilCount++;
+htmlCards +=
+'<div class="unit-card">' +
+'<div>' +
+'<span class="unit-badge">WR #' + (i + 1) + ' • ' + escapeHtml(wr.zona) + '</span>' +
+'<h3 class="unit-title"><a href="#wilayah-rohani?profil=' + escapeHtml(wr.id) + '" onclick="bukaProfilUnit(\'wr\', ' + i + '); return false;">' + escapeHtml(wr.nama) + '</a></h3>' +
+'<div class="unit-meta"><strong>Ketua:</strong> ' + escapeHtml(wr.ketua) + '<br><strong>Ibadah:</strong> ' + escapeHtml(wr.jadwal) + '</div>' +
+'</div>' +
+'<div>' +
+'<div class="unit-stats-mini"><span>🏠 <strong>' + escapeHtml(wr.kk) + '</strong> KK</span><span>👥 <strong>' + escapeHtml(wr.jiwa) + '</strong> Jiwa</span></div>' +
+'<button type="button" class="btn-win-nav" style="width: 100%; margin: 0; text-align: center;" onclick="bukaProfilUnit(\'wr\', ' + i + ')">🔗 Lihat Profil &amp; Pengurus</button>' +
+'</div>' +
+'</div>';
+}
+}
+if (gridEl) gridEl.innerHTML = htmlCards || '<p style="grid-column: 1/-1; text-align: center; color: #666;">Tidak ada Wilayah Rohani yang cocok dengan pencarian.</p>';
+if (countEl) countEl.innerHTML = "Menampilkan " + tampilCount + " dari " + listWR.length + " Wilayah Rohani";
+
+// 3. Render Tabel WR
+var tbodyWR = document.getElementById("wr-tabel-body");
+if (tbodyWR) {
+var htmlTbl = "";
+for (var t = 0; t < listWR.length; t++) {
+var w = listWR[t];
+htmlTbl += '<tr>' +
+'<td><strong>' + (t + 1) + '</strong></td>' +
+'<td><a href="#wilayah-rohani?profil=' + escapeHtml(w.id) + '" onclick="bukaProfilUnit(\'wr\', ' + t + '); return false;"><strong>' + escapeHtml(w.nama) + '</strong></a></td>' +
+'<td>' + escapeHtml(w.ketua) + '</td>' +
+'<td>' + escapeHtml(w.zona) + '</td>' +
+'<td><strong>' + escapeHtml(w.kk) + '</strong></td>' +
+'<td><strong>' + escapeHtml(w.jiwa) + '</strong></td>' +
+'<td><button type="button" class="btn-small btn-edit" onclick="bukaProfilUnit(\'wr\', ' + t + ')">Profil</button></td>' +
+'</tr>';
+}
+tbodyWR.innerHTML = htmlTbl;
+}
+
+// 4. Render Grafik Statistik Interaktif WR
+var statWrap = document.getElementById("wr-statistik-container");
+if (statWrap && listWR.length > 0) {
+var maxJiwa = 1;
+var zonaMap = {};
+var urutJiwa = listWR.slice().sort(function(a, b) { return (Number(b.jiwa) || 0) - (Number(a.jiwa) || 0); });
+
+for (var s = 0; s < listWR.length; s++) {
+var jw = Number(listWR[s].jiwa) || 0;
+if (jw > maxJiwa) maxJiwa = jw;
+var zNama = (listWR[s].zona || "Lainnya").replace(/\s+(I|II|III|1|2|3)$/i, "");
+if (!zonaMap[zNama]) zonaMap[zNama] = { kk: 0, jiwa: 0, count: 0 };
+zonaMap[zNama].kk += Number(listWR[s].kk) || 0;
+zonaMap[zNama].jiwa += jw;
+zonaMap[zNama].count += 1;
+}
+
+var htmlStat = '<table class="two-col"><tbody><tr><td class="col">' +
+'<div class="chart-panel">' +
+'<div class="chart-panel-title">🏆 Top 6 Wilayah Rohani Jumlah Umat Terbanyak</div>' +
+'<div class="chart-panel-sub">Peringkat berdasarkan jumlah jiwa terdaftar</div>';
+for (var top = 0; top < Math.min(6, urutJiwa.length); top++) {
+var itemTop = urutJiwa[top];
+var pctTop = Math.round(((Number(itemTop.jiwa) || 0) / maxJiwa) * 100);
+htmlStat += '<div class="bar-row"><div class="bar-label-wrap"><span>' + (top + 1) + '. ' + escapeHtml(itemTop.nama) + '</span><span>' + itemTop.jiwa + ' Jiwa (' + itemTop.kk + ' KK)</span></div>' +
+'<div class="bar-track"><div class="bar-fill" style="width: ' + pctTop + '%;"></div></div></div>';
+}
+htmlStat += '</div></td><td class="col">' +
+'<div class="chart-panel">' +
+'<div class="chart-panel-title">📍 Sebaran Umat Berdasarkan Zona Kelurahan</div>' +
+'<div class="chart-panel-sub">Akumulasi Kepala Keluarga &amp; Jiwa per Zona Wilayah</div>';
+
+var maxZonaJiwa = 1;
+for (var zk in zonaMap) {
+if (zonaMap[zk].jiwa > maxZonaJiwa) maxZonaJiwa = zonaMap[zk].jiwa;
+}
+for (var zKey in zonaMap) {
+var zObj = zonaMap[zKey];
+var pctZ = Math.round((zObj.jiwa / maxZonaJiwa) * 100);
+htmlStat += '<div class="bar-row"><div class="bar-label-wrap"><span>Zona ' + escapeHtml(zKey) + ' (' + zObj.count + ' WR)</span><span>' + zObj.jiwa + ' Jiwa • ' + zObj.kk + ' KK</span></div>' +
+'<div class="bar-track"><div class="bar-fill alt" style="width: ' + pctZ + '%;"></div></div></div>';
+}
+htmlStat += '</div></td></tr></tbody></table>';
+
+htmlStat += '<div class="chart-panel">' +
+'<div class="chart-panel-title">📊 Grafik Perbandingan Seluruh 24 Wilayah Rohani</div>' +
+'<div class="chart-panel-sub">Visualisasi jumlah umat (jiwa) dari WR 1 hingga WR 24 (Otomatis diperbarui saat Admin mengedit data)</div>';
+for (var all = 0; all < listWR.length; all++) {
+var wItem = listWR[all];
+var pctAll = Math.round(((Number(wItem.jiwa) || 0) / maxJiwa) * 100);
+htmlStat += '<div class="bar-row"><div class="bar-label-wrap"><span>' + escapeHtml(wItem.nama) + ' (' + escapeHtml(wItem.zona) + ')</span><span>' + wItem.kk + ' KK | <strong>' + wItem.jiwa + ' Jiwa</strong></span></div>' +
+'<div class="bar-track"><div class="bar-fill" style="width: ' + pctAll + '%;"></div></div></div>';
+}
+htmlStat += '</div>';
+
+statWrap.innerHTML = htmlStat;
+}
+}
+
+function renderHalamanKategorial() {
+var listKat = (dataAktif && dataAktif.kategorial) ? dataAktif.kategorial : [];
+var stat = hitungTotalStatistik();
+
+// 1. Render 4 Kartu KPI Kategorial
+var kpiWrap = document.getElementById("kat-stat-kpi");
+if (kpiWrap) {
+kpiWrap.innerHTML =
+'<div class="stat-kpi-card"><span class="stat-kpi-label">Kelompok Kategorial</span><span class="stat-kpi-num">' + stat.jumlahKat + ' Unit</span><span class="stat-kpi-sub">4 Bidang Pelayanan Pastoral</span></div>' +
+'<div class="stat-kpi-card gold-theme"><span class="stat-kpi-label">Total Partisipan Aktif</span><span class="stat-kpi-num">' + stat.totalAnggotaKat.toLocaleString("id-ID") + '</span><span class="stat-kpi-sub">Rata-rata ' + stat.rataAnggotaKat + ' anggota/unit</span></div>' +
+'<div class="stat-kpi-card"><span class="stat-kpi-label">Rasio Keterlibatan</span><span class="stat-kpi-num">' + (stat.totalJiwa > 0 ? Math.round((stat.totalAnggotaKat / stat.totalJiwa) * 100) : 0) + '%</span><span class="stat-kpi-sub">Terhadap total jiwa paroki</span></div>' +
+'<div class="stat-kpi-card gold-theme"><span class="stat-kpi-label">Status Basis Data</span><span style="display:block; font-size: 15px; font-weight: bold; color: #8B1E24; margin-top: 10px;">☁ GitHub Ready</span><span class="stat-kpi-sub">Dapat diedit via Panel Admin</span></div>';
+}
+
+// 2. Filter Kartu Kategorial
+var kataKunci = (document.getElementById("cari-kat-input") ? document.getElementById("cari-kat-input").value : "").toLowerCase().trim();
+var bidangFilter = document.getElementById("filter-kat-bidang") ? document.getElementById("filter-kat-bidang").value : "SEMUA";
+
+var gridEl = document.getElementById("kat-cards-grid");
+var countEl = document.getElementById("kat-filter-count");
+var htmlCards = "";
+var tampilCount = 0;
+
+for (var i = 0; i < listKat.length; i++) {
+var kt = listKat[i];
+var cocokBidang = (bidangFilter === "SEMUA") || ((kt.bidang || "") === bidangFilter);
+var teksGabung = (kt.nama + " " + kt.ketua + " " + kt.bidang + " " + kt.profil).toLowerCase();
+var cocokCari = (!kataKunci) || (teksGabung.indexOf(kataKunci) !== -1);
+
+if (cocokBidang && cocokCari) {
+tampilCount++;
+htmlCards +=
+'<div class="unit-card">' +
+'<div>' +
+'<span class="unit-badge kat">KATEGORIAL #' + (i + 1) + ' • ' + escapeHtml(kt.bidang) + '</span>' +
+'<h3 class="unit-title"><a href="#kategorial?profil=' + escapeHtml(kt.id) + '" onclick="bukaProfilUnit(\'kat\', ' + i + '); return false;">' + escapeHtml(kt.nama) + '</a></h3>' +
+'<div class="unit-meta"><strong>Koordinator:</strong> ' + escapeHtml(kt.ketua) + '<br><strong>Jadwal:</strong> ' + escapeHtml(kt.jadwal) + '</div>' +
+'</div>' +
+'<div>' +
+'<div class="unit-stats-mini"><span>👥 Anggota Aktif:</span><span><strong>' + escapeHtml(kt.anggota) + ' Orang</strong></span></div>' +
+'<button type="button" class="btn-win-nav" style="width: 100%; margin: 0; text-align: center;" onclick="bukaProfilUnit(\'kat\', ' + i + ')">🔗 Lihat Profil &amp; Pengurus</button>' +
+'</div>' +
+'</div>';
+}
+}
+if (gridEl) gridEl.innerHTML = htmlCards || '<p style="grid-column: 1/-1; text-align: center; color: #666;">Tidak ada Kelompok Kategorial yang cocok dengan pencarian.</p>';
+if (countEl) countEl.innerHTML = "Menampilkan " + tampilCount + " dari " + listKat.length + " Kelompok Kategorial";
+
+// 3. Render Tabel Kategorial
+var tbodyKat = document.getElementById("kat-tabel-body");
+if (tbodyKat) {
+var htmlTbl = "";
+for (var t = 0; t < listKat.length; t++) {
+var k = listKat[t];
+htmlTbl += '<tr>' +
+'<td><strong>' + (t + 1) + '</strong></td>' +
+'<td><a href="#kategorial?profil=' + escapeHtml(k.id) + '" onclick="bukaProfilUnit(\'kat\', ' + t + '); return false;"><strong>' + escapeHtml(k.nama) + '</strong></a></td>' +
+'<td>' + escapeHtml(k.bidang) + '</td>' +
+'<td>' + escapeHtml(k.ketua) + '</td>' +
+'<td><strong>' + escapeHtml(k.anggota) + '</strong></td>' +
+'<td><button type="button" class="btn-small btn-edit" onclick="bukaProfilUnit(\'kat\', ' + t + ')">Profil</button></td>' +
+'</tr>';
+}
+tbodyKat.innerHTML = htmlTbl;
+}
+
+// 4. Render Grafik Statistik Interaktif Kategorial
+var statWrap = document.getElementById("kat-statistik-container");
+if (statWrap && listKat.length > 0) {
+var maxAnggota = 1;
+var bidangMap = {};
+var urutAnggota = listKat.slice().sort(function(a, b) { return (Number(b.anggota) || 0) - (Number(a.anggota) || 0); });
+
+for (var s = 0; s < listKat.length; s++) {
+var ag = Number(listKat[s].anggota) || 0;
+if (ag > maxAnggota) maxAnggota = ag;
+var bNama = listKat[s].bidang || "Lainnya";
+if (!bidangMap[bNama]) bidangMap[bNama] = { anggota: 0, count: 0 };
+bidangMap[bNama].anggota += ag;
+bidangMap[bNama].count += 1;
+}
+
+var htmlStat = '<table class="two-col"><tbody><tr><td class="col">' +
+'<div class="chart-panel">' +
+'<div class="chart-panel-title">🏆 Top 6 Kelompok Kategorial Anggota Terbanyak</div>' +
+'<div class="chart-panel-sub">Kelompok kategorial dengan partisipasi aktif terbesar</div>';
+for (var top = 0; top < Math.min(6, urutAnggota.length); top++) {
+var itemTop = urutAnggota[top];
+var pctTop = Math.round(((Number(itemTop.anggota) || 0) / maxAnggota) * 100);
+htmlStat += '<div class="bar-row"><div class="bar-label-wrap"><span>' + (top + 1) + '. ' + escapeHtml(itemTop.nama) + '</span><span><strong>' + itemTop.anggota + '</strong> Anggota</span></div>' +
+'<div class="bar-track"><div class="bar-fill" style="width: ' + pctTop + '%;"></div></div></div>';
+}
+htmlStat += '</div></td><td class="col">' +
+'<div class="chart-panel">' +
+'<div class="chart-panel-title">⛪ Distribusi Anggota per Bidang Pelayanan</div>' +
+'<div class="chart-panel-sub">Komposisi keanggotaan berdasarkan 4 bidang pastoral</div>';
+
+var maxBidang = 1;
+for (var bk in bidangMap) {
+if (bidangMap[bk].anggota > maxBidang) maxBidang = bidangMap[bk].anggota;
+}
+for (var bKey in bidangMap) {
+var bObj = bidangMap[bKey];
+var pctB = Math.round((bObj.anggota / maxBidang) * 100);
+htmlStat += '<div class="bar-row"><div class="bar-label-wrap"><span>' + escapeHtml(bKey) + ' (' + bObj.count + ' Unit)</span><span><strong>' + bObj.anggota + '</strong> Anggota</span></div>' +
+'<div class="bar-track"><div class="bar-fill alt" style="width: ' + pctB + '%;"></div></div></div>';
+}
+htmlStat += '</div></td></tr></tbody></table>';
+
+htmlStat += '<div class="chart-panel">' +
+'<div class="chart-panel-title">📊 Grafik Partisipasi Seluruh 24 Kelompok Kategorial</div>' +
+'<div class="chart-panel-sub">Perbandingan jumlah anggota aktif dari seluruh 24 Kelompok Kategorial Paroki</div>';
+for (var all = 0; all < listKat.length; all++) {
+var kItem = listKat[all];
+var pctAll = Math.round(((Number(kItem.anggota) || 0) / maxAnggota) * 100);
+htmlStat += '<div class="bar-row"><div class="bar-label-wrap"><span>' + (all + 1) + '. ' + escapeHtml(kItem.nama) + '</span><span><strong>' + kItem.anggota + ' Anggota</strong></span></div>' +
+'<div class="bar-track"><div class="bar-fill" style="width: ' + pctAll + '%;"></div></div></div>';
+}
+htmlStat += '</div>';
+
+statWrap.innerHTML = htmlStat;
+}
+}
+
+function renderBerandaDanProfilRingkasan() {
+var stat = hitungTotalStatistik();
+var berandaKpi = document.getElementById("beranda-stat-kpi");
+if (berandaKpi) {
+berandaKpi.innerHTML =
+'<div class="stat-kpi-card"><span class="stat-kpi-label">Wilayah Rohani</span><span class="stat-kpi-num">' + stat.jumlahWR + ' WR</span><span class="stat-kpi-sub">' + stat.totalKK.toLocaleString("id-ID") + ' Kepala Keluarga</span></div>' +
+'<div class="stat-kpi-card gold-theme"><span class="stat-kpi-label">Total Umat Terdaftar</span><span class="stat-kpi-num">' + stat.totalJiwa.toLocaleString("id-ID") + '</span><span class="stat-kpi-sub">Jiwa umat Katolik Paroki</span></div>' +
+'<div class="stat-kpi-card"><span class="stat-kpi-label">Kelompok Kategorial</span><span class="stat-kpi-num">' + stat.jumlahKat + ' Unit</span><span class="stat-kpi-sub">Liturgi, Doa, Usia &amp; Sosial</span></div>' +
+'<div class="stat-kpi-card gold-theme"><span class="stat-kpi-label">Anggota Kategorial</span><span class="stat-kpi-num">' + stat.totalAnggotaKat.toLocaleString("id-ID") + '</span><span class="stat-kpi-sub">Umat aktif dalam pelayanan</span></div>';
+}
+
+var listWR = (dataAktif && dataAktif.wilayahRohani) ? dataAktif.wilayahRohani : [];
+var quickWR = document.getElementById("profil-quick-links-wr");
+if (quickWR) {
+var linksW = [];
+for (var i = 0; i < listWR.length; i++) {
+linksW.push('<a href="#wilayah-rohani?profil=' + escapeHtml(listWR[i].id) + '" onclick="bukaWindowHalaman(\'wilayah-rohani\'); bukaProfilUnit(\'wr\', ' + i + '); return false;">• ' + escapeHtml(listWR[i].nama) + '</a>');
+}
+quickWR.innerHTML = linksW.join("<br>");
+}
+
+var listKat = (dataAktif && dataAktif.kategorial) ? dataAktif.kategorial : [];
+var quickKat = document.getElementById("profil-quick-links-kat");
+if (quickKat) {
+var linksK = [];
+for (var j = 0; j < listKat.length; j++) {
+linksK.push('<a href="#kategorial?profil=' + escapeHtml(listKat[j].id) + '" onclick="bukaWindowHalaman(\'kategorial\'); bukaProfilUnit(\'kat\', ' + j + '); return false;">• ' + escapeHtml(listKat[j].nama) + '</a>');
+}
+quickKat.innerHTML = linksK.join("<br>");
+}
+}
+
 // =====================================================================
 // SLIDE FOTO GALERI DI BERANDA
 // =====================================================================
 function perbaruiTampilanSlide() {
 if (!dataAktif || !dataAktif.galeri || dataAktif.galeri.length === 0) return;
-
-if (indeksSlideAktif >= dataAktif.galeri.length) {
-indeksSlideAktif = 0;
-}
-if (indeksSlideAktif < 0) {
-indeksSlideAktif = dataAktif.galeri.length - 1;
-}
+if (indeksSlideAktif >= dataAktif.galeri.length) indeksSlideAktif = 0;
+if (indeksSlideAktif < 0) indeksSlideAktif = dataAktif.galeri.length - 1;
 
 var item = dataAktif.galeri[indeksSlideAktif];
 var imgEl = document.getElementById("slide-gambar-aktif");
@@ -2339,12 +3017,8 @@ if (imgEl) {
 imgEl.src = item.src;
 imgEl.alt = item.judul;
 }
-if (judulEl) {
-judulEl.innerHTML = (indeksSlideAktif + 1) + ". " + escapeHtml(item.judul);
-}
-if (ketEl) {
-ketEl.innerHTML = escapeHtml(item.keterangan);
-}
+if (judulEl) judulEl.innerHTML = (indeksSlideAktif + 1) + ". " + escapeHtml(item.judul);
+if (ketEl) ketEl.innerHTML = escapeHtml(item.keterangan);
 
 var dotsWrap = document.getElementById("slide-dots-container");
 if (dotsWrap) {
@@ -2375,9 +3049,7 @@ slideDijeda = status;
 function mulaiAutoSlide() {
 if (intervalAutoSlide) clearInterval(intervalAutoSlide);
 intervalAutoSlide = setInterval(function() {
-if (!slideDijeda) {
-gantiSlide(1);
-}
+if (!slideDijeda) gantiSlide(1);
 }, 5500);
 }
 
@@ -2458,16 +3130,11 @@ var pEl = itemsWarta[w].querySelector("p");
 
 var metaTeks = metaEl ? metaEl.innerText.trim() : "WARTA PAROKI • Terbaru";
 var bagianMeta = metaTeks.split("•");
-var kategori = bagianMeta[0] ? bagianMeta[0].trim() : "WARTA PAROKI";
-var tanggal = bagianMeta[1] ? bagianMeta[1].trim() : "Terbaru";
-var judulTeks = h3El ? h3El.innerText.trim().replace(/^\d+\.\s*/, "") : "";
-var isiTeks = pEl ? pEl.innerText.trim() : "";
-
 warta.push({
-kategori: kategori,
-tanggal: tanggal,
-judul: judulTeks,
-isi: isiTeks
+kategori: bagianMeta[0] ? bagianMeta[0].trim() : "WARTA PAROKI",
+tanggal: bagianMeta[1] ? bagianMeta[1].trim() : "Terbaru",
+judul: h3El ? h3El.innerText.trim().replace(/^\d+\.\s*/, "") : "",
+isi: pEl ? pEl.innerText.trim() : ""
 });
 }
 
@@ -2488,7 +3155,9 @@ mingguan: mingguan,
 harian: harian,
 khusus: khusus,
 warta: warta,
-galeri: galeri
+galeri: galeri,
+wilayahRohani: buatDataDummy24WilayahRohani(),
+kategorial: buatDataDummy24Kategorial()
 };
 }
 
@@ -2498,11 +3167,13 @@ try {
 var tersimpan = localStorage.getItem(STORAGE_KEY_DATA);
 if (tersimpan) {
 dataAktif = JSON.parse(tersimpan);
-if (!dataAktif.beranda) {
-dataAktif.beranda = JSON.parse(JSON.stringify(dataAwalDariHtml.beranda));
+if (!dataAktif.beranda) dataAktif.beranda = JSON.parse(JSON.stringify(dataAwalDariHtml.beranda));
+if (!dataAktif.galeri) dataAktif.galeri = JSON.parse(JSON.stringify(dataAwalDariHtml.galeri));
+if (!Array.isArray(dataAktif.wilayahRohani) || dataAktif.wilayahRohani.length === 0) {
+dataAktif.wilayahRohani = buatDataDummy24WilayahRohani();
 }
-if (!dataAktif.galeri) {
-dataAktif.galeri = JSON.parse(JSON.stringify(dataAwalDariHtml.galeri));
+if (!Array.isArray(dataAktif.kategorial) || dataAktif.kategorial.length === 0) {
+dataAktif.kategorial = buatDataDummy24Kategorial();
 }
 } else {
 dataAktif = JSON.parse(JSON.stringify(dataAwalDariHtml));
@@ -2520,17 +3191,13 @@ localStorage.setItem(STORAGE_KEY_DATA, JSON.stringify(dataAktif));
 } catch (e) {}
 renderHalamanPublik();
 renderDaftarAdmin();
-if (pesanStatus) {
-tampilkanStatusAdmin(pesanStatus);
-}
+if (pesanStatus) tampilkanStatusAdmin(pesanStatus);
 simpanSemuaDataKeGithub(konteksGithub || pesanStatus || "Pembaruan data");
 }
 
 function tampilkanStatusAdmin(teks) {
 var el = document.getElementById("admin-global-status");
-if (el) {
-el.innerHTML = "&#10004; " + escapeHtml(teks);
-}
+if (el) el.innerHTML = "&#10004; " + escapeHtml(teks);
 }
 
 function setTeksElemen(id, teks) {
@@ -2539,7 +3206,6 @@ if (el) el.innerText = teks;
 }
 
 function renderHalamanPublik() {
-// 0. Konten Beranda
 if (dataAktif.beranda) {
 var b = dataAktif.beranda;
 setTeksElemen("beranda-hero-badge", b.heroBadge);
@@ -2558,7 +3224,6 @@ setTeksElemen("beranda-galeri-title", b.galeriTitle);
 setTeksElemen("beranda-galeri-desc", b.galeriDesc);
 setTeksElemen("beranda-akses-title", b.aksesTitle);
 setTeksElemen("beranda-akses-desc", b.aksesDesc);
-
 setTeksElemen("beranda-card1-title", b.card1Title);
 setTeksElemen("beranda-card1-desc", b.card1Desc);
 setTeksElemen("beranda-card2-title", b.card2Title);
@@ -2569,82 +3234,62 @@ setTeksElemen("beranda-card4-title", b.card4Title);
 setTeksElemen("beranda-card4-desc", b.card4Desc);
 }
 
-// 1. Misa Mingguan
 var tbodyMingguan = document.getElementById("tbody-misa-mingguan");
 if (tbodyMingguan) {
 var htmlM = "";
 for (var i = 0; i < dataAktif.mingguan.length; i++) {
 var m = dataAktif.mingguan[i];
 var rowClass = m.highlight ? ' class="highlight-row"' : "";
-htmlM += "<tr" + rowClass + ">" +
-"<td><strong>" + escapeHtml(m.hari) + "</strong></td>" +
-"<td><strong>" + escapeHtml(m.jam) + "</strong></td>" +
-"<td>" + escapeHtml(m.jenis) + "</td>" +
-"<td>" + escapeHtml(m.keterangan) + "</td>" +
-"</tr>\n";
+htmlM += "<tr" + rowClass + "><td><strong>" + escapeHtml(m.hari) + "</strong></td><td><strong>" + escapeHtml(m.jam) + "</strong></td><td>" + escapeHtml(m.jenis) + "</td><td>" + escapeHtml(m.keterangan) + "</td></tr>\n";
 }
 tbodyMingguan.innerHTML = htmlM;
 }
 
-// 2. Misa Harian
 var tbodyHarian = document.getElementById("tbody-misa-harian");
 if (tbodyHarian) {
 var htmlH = "";
 for (var j = 0; j < dataAktif.harian.length; j++) {
 var h = dataAktif.harian[j];
-htmlH += "<tr>" +
-"<td><strong>" + escapeHtml(h.hari) + "</strong></td>" +
-"<td><strong>" + escapeHtml(h.jam) + "</strong></td>" +
-"<td>" + escapeHtml(h.jenis) + "</td>" +
-"<td>" + escapeHtml(h.keterangan) + "</td>" +
-"</tr>\n";
+htmlH += "<tr><td><strong>" + escapeHtml(h.hari) + "</strong></td><td><strong>" + escapeHtml(h.jam) + "</strong></td><td>" + escapeHtml(h.jenis) + "</td><td>" + escapeHtml(h.keterangan) + "</td></tr>\n";
 }
 tbodyHarian.innerHTML = htmlH;
 }
 
-// 3. Misa Khusus
 var tbodyKhusus = document.getElementById("tbody-misa-khusus");
 if (tbodyKhusus) {
 var htmlK = "";
 for (var k = 0; k < dataAktif.khusus.length; k++) {
 var kh = dataAktif.khusus[k];
-htmlK += "<tr>" +
-"<td><strong>" + escapeHtml(kh.kegiatan) + "</strong></td>" +
-"<td>" + escapeHtml(kh.jadwal) + "</td>" +
-"<td>" + escapeHtml(kh.keterangan) + "</td>" +
-"</tr>\n";
+htmlK += "<tr><td><strong>" + escapeHtml(kh.kegiatan) + "</strong></td><td>" + escapeHtml(kh.jadwal) + "</td><td>" + escapeHtml(kh.keterangan) + "</td></tr>\n";
 }
 tbodyKhusus.innerHTML = htmlK;
 }
 
-// 4. Warta Paroki
 var wadahWarta = document.getElementById("daftar-warta-paroki");
 if (wadahWarta) {
 var htmlW = "";
 for (var w = 0; w < dataAktif.warta.length; w++) {
 var wt = dataAktif.warta[w];
-htmlW += '<div class="news-item">\n' +
-' <span class="news-meta sans">' + escapeHtml(wt.kategori) + ' &bull; ' + escapeHtml(wt.tanggal) + '</span>\n' +
-' <h3>' + (w + 1) + '. ' + escapeHtml(wt.judul) + '</h3>\n' +
-' <p>' + escapeHtml(wt.isi) + '</p>\n' +
-'</div>\n';
+htmlW += '<div class="news-item"><span class="news-meta sans">' + escapeHtml(wt.kategori) + ' &bull; ' + escapeHtml(wt.tanggal) + '</span><h3>' + (w + 1) + '. ' + escapeHtml(wt.judul) + '</h3><p>' + escapeHtml(wt.isi) + '</p></div>\n';
 }
 wadahWarta.innerHTML = htmlW;
 }
 
-// 5. Galeri
 var sumberSlide = document.getElementById("sumber-slide-html");
 if (sumberSlide && dataAktif.galeri) {
 var htmlS = "";
 for (var g = 0; g < dataAktif.galeri.length; g++) {
 var gl = dataAktif.galeri[g];
-htmlS += '<div class="slide-data-item" data-src="' + escapeHtml(gl.src) +
-'" data-judul="' + escapeHtml(gl.judul) +
-'" data-ket="' + escapeHtml(gl.keterangan) + '"></div>\n';
+htmlS += '<div class="slide-data-item" data-src="' + escapeHtml(gl.src) + '" data-judul="' + escapeHtml(gl.judul) + '" data-ket="' + escapeHtml(gl.keterangan) + '"></div>\n';
 }
 sumberSlide.innerHTML = htmlS;
 }
 perbaruiTampilanSlide();
+
+// Render 24 Wilayah Rohani, 24 Kategorial & Statistik
+renderHalamanWilayahRohani();
+renderHalamanKategorial();
+renderBerandaDanProfilRingkasan();
 }
 
 function renderDaftarAdmin() {
@@ -2689,10 +3334,7 @@ if (listW) {
 var sW = "";
 for (var w = 0; w < dataAktif.warta.length; w++) {
 var wt = dataAktif.warta[w];
-sW += '<div class="news-item" style="margin-bottom: 10px;">' +
-'<span class="news-meta sans">' + escapeHtml(wt.kategori) + ' &bull; ' + escapeHtml(wt.tanggal) + '</span>' +
-'<h3 style="font-size: 16px;">' + (w + 1) + '. ' + escapeHtml(wt.judul) + '</h3>' +
-'<p style="margin-bottom: 8px;">' + escapeHtml(wt.isi) + '</p>' +
+sW += '<div class="news-item" style="margin-bottom: 10px;"><span class="news-meta sans">' + escapeHtml(wt.kategori) + ' &bull; ' + escapeHtml(wt.tanggal) + '</span><h3 style="font-size: 16px;">' + (w + 1) + '. ' + escapeHtml(wt.judul) + '</h3><p style="margin-bottom: 8px;">' + escapeHtml(wt.isi) + '</p>' +
 '<button type="button" class="btn-small btn-edit" onclick="editWartaParoki(' + w + ')">Edit Warta</button>' +
 '<button type="button" class="btn-small btn-delete" onclick="hapusItem(\'warta\', ' + w + ')">Hapus Warta</button></div>';
 }
@@ -2704,14 +3346,180 @@ if (listG && dataAktif.galeri) {
 var sG = "";
 for (var g = 0; g < dataAktif.galeri.length; g++) {
 var gl = dataAktif.galeri[g];
-sG += "<tr><td style='word-break: break-all; font-size: 11px;'>" +
-'<img src="' + escapeHtml(gl.src) + '" alt="" class="galeri-thumb" onerror="this.style.display=\'none\'">' +
-escapeHtml(gl.src) + "</td><td>" + escapeHtml(gl.judul) + "</td><td>" + escapeHtml(gl.keterangan) + "</td><td>" +
+sG += "<tr><td style='word-break: break-all; font-size: 11px;'><img src='" + escapeHtml(gl.src) + "' alt='' class='galeri-thumb' onerror=\"this.style.display='none'\">" + escapeHtml(gl.src) + "</td><td>" + escapeHtml(gl.judul) + "</td><td>" + escapeHtml(gl.keterangan) + "</td><td>" +
 '<button type="button" class="btn-small btn-edit" onclick="editSlideGaleri(' + g + ')">Edit</button>' +
 '<button type="button" class="btn-small btn-delete" onclick="hapusItem(\'galeri\', ' + g + ')">Hapus</button></td></tr>';
 }
 listG.innerHTML = sG;
 }
+
+// Daftar Admin Wilayah Rohani
+var listWR = document.getElementById("admin-list-wr");
+if (listWR && dataAktif.wilayahRohani) {
+var sWR = "";
+for (var r = 0; r < dataAktif.wilayahRohani.length; r++) {
+var wr = dataAktif.wilayahRohani[r];
+sWR += "<tr><td><strong>" + escapeHtml(wr.nama) + "</strong></td><td>" + escapeHtml(wr.ketua) + "</td><td>" + escapeHtml(wr.zona) + "</td><td>" + escapeHtml(wr.kk) + " KK / " + escapeHtml(wr.jiwa) + " Jiwa</td><td>" +
+'<button type="button" class="btn-small btn-edit" onclick="editWilayahRohani(' + r + ')">Edit</button>' +
+'<button type="button" class="btn-small btn-delete" onclick="hapusItem(\'wilayahRohani\', ' + r + ')">Hapus</button></td></tr>';
+}
+listWR.innerHTML = sWR;
+}
+
+// Daftar Admin Kategorial
+var listKat = document.getElementById("admin-list-kat");
+if (listKat && dataAktif.kategorial) {
+var sKat = "";
+for (var c = 0; c < dataAktif.kategorial.length; c++) {
+var kt = dataAktif.kategorial[c];
+sKat += "<tr><td><strong>" + escapeHtml(kt.nama) + "</strong></td><td>" + escapeHtml(kt.bidang) + "</td><td>" + escapeHtml(kt.ketua) + "</td><td>" + escapeHtml(kt.anggota) + " Org</td><td>" +
+'<button type="button" class="btn-small btn-edit" onclick="editKategorial(' + c + ')">Edit</button>' +
+'<button type="button" class="btn-small btn-delete" onclick="hapusItem(\'kategorial\', ' + c + ')">Hapus</button></td></tr>';
+}
+listKat.innerHTML = sKat;
+}
+}
+
+// =====================================================================
+// CRUD WILAYAH ROHANI & KELOMPOK KATEGORIAL (ADMIN -> GITHUB)
+// =====================================================================
+function editWilayahRohani(idx) {
+var wr = dataAktif.wilayahRohani[idx];
+if (!wr) return;
+document.getElementById("edit-idx-wr").value = idx;
+document.getElementById("in-wr-nama").value = wr.nama || "";
+document.getElementById("in-wr-zona").value = wr.zona || "";
+document.getElementById("in-wr-ketua").value = wr.ketua || "";
+document.getElementById("in-wr-pengurus").value = wr.pengurus || "";
+document.getElementById("in-wr-kk").value = wr.kk || 0;
+document.getElementById("in-wr-jiwa").value = wr.jiwa || 0;
+document.getElementById("in-wr-demografi").value = wr.demografi || "";
+document.getElementById("in-wr-jadwal").value = wr.jadwal || "";
+document.getElementById("in-wr-profil").value = wr.profil || "";
+var panel = document.getElementById("tab-panel-wr");
+if (panel) panel.scrollIntoView({ behavior: "smooth" });
+}
+
+function simpanWilayahRohani() {
+var nama = document.getElementById("in-wr-nama").value.trim();
+var zona = document.getElementById("in-wr-zona").value.trim() || "Tomohon";
+var ketua = document.getElementById("in-wr-ketua").value.trim() || "-";
+var pengurus = document.getElementById("in-wr-pengurus").value.trim() || "-";
+var kk = parseInt(document.getElementById("in-wr-kk").value, 10) || 0;
+var jiwa = parseInt(document.getElementById("in-wr-jiwa").value, 10) || 0;
+var demografi = document.getElementById("in-wr-demografi").value.trim() || "-";
+var jadwal = document.getElementById("in-wr-jadwal").value.trim() || "-";
+var profil = document.getElementById("in-wr-profil").value.trim() || "-";
+var idx = parseInt(document.getElementById("edit-idx-wr").value, 10);
+
+if (!nama) {
+tampilkanStatusAdmin("Mohon isi Nama Wilayah Rohani.");
+return;
+}
+
+var idUnit = (idx >= 0 && dataAktif.wilayahRohani[idx] && dataAktif.wilayahRohani[idx].id)
+? dataAktif.wilayahRohani[idx].id
+: ("wr-" + (dataAktif.wilayahRohani.length + 1));
+
+var objWR = {
+id: idUnit,
+nama: nama,
+zona: zona,
+ketua: ketua,
+pengurus: pengurus,
+kk: kk,
+jiwa: jiwa,
+demografi: demografi,
+jadwal: jadwal,
+profil: profil
+};
+
+if (idx >= 0 && idx < dataAktif.wilayahRohani.length) {
+dataAktif.wilayahRohani[idx] = objWR;
+simpanKeStorageRenderDanGithub("Profil & statistik " + nama + " berhasil diperbarui.", "Edit " + nama);
+} else {
+dataAktif.wilayahRohani.push(objWR);
+simpanKeStorageRenderDanGithub("Wilayah Rohani baru (" + nama + ") berhasil ditambahkan.", "Tambah " + nama);
+}
+batalEditWR();
+}
+
+function batalEditWR() {
+document.getElementById("edit-idx-wr").value = "-1";
+document.getElementById("in-wr-nama").value = "";
+document.getElementById("in-wr-zona").value = "";
+document.getElementById("in-wr-ketua").value = "";
+document.getElementById("in-wr-pengurus").value = "";
+document.getElementById("in-wr-kk").value = "";
+document.getElementById("in-wr-jiwa").value = "";
+document.getElementById("in-wr-demografi").value = "";
+document.getElementById("in-wr-jadwal").value = "";
+document.getElementById("in-wr-profil").value = "";
+}
+
+function editKategorial(idx) {
+var kt = dataAktif.kategorial[idx];
+if (!kt) return;
+document.getElementById("edit-idx-kat").value = idx;
+document.getElementById("in-kat-nama").value = kt.nama || "";
+document.getElementById("in-kat-bidang").value = kt.bidang || "Liturgi & Peribadatan";
+document.getElementById("in-kat-ketua").value = kt.ketua || "";
+document.getElementById("in-kat-pengurus").value = kt.pengurus || "";
+document.getElementById("in-kat-anggota").value = kt.anggota || 0;
+document.getElementById("in-kat-jadwal").value = kt.jadwal || "";
+document.getElementById("in-kat-profil").value = kt.profil || "";
+var panel = document.getElementById("tab-panel-kategorial");
+if (panel) panel.scrollIntoView({ behavior: "smooth" });
+}
+
+function simpanKategorial() {
+var nama = document.getElementById("in-kat-nama").value.trim();
+var bidang = document.getElementById("in-kat-bidang").value.trim();
+var ketua = document.getElementById("in-kat-ketua").value.trim() || "-";
+var pengurus = document.getElementById("in-kat-pengurus").value.trim() || "-";
+var anggota = parseInt(document.getElementById("in-kat-anggota").value, 10) || 0;
+var jadwal = document.getElementById("in-kat-jadwal").value.trim() || "-";
+var profil = document.getElementById("in-kat-profil").value.trim() || "-";
+var idx = parseInt(document.getElementById("edit-idx-kat").value, 10);
+
+if (!nama) {
+tampilkanStatusAdmin("Mohon isi Nama Kelompok Kategorial.");
+return;
+}
+
+var idKat = (idx >= 0 && dataAktif.kategorial[idx] && dataAktif.kategorial[idx].id)
+? dataAktif.kategorial[idx].id
+: ("kat-" + (dataAktif.kategorial.length + 1));
+
+var objKat = {
+id: idKat,
+nama: nama,
+bidang: bidang,
+ketua: ketua,
+pengurus: pengurus,
+anggota: anggota,
+jadwal: jadwal,
+profil: profil
+};
+
+if (idx >= 0 && idx < dataAktif.kategorial.length) {
+dataAktif.kategorial[idx] = objKat;
+simpanKeStorageRenderDanGithub("Profil & statistik " + nama + " berhasil diperbarui.", "Edit Kategorial " + nama);
+} else {
+dataAktif.kategorial.push(objKat);
+simpanKeStorageRenderDanGithub("Kelompok Kategorial baru (" + nama + ") berhasil ditambahkan.", "Tambah Kategorial " + nama);
+}
+batalEditKat();
+}
+
+function batalEditKat() {
+document.getElementById("edit-idx-kat").value = "-1";
+document.getElementById("in-kat-nama").value = "";
+document.getElementById("in-kat-ketua").value = "";
+document.getElementById("in-kat-pengurus").value = "";
+document.getElementById("in-kat-anggota").value = "";
+document.getElementById("in-kat-jadwal").value = "";
+document.getElementById("in-kat-profil").value = "";
 }
 
 // =====================================================================
@@ -2766,13 +3574,12 @@ card3Desc: document.getElementById("in-beranda-card3-desc").value.trim(),
 card4Title: document.getElementById("in-beranda-card4-title").value.trim(),
 card4Desc: document.getElementById("in-beranda-card4-desc").value.trim()
 };
-simpanKeStorageRenderDanGithub(
-"Konten halaman Beranda berhasil diperbarui.",
-"Edit Konten Beranda"
-);
+simpanKeStorageRenderDanGithub("Konten halaman Beranda berhasil diperbarui.", "Edit Konten Beranda");
 }
 
-// Kontrol Modal Admin & Validasi PIN (Default & Hash GitHub)
+// =====================================================================
+// KONTROL MODAL ADMIN & VALIDASI PIN
+// =====================================================================
 function bukaPanelAdmin() {
 document.getElementById("admin-overlay").style.display = "block";
 if (sudahLoginAdmin) {
@@ -2784,6 +3591,17 @@ renderDaftarAdmin();
 } else {
 document.getElementById("admin-login-box").style.display = "block";
 document.getElementById("admin-dashboard-box").style.display = "none";
+}
+}
+
+function bukaPanelAdminDenganTab(namaTab, editIdx) {
+bukaPanelAdmin();
+if (sudahLoginAdmin) {
+pilihTabAdmin(namaTab);
+if (typeof editIdx === "number") {
+if (namaTab === "wr") editWilayahRohani(editIdx);
+if (namaTab === "kategorial") editKategorial(editIdx);
+}
 }
 }
 
@@ -2803,7 +3621,6 @@ return;
 
 var storedHash = ambilHashPinAktif();
 
-// Jika belum pernah mengganti PIN (masih bawaan)
 if (!storedHash) {
 if (inputPin === DEFAULT_PIN) {
 sudahLoginAdmin = true;
@@ -2817,7 +3634,6 @@ pesanEl.innerHTML = "PIN Admin tidak sesuai.";
 return;
 }
 
-// Validasi terhadap hash PIN tersimpan (dari GitHub / localStorage)
 buatHashPin(inputPin).then(function(hasilHash) {
 if (hasilHash === storedHash) {
 sudahLoginAdmin = true;
@@ -2837,7 +3653,7 @@ tutupPanelAdmin();
 }
 
 function pilihTabAdmin(namaTab) {
-var daftarTab = ["beranda", "mingguan", "harian", "khusus", "warta", "galeri", "pin"];
+var daftarTab = ["beranda", "mingguan", "harian", "khusus", "warta", "galeri", "wr", "kategorial", "pin"];
 for (var i = 0; i < daftarTab.length; i++) {
 var t = daftarTab[i];
 var panel = document.getElementById("tab-panel-" + t);
@@ -2845,12 +3661,10 @@ var btn = document.getElementById("tab-btn-" + t);
 if (panel) panel.style.display = (t === namaTab) ? "block" : "none";
 if (btn) btn.className = (t === namaTab) ? "admin-tab-btn active" : "admin-tab-btn";
 }
-if (namaTab === "beranda") {
-isiFormKontenBeranda();
-}
+if (namaTab === "beranda") isiFormKontenBeranda();
 }
 
-// CRUD: MISA MINGGUAN (OTOMATIS SIMPAN KE GITHUB)
+// CRUD MISA & WARTA & GALERI
 function simpanMisaMingguan() {
 var hari = document.getElementById("in-mingguan-hari").value.trim();
 var jam = document.getElementById("in-mingguan-jam").value.trim();
@@ -2858,10 +3672,7 @@ var jenis = document.getElementById("in-mingguan-jenis").value.trim();
 var ket = document.getElementById("in-mingguan-ket").value.trim();
 var idx = parseInt(document.getElementById("edit-idx-mingguan").value, 10);
 
-if (!hari || !jam) {
-tampilkanStatusAdmin("Mohon isi minimal kolom Hari dan Jam WITA.");
-return;
-}
+if (!hari || !jam) { tampilkanStatusAdmin("Mohon isi minimal kolom Hari dan Jam WITA."); return; }
 
 var itemBaru = { hari: hari, jam: jam, jenis: jenis || "Perayaan Ekaristi", keterangan: ket || "Gereja Pusat", highlight: false };
 if (idx >= 0 && idx < dataAktif.mingguan.length) {
@@ -2884,7 +3695,6 @@ document.getElementById("in-mingguan-jenis").value = m.jenis;
 document.getElementById("in-mingguan-ket").value = m.keterangan;
 }
 
-// CRUD: MISA HARIAN (OTOMATIS SIMPAN KE GITHUB)
 function simpanMisaHarian() {
 var hari = document.getElementById("in-harian-hari").value.trim();
 var jam = document.getElementById("in-harian-jam").value.trim();
@@ -2892,10 +3702,7 @@ var jenis = document.getElementById("in-harian-jenis").value.trim();
 var ket = document.getElementById("in-harian-ket").value.trim();
 var idx = parseInt(document.getElementById("edit-idx-harian").value, 10);
 
-if (!hari || !jam) {
-tampilkanStatusAdmin("Mohon isi minimal kolom Hari dan Jam WITA.");
-return;
-}
+if (!hari || !jam) { tampilkanStatusAdmin("Mohon isi minimal kolom Hari dan Jam WITA."); return; }
 
 var itemBaru = { hari: hari, jam: jam, jenis: jenis || "Misa Harian", keterangan: ket || "Gereja / Kapel Pusat" };
 if (idx >= 0 && idx < dataAktif.harian.length) {
@@ -2917,17 +3724,13 @@ document.getElementById("in-harian-jenis").value = h.jenis;
 document.getElementById("in-harian-ket").value = h.keterangan;
 }
 
-// CRUD: MISA KHUSUS (OTOMATIS SIMPAN KE GITHUB)
 function simpanMisaKhusus() {
 var kegiatan = document.getElementById("in-khusus-kegiatan").value.trim();
 var jadwal = document.getElementById("in-khusus-jadwal").value.trim();
 var ket = document.getElementById("in-khusus-ket").value.trim();
 var idx = parseInt(document.getElementById("edit-idx-khusus").value, 10);
 
-if (!kegiatan || !jadwal) {
-tampilkanStatusAdmin("Mohon isi Nama Kegiatan dan Jadwal Pelaksanaan.");
-return;
-}
+if (!kegiatan || !jadwal) { tampilkanStatusAdmin("Mohon isi Nama Kegiatan dan Jadwal Pelaksanaan."); return; }
 
 var itemBaru = { kegiatan: kegiatan, jadwal: jadwal, keterangan: ket || "-" };
 if (idx >= 0 && idx < dataAktif.khusus.length) {
@@ -2962,7 +3765,6 @@ document.getElementById("in-khusus-ket").value = "";
 }
 }
 
-// CRUD: WARTA PAROKI (OTOMATIS SIMPAN KE GITHUB)
 function simpanWartaParoki() {
 var kategori = document.getElementById("in-warta-kategori").value.trim() || "WARTA PAROKI";
 var tanggal = document.getElementById("in-warta-tanggal").value.trim() || "Terbaru";
@@ -2970,10 +3772,7 @@ var judul = document.getElementById("in-warta-judul").value.trim();
 var isi = document.getElementById("in-warta-isi").value.trim();
 var idx = parseInt(document.getElementById("edit-idx-warta").value, 10);
 
-if (!judul || !isi) {
-tampilkanStatusAdmin("Mohon isi Judul dan Isi Warta Paroki.");
-return;
-}
+if (!judul || !isi) { tampilkanStatusAdmin("Mohon isi Judul dan Isi Warta Paroki."); return; }
 
 var wartaBaru = { kategori: kategori.toUpperCase(), tanggal: tanggal, judul: judul, isi: isi };
 if (idx >= 0 && idx < dataAktif.warta.length) {
@@ -3003,17 +3802,13 @@ document.getElementById("in-warta-judul").value = "";
 document.getElementById("in-warta-isi").value = "";
 }
 
-// CRUD: SLIDE GALERI BERANDA (OTOMATIS SIMPAN KE GITHUB)
 function simpanSlideGaleri() {
 var src = document.getElementById("in-galeri-src").value.trim();
 var judul = document.getElementById("in-galeri-judul").value.trim();
 var ket = document.getElementById("in-galeri-ket").value.trim();
 var idx = parseInt(document.getElementById("edit-idx-galeri").value, 10);
 
-if (!src || !judul) {
-tampilkanStatusAdmin("Mohon isi Nama File/URL Foto dan Judul Slide.");
-return;
-}
+if (!src || !judul) { tampilkanStatusAdmin("Mohon isi Nama File/URL Foto dan Judul Slide."); return; }
 
 var slideBaru = { src: src, judul: judul, keterangan: ket || "" };
 if (idx >= 0 && idx < dataAktif.galeri.length) {
@@ -3054,19 +3849,12 @@ simpanKeStorageRenderDanGithub("Data berhasil dihapus dan diperbarui.", "Hapus i
 }
 }
 
-// SIMPAN PIN ADMIN BARU KE LOCALSTORAGE & GITHUB
 function simpanPinBaru() {
 var pinBaru = document.getElementById("in-pin-baru").value.trim();
 var pinKonfirmasi = document.getElementById("in-pin-konfirmasi").value.trim();
 
-if (pinBaru.length < 4) {
-tampilkanStatusAdmin("PIN baru minimal terdiri dari 4 karakter.");
-return;
-}
-if (pinBaru !== pinKonfirmasi) {
-tampilkanStatusAdmin("Konfirmasi PIN baru tidak cocok. Silakan ketik ulang dengan benar.");
-return;
-}
+if (pinBaru.length < 4) { tampilkanStatusAdmin("PIN baru minimal terdiri dari 4 karakter."); return; }
+if (pinBaru !== pinKonfirmasi) { tampilkanStatusAdmin("Konfirmasi PIN baru tidak cocok."); return; }
 
 buatHashPin(pinBaru).then(function(hashBaru) {
 dataAktif.adminPinHash = hashBaru;
@@ -3074,10 +3862,8 @@ try {
 localStorage.setItem(STORAGE_KEY_PIN, hashBaru);
 localStorage.setItem(STORAGE_KEY_DATA, JSON.stringify(dataAktif));
 } catch (e) {}
-
 document.getElementById("in-pin-baru").value = "";
 document.getElementById("in-pin-konfirmasi").value = "";
-
 tampilkanStatusAdmin("PIN Admin berhasil diperbarui dan sedang disimpan ke GitHub.");
 simpanSemuaDataKeGithub("Perbarui PIN Admin");
 });
@@ -3085,42 +3871,31 @@ simpanSemuaDataKeGithub("Perbarui PIN Admin");
 
 function resetDataAwalHtml() {
 var pinSaatIni = ambilHashPinAktif();
-try {
-localStorage.removeItem(STORAGE_KEY_DATA);
-} catch (e) {}
+try { localStorage.removeItem(STORAGE_KEY_DATA); } catch (e) {}
 dataAktif = JSON.parse(JSON.stringify(dataAwalDariHtml));
 dataAktif.adminPinHash = pinSaatIni;
 indeksSlideAktif = 0;
 renderHalamanPublik();
 isiFormKontenBeranda();
 renderDaftarAdmin();
-simpanSemuaDataKeGithub("Reset ke data awal HTML");
-tampilkanStatusAdmin("Seluruh konten telah dikembalikan ke data awal HTML.");
+simpanSemuaDataKeGithub("Reset ke data awal");
+tampilkanStatusAdmin("Seluruh konten (termasuk 24 WR & 24 Kategorial) telah dikembalikan ke data awal.");
 }
 
-// Ekspor HTML Lengkap yang Bersih
 function hasilkanKodeHtmlLengkap() {
 var klonDoc = document.documentElement.cloneNode(true);
 var overlayKlon = klonDoc.querySelector("#admin-overlay");
-if (overlayKlon) {
-overlayKlon.style.display = "none";
-}
+if (overlayKlon) overlayKlon.style.display = "none";
+var profilModalKlon = klonDoc.querySelector("#profil-unit-overlay");
+if (profilModalKlon) profilModalKlon.style.display = "none";
 var statusKlon = klonDoc.querySelector("#admin-global-status");
-if (statusKlon) {
-statusKlon.innerHTML = "";
-}
+if (statusKlon) statusKlon.innerHTML = "";
 var ghStatusKlon = klonDoc.querySelector("#github-status-msg");
-if (ghStatusKlon) {
-ghStatusKlon.innerHTML = "";
-}
+if (ghStatusKlon) ghStatusKlon.innerHTML = "";
 var ghTokenKlon = klonDoc.querySelector("#gh-token");
-if (ghTokenKlon) {
-ghTokenKlon.setAttribute("value", "");
-}
+if (ghTokenKlon) ghTokenKlon.setAttribute("value", "");
 var semuaWin = klonDoc.querySelectorAll(".page-window");
-for (var i = 0; i < semuaWin.length; i++) {
-semuaWin[i].style.display = "";
-}
+for (var i = 0; i < semuaWin.length; i++) semuaWin[i].style.display = "";
 return "<!DOCTYPE html>\n" + klonDoc.outerHTML;
 }
 
@@ -3155,12 +3930,39 @@ tampilkanStatusAdmin("Gagal menyalin otomatis. Silakan gunakan tombol Unduh Cada
 document.body.removeChild(tempTextarea);
 }
 
+// =====================================================================
+// PENANGANAN DEEP-LINK URL SAAT HALAMAN DIMUAT
+// =====================================================================
+function cekDeepLinkProfilAwal(hashRaw) {
+if (!hashRaw || hashRaw.indexOf("?profil=") === -1) return;
+var bagian = hashRaw.split("?profil=");
+var tabNama = bagian[0];
+var profilId = decodeURIComponent(bagian[1] || "");
+
+if (tabNama === "wilayah-rohani" && dataAktif && dataAktif.wilayahRohani) {
+for (var i = 0; i < dataAktif.wilayahRohani.length; i++) {
+if (dataAktif.wilayahRohani[i].id === profilId) {
+bukaProfilUnit("wr", i);
+return;
+}
+}
+} else if (tabNama === "kategorial" && dataAktif && dataAktif.kategorial) {
+for (var j = 0; j < dataAktif.kategorial.length; j++) {
+if (dataAktif.kategorial[j].id === profilId) {
+bukaProfilUnit("kat", j);
+return;
+}
+}
+}
+}
+
 window.onload = function() {
 inisialisasiData();
 mulaiAutoSlide();
 
 var hashAwal = window.location.hash ? window.location.hash.replace("#", "") : "beranda";
 bukaWindowHalaman(hashAwal);
+cekDeepLinkProfilAwal(hashAwal);
 
 var form = document.getElementById("intention-form");
 if (form) {
@@ -3177,4 +3979,3 @@ form.reset();
 </script>
 </body>
 </html>
-
