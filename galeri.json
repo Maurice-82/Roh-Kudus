@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:17:51.381Z",
+  "updatedAt": "2026-12-05T13:20:02.321Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -633,6 +633,46 @@
       "pengurus": "-",
       "anggota": 0,
       "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "kat-25",
+      "nama": "KBK UNIT 2",
+      "bidang": "Sosial & Kemasyarakatan",
+      "ketua": "-",
+      "pengurus": "-",
+      "anggota": 0,
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "kat-26",
+      "nama": "KBK UNIT 3",
+      "bidang": "Sosial & Kemasyarakatan",
+      "ketua": "-",
+      "pengurus": "-",
+      "anggota": 0,
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "kat-27",
+      "nama": "KBK UNIT 4",
+      "bidang": "Sosial & Kemasyarakatan",
+      "ketua": "-",
+      "pengurus": "-",
+      "anggota": 0,
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "kat-28",
+      "nama": "KBK UNIT 5 Sto. Thomas More",
+      "bidang": "Sosial & Kemasyarakatan",
+      "ketua": "Bapak Handry Pandey",
+      "pengurus": "Sekretaris : Matheus Pandey | Bendahara : Donald Mamuaya",
+      "anggota": 85,
+      "jadwal": "Setiap Jumat, 20.00 WITA | Rumah Giliran",
       "profil": "-"
     }
   ]
