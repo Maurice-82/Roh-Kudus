@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:11:54.741Z",
+  "updatedAt": "2026-12-05T13:13:00.401Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -512,6 +512,16 @@
       "ketua": "Ibu. Jeane Wowor",
       "pengurus": "-",
       "anggota": 30,
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "kat-13",
+      "nama": "Legio Christum",
+      "bidang": "Sosial & Kemasyarakatan",
+      "ketua": "Bapak Michael Montolalu",
+      "pengurus": "-",
+      "anggota": 45,
       "jadwal": "-",
       "profil": "-"
     }
