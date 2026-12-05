@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T13:03:22.450Z",
+  "updatedAt": "2026-12-05T13:06:51.466Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -427,12 +427,12 @@
     },
     {
       "id": "kat-5",
-      "nama": "Pria Katolik Paroki",
+      "nama": "Kaum Bapak Katolik (KBK) Paroki",
       "bidang": "Kategorial Usia & Keluarga",
-      "ketua": "Bpk. Stefanus Rorong",
+      "ketua": "-",
       "pengurus": "Sekretaris: Bpk. Antonius Waworuntu | Bendahara: Bpk. Hendrik Mantiri",
       "anggota": 185,
-      "jadwal": "Jumat ke-3, 19.00 WITA | Aula Paroki",
+      "jadwal": "Minggu Pertama Setiap Bulan, 19.00 WITA",
       "profil": "Persekutuan kaum bapak Katolik dalam mendukung kehidupan menggereja, ketahanan keluarga, dan karya sosial paroki."
     },
     {
