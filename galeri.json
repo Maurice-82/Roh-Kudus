@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T11:03:49.099Z",
+  "updatedAt": "2026-12-05T13:03:22.450Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -404,16 +404,6 @@
       "anggota": 245,
       "jadwal": "Sabtu, 19.00 WITA | Aula Paroki",
       "profil": "Wadah pembinaan, kreativitas, dan pelayanan kaum muda Katolik berusia 13–35 tahun se-Paroki Roh Kudus Tomohon."
-    },
-    {
-      "id": "kat-2",
-      "nama": "SEKAMI / REMAJA",
-      "bidang": "Kategorial Usia & Keluarga",
-      "ketua": "Ibu Clara Runtuwene",
-      "pengurus": "Sekretaris: Sdri. Nadia Lengkong | Koord. Pembina: Ibu Agnes Kowaas",
-      "anggota": 310,
-      "jadwal": "Minggu, 08.30 WITA | Ruang Katekese",
-      "profil": "Pendampingan iman anak-anak usia dini hingga SD melalui sekolah minggu, katekese ceria, dan nyanyian rohani."
     },
     {
       "id": "kat-3",
