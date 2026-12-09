@@ -987,8 +987,8 @@ onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http
 <p class="parish-subtitle sans">Gereja Katolik • Keuskupan Manado</p>
 </td>
 <td style="text-align: right; vertical-align: middle;"> <button
-type="button" class="btn-admin-trigger sans" onclick="bukaPanelAdmin()">⚙
-Kelola Jadwal, WR, Kategorial &amp; GitHub (Admin) </button> </td>
+type="button" class="btn-admin-trigger sans" onclick="bukaPanelAdmin()">
+⚙ Kelola Jadwal, WR, Kategorial &amp; GitHub (Admin) </button> </td>
 </tr>
 </tbody>
 </table>
@@ -1043,6 +1043,7 @@ Kota Tomohon.</p>
 </h2>
 <p class="section-desc">Rekapitulasi data umat dari Wilayah Rohani dan
 Kelompok Kategorial yang terhubung langsung dengan basis data Paroki.</p>
+<div id="beranda-stat-kpi" class="stat-summary-grid sans"></div>
 <div style="text-align: center; margin-top: 8px;">
 <button type="button" class="btn-win-nav"
 onclick="bukaWindowHalaman('wilayah-rohani')">📊 Lihat Statistik &amp;
@@ -1062,13 +1063,15 @@ Profil Kategorial</button>
 style="border-bottom: medium none; padding-bottom: 0pt;">Galeri Foto
 &amp; Kegiatan Paroki</h2>
 </td>
-<td style="text-align: right; vertical-align: bottom;"> <span
-id="galeri-sync-badge" class="sans"
+<td style="text-align: right; vertical-align: bottom;">
+<span id="galeri-sync-badge" class="sans"
 style="font-size: 11px; color: rgb(102, 102, 102);"></span><br>
 </td>
 </tr>
 </tbody>
 </table>
+<div
+style="border-bottom: 2px solid rgb(197, 155, 39); margin-bottom: 8px;"></div>
 <p id="beranda-galeri-desc" class="section-desc">Dokumentasi gedung
 gereja, perayaan liturgi, dan kebersamaan umat Paroki Roh Kudus
 Tomohon. Klik tombol di bawah foto untuk mengganti slide.</p>
@@ -1094,18 +1097,37 @@ lonceng dan Gua Maria.</span>
 <td style="width: 30%; text-align: left;"><button type="button"
 class="btn-slide" onclick="gantiSlide(-1)">◀ Foto Sebelumnya</button></td>
 <td style="width: 40%; text-align: center;"
-id="slide-dots-container"> <span class="slide-dot active"
-onclick="pilihSlide(0)" title="Foto 1"></span><span class="slide-dot"
-onclick="pilihSlide(1)" title="Foto 2"></span><span class="slide-dot"
-onclick="pilihSlide(2)" title="Foto 3"></span><span class="slide-dot"
-onclick="pilihSlide(3)" title="Foto 4"></span> <br>
+id="slide-dots-container">
+<span class="slide-dot active" onclick="pilihSlide(0)"
+title="Foto 1"></span><span class="slide-dot" onclick="pilihSlide(1)"
+title="Foto 2"></span><span class="slide-dot" onclick="pilihSlide(2)"
+title="Foto 3"></span><span class="slide-dot" onclick="pilihSlide(3)"
+title="Foto 4"></span>
 </td>
 <td style="width: 30%; text-align: right;"><button type="button"
 class="btn-slide" onclick="gantiSlide(1)">Foto Berikutnya ▶</button></td>
 </tr>
 </tbody>
 </table>
+<div id="konfigurasi-github-galeri" style="display: none;" data-owner=""
+data-repo="" data-branch="main" data-folder="galeri"
+data-json-path="data-paroki.json"></div>
 <div id="sumber-slide-html" style="display: none;">
+<div class="slide-data-item" data-src="Picture1.jpg"
+data-judul="Gedung Gereja Katolik Paroki Roh Kudus Matani, Tomohon"
+data-ket="Tampak depan gedung Gereja Pusat Paroki Roh Kudus di Matani, Tomohon dengan menara lonceng dan Gua Maria."></div>
+<div class="slide-data-item"
+data-src="https://placehold.co/960x420/6E151B/F3D37A?text=Perayaan+Ekaristi+Mingguan+%26+Hari+Raya+Pentakosta"
+data-judul="Perayaan Ekaristi Mingguan &amp; Hari Raya Pentakosta"
+data-ket="Suasana perayaan Ekaristi kudus umat Paroki Roh Kudus Tomohon setiap hari Minggu pukul 06.00, 08.30, dan 17.30 WITA."></div>
+<div class="slide-data-item"
+data-src="https://placehold.co/960x420/5C1116/FFFFFF?text=Pelayanan+Sakramen+%26+Katekese+Umat"
+data-judul="Pembinaan Iman, BIAK, &amp; Katekese Sakramen"
+data-ket="Pendampingan iman anak-anak (BIAK), remaja, dan calon penerima Komuni Pertama serta Sakramen Krisma."></div>
+<div class="slide-data-item"
+data-src="https://placehold.co/960x420/7A181E/E2BE57?text=Kebersamaan+24+Wilayah+Rohani+%26+24+Kategorial"
+data-judul="Kebersamaan Wilayah Rohani &amp; Kelompok Kategorial"
+data-ket="Semangat persaudaraan Si Tou Timou Tumou Tou dalam ibadah wilayah rohani dan pelayanan kategorial paroki."></div>
 </div>
 </div>
 <!-- KARTU PINTASAN HALAMAN -->
@@ -1146,9 +1168,10 @@ Kategorial</h3>
 pengurus, jadwal kegiatan, serta grafik statistik Wilayah Rohani &amp;
 Kelompok Kategorial.</p>
 <button type="button" class="btn-win-nav"
-onclick="bukaWindowHalaman('wilayah-rohani')">Wilayah Rohani</button> <button
-type="button" class="btn-win-nav gold"
-onclick="bukaWindowHalaman('kategorial')">Kategorial</button> </div>
+onclick="bukaWindowHalaman('wilayah-rohani')">Wilayah Rohani</button>
+<button type="button" class="btn-win-nav gold"
+onclick="bukaWindowHalaman('kategorial')">Kategorial</button>
+</div>
 </td>
 <td class="col">
 <div class="quick-card">
@@ -1156,9 +1179,10 @@ onclick="bukaWindowHalaman('kategorial')">Kategorial</button> </div>
 <p id="beranda-card4-desc">Syarat administrasi Baptis, Komuni
 Pertama, Krisma, Perkawinan, dan formulir permohonan intensi doa.</p>
 <button type="button" class="btn-win-nav"
-onclick="bukaWindowHalaman('sakramen')">Buka Sakramen</button> <button
-type="button" class="btn-win-nav outline"
-onclick="bukaWindowHalaman('kontak')">Kirim Intensi</button> </div>
+onclick="bukaWindowHalaman('sakramen')">Buka Sakramen</button>
+<button type="button" class="btn-win-nav outline"
+onclick="bukaWindowHalaman('kontak')">Kirim Intensi</button>
+</div>
 </td>
 </tr>
 </tbody>
@@ -1175,10 +1199,12 @@ WINDOW 2: JADWAL MISA
 <tr>
 <td><strong>Halaman Aktif:</strong> Jadwal Perayaan Ekaristi
 (Misa) &amp; Devosi</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Kembali ke Beranda</button> <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('jadwal-misa')">↗ Buka Window Baru</button> </td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline"
+onclick="bukaWindowHalaman('beranda')">← Kembali ke Beranda</button>
+<button type="button" class="btn-win-nav"
+onclick="bukaDiTabBaru('jadwal-misa')">↗ Buka Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
@@ -1190,13 +1216,15 @@ sebelum Perayaan Ekaristi dimulai.</p>
 <h3 class="sub-heading sans">A. Jadwal Misa Mingguan (Sabtu Sore &amp;
 Hari Minggu)</h3>
 <table class="data-table" id="tabel-misa-mingguan">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 22%;">Hari / Waktu</th>
 <th style="width: 18%;">Jam (WITA)</th>
 <th style="width: 28%;">Jenis Perayaan</th>
 <th style="width: 32%;">Tempat &amp; Keterangan</th>
 </tr>
-</thead> <tbody id="tbody-misa-mingguan">
+</thead>
+<tbody id="tbody-misa-mingguan">
 <tr>
 <td><strong>Misa I</strong></td>
 <td><strong>09.00 WITA</strong></td>
@@ -1213,13 +1241,15 @@ Hari Minggu)</h3>
 </table>
 <h3 class="sub-heading sans">B. Jadwal Misa Harian (Senin – Sabtu)</h3>
 <table class="data-table" id="tabel-misa-harian">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 22%;">Hari</th>
 <th style="width: 18%;">Jam (WITA)</th>
 <th style="width: 28%;">Jenis Perayaan</th>
 <th style="width: 32%;">Tempat &amp; Keterangan</th>
 </tr>
-</thead> <tbody id="tbody-misa-harian">
+</thead>
+<tbody id="tbody-misa-harian">
 <tr>
 <td><strong>Senin – Sabtu</strong></td>
 <td><strong>05.30 WITA</strong></td>
@@ -1237,12 +1267,14 @@ Hari Minggu)</h3>
 <h3 class="sub-heading sans">C. Jadwal Misa Jumat Pertama, Wilayah
 Rohani &amp; Devosi</h3>
 <table class="data-table" id="tabel-misa-khusus">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 25%;">Kegiatan Liturgi</th>
 <th style="width: 25%;">Jadwal Pelaksanaan</th>
 <th style="width: 50%;">Keterangan Pelayanan</th>
 </tr>
-</thead> <tbody id="tbody-misa-khusus">
+</thead>
+<tbody id="tbody-misa-khusus">
 <tr>
 <td><strong>Misa Jumat Pertama &amp; Adorasi</strong></td>
 <td>Setiap Jumat Pertama, Pukul 18.00 WITA</td>
@@ -1274,10 +1306,12 @@ WINDOW 3: WARTA PAROKI
 <tr>
 <td><strong>Halaman Aktif:</strong> Warta Paroki &amp; Pengumuman
 Umat</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Kembali ke Beranda</button> <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('warta-paroki')">↗ Buka Window Baru</button> </td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline"
+onclick="bukaWindowHalaman('beranda')">← Kembali ke Beranda</button>
+<button type="button" class="btn-win-nav"
+onclick="bukaDiTabBaru('warta-paroki')">↗ Buka Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
@@ -1332,10 +1366,12 @@ WINDOW 4: WILAYAH ROHANI (WILAYAH ROHANI + PROFIL + STATISTIK)
 <tr>
 <td><strong>Halaman Aktif:</strong> Direktori &amp; Statistik
 Wilayah Rohani (WR)</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Beranda</button>&nbsp; <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('wilayah-rohani')">↗ Window Baru</button> </td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline"
+onclick="bukaWindowHalaman('beranda')">← Beranda</button>&nbsp;
+<button type="button" class="btn-win-nav"
+onclick="bukaDiTabBaru('wilayah-rohani')">↗ Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
@@ -1346,6 +1382,7 @@ tersebar dalam Wilayah Rohani. Klik pada kartu atau tombol <strong>Profil
 &amp; Pengurus</strong> untuk membuka detail dan tautan langsung
 masing-masing Wilayah Rohani.</p>
 <!-- KPI STATISTIK WR -->
+<div id="wr-stat-kpi" class="stat-summary-grid sans"></div>
 <!-- SUB-TAB NAVIGASI WR: DIREKTORI KARTU | TABEL RINGKAS | STATISTIK & GRAFIK -->
 <div class="subtab-bar sans"><button type="button" id="wr-subbtn-kartu"
 class="subtab-btn active" onclick="pilihSubtabWR('kartu')">🗂 Kartu
@@ -1364,44 +1401,41 @@ placeholder="🔍 Cari nama WR, pelindung, ketua, atau lingkungan..."
 oninput="renderHalamanWilayahRohani()" type="text"><span
 id="wr-filter-count"
 style="font-size: 12.5px; font-weight: bold; color: rgb(139, 30, 36);"></span></div>
+<div id="wr-cards-grid" class="unit-grid sans"></div>
 </div>
 <!-- SUB-PANEL 2: GRAFIK & STATISTIK INTERAKTIF WR -->
 <div id="wr-panel-statistik" style="display: none;">
+<div id="wr-statistik-container" class="sans"></div>
 </div>
 <!-- SUB-PANEL 3: TABEL REKAPITULASI WR -->
 <div id="wr-panel-tabel" style="display: none;">
 <table class="data-table">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 8%;">No<br>
-<br>
 <br>
 </th>
 <th style="width: 24%;">Nama Wilayah Rohani<br>
 <br>
-<br>
 </th>
 <th style="width: 20%;">Ketua WR<br>
-<br>
 <br>
 </th>
 <th style="width: 16%;">Zona / Lingkungan<br>
 <br>
-<br>
 </th>
 <th style="width: 10%;">KK<br>
-<br>
 <br>
 </th>
 <th style="width: 10%;">Jiwa<br>
 <br>
-<br>
 </th>
 <th style="width: 12%;">Profil<br>
 <br>
-<br>
 </th>
 </tr>
-</thead> <tbody id="wr-tabel-body">
+</thead>
+<tbody id="wr-tabel-body">
 </tbody>
 </table>
 </div>
@@ -1416,10 +1450,12 @@ WINDOW 5: KELOMPOK KATEGORIAL (KATEGORIAL + PROFIL + STATISTIK)
 <tr>
 <td><strong>Halaman Aktif:</strong> Direktori &amp; Statistik
 Kelompok Kategorial</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Beranda</button> <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('kategorial')">↗ Window Baru</button> </td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline"
+onclick="bukaWindowHalaman('beranda')">← Beranda</button>
+<button type="button" class="btn-win-nav"
+onclick="bukaDiTabBaru('kategorial')">↗ Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
@@ -1430,6 +1466,7 @@ dan pelayanan sosial berdasarkan usia serta panggilan hidup. Klik
 tombol <strong>Profil &amp; Pengurus</strong> pada setiap kelompok
 untuk melihat detail dan tautan profil.</p>
 <!-- KPI STATISTIK KATEGORIAL -->
+<div id="kat-stat-kpi" class="stat-summary-grid sans"></div>
 <!-- SUB-TAB NAVIGASI KATEGORIAL -->
 <div class="subtab-bar sans"><button type="button" id="kat-subbtn-kartu"
 class="subtab-btn active" onclick="pilihSubtabKat('kartu')">🗂 Kartu
@@ -1448,40 +1485,38 @@ placeholder="🔍 Cari nama kelompok, koordinator, atau bidang..."
 oninput="renderHalamanKategorial()" type="text"> <span
 id="kat-filter-count"
 style="font-size: 12.5px; font-weight: bold; color: rgb(139, 30, 36);"></span></div>
+<div id="kat-cards-grid" class="unit-grid sans"></div>
 </div>
 <!-- SUB-PANEL 2: GRAFIK & STATISTIK KATEGORIAL -->
 <div id="kat-panel-statistik" style="display: none;">
+<div id="kat-statistik-container" class="sans"></div>
 </div>
 <!-- SUB-PANEL 3: TABEL REKAPITULASI KATEGORIAL -->
 <div id="kat-panel-tabel" style="display: none;">
 <table class="data-table">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 7%;">No<br>
-<br>
 <br>
 </th>
 <th style="width: 26%;">Nama Kelompok Kategorial<br>
 <br>
-<br>
 </th>
 <th style="width: 19%;">Bidang<br>
-<br>
 <br>
 </th>
 <th style="width: 20%;">Ketua / Koordinator<br>
 <br>
-<br>
 </th>
 <th style="width: 14%;">Anggota Aktif<br>
-<br>
 <br>
 </th>
 <th style="width: 14%;">Profil<br>
 <br>
-<br>
 </th>
 </tr>
-</thead> <tbody id="kat-tabel-body">
+</thead>
+<tbody id="kat-tabel-body">
 </tbody>
 </table>
 </div>
@@ -1496,10 +1531,12 @@ WINDOW 6: PROFIL PAROKI
 <tr>
 <td><strong>Halaman Aktif:</strong> Profil Paroki, Pastor &amp;
 Dewan Pastoral Paroki</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Kembali ke Beranda</button> <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('profil-paroki')">↗ Buka Window Baru</button> </td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline"
+onclick="bukaWindowHalaman('beranda')">← Kembali ke Beranda</button>
+<button type="button" class="btn-win-nav"
+onclick="bukaDiTabBaru('profil-paroki')">↗ Buka Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
@@ -1536,11 +1573,13 @@ menggalang solidaritas sosial lintas umat.</p>
 <h3 class="sub-heading sans">Gembala Paroki &amp; Pengurus Inti Dewan
 Pastoral Paroki (DPP)</h3>
 <table class="data-table">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 38%;">Jabatan Pelayanan</th>
 <th style="width: 62%;">Nama Lengkap</th>
 </tr>
-</thead> <tbody>
+</thead>
+<tbody>
 <tr>
 <td><strong>Pastor Paroki</strong></td>
 <td>RD. Bonifasius Boro Bin Ola, Pr.</td>
@@ -1586,11 +1625,15 @@ Kategorial di bawah ini untuk membuka kartu profil lengkapnya:</p>
 <div class="info-card">
 <h3>Wilayah Rohani<br>
 </h3>
+<div id="profil-quick-links-wr" class="sans"
+style="font-size: 12.5px; line-height: 1.9;"></div>
 </div>
 </td>
 <td class="col">
 <div class="info-card">
 <h3>Kelompok Kategorial</h3>
+<div id="profil-quick-links-kat" class="sans"
+style="font-size: 12.5px; line-height: 1.9;"></div>
 </div>
 </td>
 </tr>
@@ -1606,10 +1649,12 @@ WINDOW 7: PANDUAN SAKRAMEN
 <tbody>
 <tr>
 <td><strong>Halaman Aktif:</strong> Panduan Penerimaan Sakramen</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Kembali ke Beranda</button> <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('sakramen')">↗ Buka Window Baru</button> </td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline"
+onclick="bukaWindowHalaman('beranda')">← Kembali ke Beranda</button>
+<button type="button" class="btn-win-nav"
+onclick="bukaDiTabBaru('sakramen')">↗ Buka Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
@@ -1708,10 +1753,12 @@ WINDOW 8: SEKRETARIAT & KONTAK
 <tr>
 <td><strong>Halaman Aktif:</strong> Sekretariat Paroki &amp;
 Permohonan Intensi Misa</td>
-<td style="text-align: right;"> <button type="button"
-class="btn-win-nav outline" onclick="bukaWindowHalaman('beranda')">←
-Kembali ke Beranda</button> <button type="button" class="btn-win-nav"
-onclick="bukaDiTabBaru('kontak')">↗ Buka Window Baru</button> </td>
+<td style="text-align: right;">
+<button type="button" class="btn-win-nav outline"
+onclick="bukaWindowHalaman('beranda')">← Kembali ke Beranda</button>
+<button type="button" class="btn-win-nav"
+onclick="bukaDiTabBaru('kontak')">↗ Buka Window Baru</button>
+</td>
 </tr>
 </tbody>
 </table>
@@ -1748,8 +1795,8 @@ placeholder="Contoh: Yohanes Wuntu" required="" type="text"></div>
 <div class="form-group"><label for="whatsapp">Nomor WhatsApp:</label><input
 id="whatsapp" name="whatsapp" class="form-control"
 placeholder="Contoh: 08123456789" required="" type="text"></div>
-<div class="form-group"> <label for="jadwal">Jadwal Misa yang
-Dituju:</label>
+<div class="form-group">
+<label for="jadwal">Jadwal Misa yang Dituju:</label>
 <select id="jadwal" name="jadwal" class="form-control">
 <option value="Misa Harian Pagi (05.30 WITA)">Misa Harian Pagi
 (05.30 WITA)</option>
@@ -1769,7 +1816,10 @@ class="form-control"
 placeholder="Tuliskan nama yang didoakan dan ujud intensi..."
 required=""></textarea></div>
 <button type="submit" class="btn-submit">Kirim Permohonan
-Intensi</button> </form>
+Intensi</button>
+<p id="status-pesan"
+style="margin-top: 10px; font-size: 13px; color: rgb(27, 94, 32); font-weight: bold;"></p>
+</form>
 </div>
 </td>
 </tr>
@@ -1787,7 +1837,8 @@ onclick="if(event.target===this) tutupProfilUnit()">
 <table style="width: 100%; border-collapse: collapse;">
 <tbody>
 <tr>
-<td> <span id="modal-unit-badge"
+<td>
+<span id="modal-unit-badge"
 style="padding: 3px 9px; background-color: rgb(197, 155, 39); color: rgb(31, 31, 31); font-size: 11px; font-weight: bold;">PROFIL
 UNIT</span>
 <h3 id="modal-unit-title"
@@ -1797,12 +1848,11 @@ Unit</h3>
 style="font-size: 12.5px; color: rgb(243, 211, 122);">Keterangan Unit</span>
 <br>
 <br>
-<br>
 </td>
-<td style="text-align: right; vertical-align: top;"> <button
-type="button" class="btn-small"
+<td style="text-align: right; vertical-align: top;">
+<button type="button" class="btn-small"
 style="background-color: rgb(255, 255, 255); color: rgb(139, 30, 36);"
-onclick="tutupProfilUnit()">✕ Tutup</button> <br>
+onclick="tutupProfilUnit()">✕ Tutup</button>
 <br>
 <br>
 </td>
@@ -1810,6 +1860,7 @@ onclick="tutupProfilUnit()">✕ Tutup</button> <br>
 </tbody>
 </table>
 </div>
+<div class="profil-modal-body" id="modal-unit-body"></div>
 </div>
 </div>
 <!-- 8. FOOTER -->
@@ -1843,19 +1894,19 @@ style="display: none;">
 <table class="admin-header-table">
 <tbody>
 <tr>
-<td> <strong style="font-size: 18px;">Panel Admin Paroki Roh
-Kudus
+<td>
+<strong style="font-size: 18px;">Panel Admin Paroki Roh Kudus
 Tomohon</strong><br>
 <span style="font-size: 12px; color: rgb(243, 211, 122);">Semua
 Perubahan (Beranda, Misa, Warta, 24 WR, 24 Kategorial, Galeri &amp;
-PIN) Tersimpan Otomatis ke GitHub</span> <br>
+PIN) Tersimpan Otomatis ke GitHub</span>
 <br>
 <br>
 </td>
-<td style="text-align: right; vertical-align: top;"> <button
-type="button" class="btn-small"
+<td style="text-align: right; vertical-align: top;">
+<button type="button" class="btn-small"
 style="background-color: rgb(255, 255, 255); color: rgb(139, 30, 36);"
-onclick="tutupPanelAdmin()">✕ Tutup</button> <br>
+onclick="tutupPanelAdmin()">✕ Tutup</button>
 <br>
 <br>
 </td>
@@ -1877,6 +1928,8 @@ maupun pengaturan PIN. (PIN bawaan awal: <code>123456</code>)</div>
 Admin:</label><input id="input-pin-admin" class="form-control"
 placeholder="Masukkan PIN Admin" style="max-width: 260px;" required=""
 type="password"></div>
+<p id="pesan-login-admin"
+style="margin: 4px 0pt 10px; color: rgb(183, 28, 28); font-size: 13px; font-weight: bold;"></p>
 <button type="submit" class="btn-submit">Masuk dengan PIN</button>
 </form>
 </div>
@@ -1889,12 +1942,10 @@ type="password"></div>
 <td><strong style="font-size: 14px; color: rgb(36, 41, 46);">☁
 Koneksi Penyimpanan Otomatis ke GitHub</strong><br>
 <br>
-<br>
 </td>
 <td style="text-align: right;"><button type="button"
 class="btn-small btn-secondary" onclick="toggleFormGithubGlobal()">⚙
 Tampilkan / Sembunyikan Pengaturan GitHub</button><br>
-<br>
 <br>
 </td>
 </tr>
@@ -1913,12 +1964,10 @@ ke file <code>data-paroki.json</code> di GitHub.</p>
 / Organisasi GitHub:</label><input id="gh-owner" class="form-control"
 placeholder="Contoh: parokirohkudustomohon" type="text"><br>
 <br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Nama
 Repositori:</label><input id="gh-repo" class="form-control"
 placeholder="Contoh: website-paroki" type="text"><br>
-<br>
 <br>
 </td>
 </tr>
@@ -1927,12 +1976,10 @@ placeholder="Contoh: website-paroki" type="text"><br>
 (Cabang):</label><input id="gh-branch" class="form-control" value="main"
 placeholder="main" type="text"><br>
 <br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Folder
 Foto Galeri:</label><input id="gh-folder" class="form-control"
 value="galeri" placeholder="galeri" type="text"><br>
-<br>
 <br>
 </td>
 </tr>
@@ -1942,13 +1989,11 @@ Database JSON di GitHub:</label><input id="gh-json-path"
 class="form-control" value="data-paroki.json"
 placeholder="data-paroki.json" type="text"><br>
 <br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">GitHub
 Personal Access Token (PAT):</label><input id="gh-token"
 class="form-control"
 placeholder="ghp_xxxxxxxxxxxx (izin repo / contents)" type="password"><br>
-<br>
 <br>
 </td>
 </tr>
@@ -1965,6 +2010,8 @@ Semua Perubahan ke GitHub Sekarang</button>
 onclick="muatSemuaDataDariGithub(true)">⬇ Ambil Data Terbaru dari
 GitHub</button>
 </div>
+<p id="github-status-msg"
+style="margin: 8px 0pt 0pt; font-size: 12px; font-weight: bold; color: rgb(27, 94, 32);"></p>
 </div>
 <div style="margin-bottom: 14px;">
 <button type="button" class="btn-secondary" onclick="unduhHtmlTerbaru()">⬇
@@ -1976,6 +2023,8 @@ onclick="resetDataAwalHtml()">↺ Reset ke Data Awal</button>
 <button type="button" class="btn-small btn-delete"
 style="padding: 9px 12px;" onclick="keluarAdmin()">Keluar Admin</button>
 </div>
+<p id="admin-global-status"
+style="margin: 0pt 0pt 12px; font-size: 13px; font-weight: bold; color: rgb(27, 94, 32);"></p>
 <div class="admin-tabs">
 <button type="button" id="tab-btn-beranda" class="admin-tab-btn active"
 onclick="pilihTabAdmin('beranda')">1. Beranda</button>
@@ -2018,12 +2067,10 @@ class="form-control"></textarea></div>
 for="in-beranda-quote-ref">Sumber Ayat:</label><input
 id="in-beranda-quote-ref" class="form-control" type="text"><br>
 <br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;"
 for="in-beranda-bg-src">Gambar Latar Belakang Banner:</label><input
 id="in-beranda-bg-src" class="form-control" type="text"><br>
-<br>
 <br>
 </td>
 </tr>
@@ -2042,12 +2089,10 @@ id="in-beranda-desc" rows="2" class="form-control"></textarea></div>
 for="in-beranda-galeri-title">Judul Seksi Galeri:</label><input
 id="in-beranda-galeri-title" class="form-control" type="text"><br>
 <br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;"
 for="in-beranda-akses-title">Judul Seksi Akses Cepat:</label><input
 id="in-beranda-akses-title" class="form-control" type="text"><br>
-<br>
 <br>
 </td>
 </tr>
@@ -2056,12 +2101,10 @@ id="in-beranda-akses-title" class="form-control" type="text"><br>
 for="in-beranda-galeri-desc">Keterangan Seksi Galeri:</label><textarea
 id="in-beranda-galeri-desc" rows="2" class="form-control"></textarea><br>
 <br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;"
 for="in-beranda-akses-desc">Keterangan Seksi Akses Cepat:</label><textarea
 id="in-beranda-akses-desc" rows="2" class="form-control"></textarea><br>
-<br>
 <br>
 </td>
 </tr>
@@ -2080,7 +2123,6 @@ style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 1 -
 Deskripsi:</label><textarea id="in-beranda-card1-desc" rows="2"
 class="form-control"></textarea><br>
 <br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Kartu
 2 - Judul:</label><input id="in-beranda-card2-title"
@@ -2088,7 +2130,6 @@ class="form-control" type="text"><label
 style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 2 -
 Deskripsi:</label><textarea id="in-beranda-card2-desc" rows="2"
 class="form-control"></textarea><br>
-<br>
 <br>
 </td>
 </tr>
@@ -2100,7 +2141,6 @@ style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 3 -
 Deskripsi:</label><textarea id="in-beranda-card3-desc" rows="2"
 class="form-control"></textarea><br>
 <br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Kartu
 4 - Judul:</label><input id="in-beranda-card4-title"
@@ -2108,7 +2148,6 @@ class="form-control" type="text"><label
 style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 4 -
 Deskripsi:</label><textarea id="in-beranda-card4-desc" rows="2"
 class="form-control"></textarea><br>
-<br>
 <br>
 </td>
 </tr>
@@ -2134,12 +2173,10 @@ Jadwal Misa Mingguan</h3>
 / Waktu:</label><input id="in-mingguan-hari" class="form-control"
 placeholder="Contoh: Minggu Pagi II" type="text"><br>
 <br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jam
 (WITA):</label><input id="in-mingguan-jam" class="form-control"
 placeholder="Contoh: 08.30 WITA" type="text"><br>
-<br>
 <br>
 </td>
 </tr>
@@ -2148,13 +2185,11 @@ placeholder="Contoh: 08.30 WITA" type="text"><br>
 Perayaan:</label><input id="in-mingguan-jenis" class="form-control"
 placeholder="Contoh: Misa Utama Paroki &amp; BIAK" type="text"><br>
 <br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Tempat
 &amp; Keterangan:</label><input id="in-mingguan-ket"
 class="form-control" placeholder="Contoh: Gereja Pusat (Koor OMK)"
 type="text"><br>
-<br>
 <br>
 </td>
 </tr>
@@ -2170,22 +2205,17 @@ onclick="batalEditMisa('mingguan')">Batal / Bersihkan Form</button>
 <thead><tr>
 <th>Hari<br>
 <br>
-<br>
 </th>
 <th>Jam<br>
-<br>
 <br>
 </th>
 <th>Perayaan<br>
 <br>
-<br>
 </th>
 <th>Keterangan<br>
 <br>
-<br>
 </th>
 <th style="width: 125px;">Aksi<br>
-<br>
 <br>
 </th>
 </tr>
@@ -2205,12 +2235,10 @@ Jadwal Misa Harian</h3>
 id="in-harian-hari" class="form-control"
 placeholder="Contoh: Senin – Sabtu" type="text"><br>
 <br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jam
 (WITA):</label><input id="in-harian-jam" class="form-control"
 placeholder="Contoh: 05.30 WITA" type="text"><br>
-<br>
 <br>
 </td>
 </tr>
@@ -2219,13 +2247,11 @@ placeholder="Contoh: 05.30 WITA" type="text"><br>
 Perayaan:</label><input id="in-harian-jenis" class="form-control"
 placeholder="Contoh: Misa Harian Pagi" type="text"><br>
 <br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Kapel
 / Gereja &amp; Keterangan:</label><input id="in-harian-ket"
 class="form-control" placeholder="Contoh: Kapel Pusat Paroki"
 type="text"><br>
-<br>
 <br>
 </td>
 </tr>
@@ -2241,22 +2267,17 @@ onclick="batalEditMisa('harian')">Batal / Bersihkan Form</button>
 <thead><tr>
 <th>Hari<br>
 <br>
-<br>
 </th>
 <th>Jam<br>
-<br>
 <br>
 </th>
 <th>Perayaan<br>
 <br>
-<br>
 </th>
 <th>Kapel / Gereja<br>
 <br>
-<br>
 </th>
 <th style="width: 125px;">Aksi<br>
-<br>
 <br>
 </th>
 </tr>
@@ -2285,18 +2306,14 @@ onclick="batalEditMisa('khusus')">Batal / Bersihkan Form</button>
 <thead><tr>
 <th>Kegiatan Liturgi<br>
 <br>
-<br>
 </th>
 <th>Jadwal Pelaksanaan<br>
-<br>
 <br>
 </th>
 <th>Keterangan<br>
 <br>
-<br>
 </th>
 <th style="width: 125px;">Aksi<br>
-<br>
 <br>
 </th>
 </tr>
@@ -2314,47 +2331,28 @@ Paroki &amp; Pengumuman</h3>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Kategori
 Warta:</label><input id="in-warta-kategori" class="form-control"
-placeholder="Contoh: SAKRAMEN / LITURGI" type="text"><br>
+type="text"><br>
 <br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Tanggal
 / Waktu:</label><input id="in-warta-tanggal" class="form-control"
-placeholder="Contoh: Minggu Ini / Desember 2026" type="text"><br>
+type="text"><br>
 <br>
 </td>
 </tr>
 </tbody>
 </table>
 <div class="form-group"><label>Judul Warta / Pengumuman:</label><input
-id="in-warta-judul" class="form-control"
-placeholder="Tuliskan judul pengumuman..." type="text"></div>
+id="in-warta-judul" class="form-control" type="text"></div>
 <div class="form-group"><label>Ringkasan / Isi Warta Paroki:</label><textarea
-id="in-warta-isi" rows="3" class="form-control"
-placeholder="Tuliskan isi lengkap pengumuman..."></textarea></div>
-<table class="two-col">
-<tbody>
-<tr>
-<td class="col"><label style="font-size: 12px; font-weight: bold;">Sematkan
-Link / URL (Opsional):</label><input id="in-warta-link"
-class="form-control"
-placeholder="Contoh: https://forms.gle/... atau #sakramen" type="text"><br>
-<br>
-</td>
-<td class="col"><label style="font-size: 12px; font-weight: bold;">Teks
-Tombol Link (Opsional):</label><input id="in-warta-link-teks"
-class="form-control"
-placeholder="Contoh: Daftar Sekarang / Buka Dokumen" type="text"><br>
-<br>
-</td>
-</tr>
-</tbody>
-</table>
+id="in-warta-isi" rows="3" class="form-control"></textarea></div>
 <div style="margin: 8px 0pt 14px;">
 <button type="button" class="btn-submit" onclick="simpanWartaParoki()">✔
 Simpan Warta Paroki &amp; GitHub</button>
 <button type="button" class="btn-secondary" onclick="batalEditWarta()">Batal
 / Bersihkan Form</button>
 </div>
+<div id="admin-list-warta"></div>
 </div>
 <!-- TAB 6: SLIDE GALERI -->
 <div id="tab-panel-galeri" class="admin-card" style="display: none;">
@@ -2387,18 +2385,14 @@ Simpan Slide Galeri &amp; GitHub</button>
 <thead><tr>
 <th style="width: 24%;">Pratinjau &amp; URL<br>
 <br>
-<br>
 </th>
 <th style="width: 28%;">Judul Slide<br>
-<br>
 <br>
 </th>
 <th style="width: 33%;">Keterangan<br>
 <br>
-<br>
 </th>
 <th style="width: 15%;">Aksi<br>
-<br>
 <br>
 </th>
 </tr>
@@ -2426,12 +2420,10 @@ style="border-style: solid; border-color: rgb(223, 216, 204) rgb(223, 216, 204) 
 Wilayah Rohani:</label><input id="in-wr-nama" class="form-control"
 placeholder="Contoh: WR 1 - St. Petrus" type="text"><br>
 <br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Zona
 / Kelurahan:</label><input id="in-wr-zona" class="form-control"
 placeholder="Contoh: Matani I" type="text"><br>
-<br>
 <br>
 </td>
 </tr>
@@ -2440,12 +2432,10 @@ placeholder="Contoh: Matani I" type="text"><br>
 Wilayah Rohani:</label><input id="in-wr-ketua" class="form-control"
 placeholder="Nama Ketua WR" type="text"><br>
 <br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Sekretaris
 &amp; Bendahara:</label><input id="in-wr-pengurus" class="form-control"
 placeholder="Sekretaris: ... | Bendahara: ..." type="text"><br>
-<br>
 <br>
 </td>
 </tr>
@@ -2454,12 +2444,10 @@ placeholder="Sekretaris: ... | Bendahara: ..." type="text"><br>
 Kepala Keluarga (KK):</label><input id="in-wr-kk" class="form-control"
 min="0" placeholder="Contoh: 45" type="number"><br>
 <br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jumlah
 Jiwa (Umat):</label><input id="in-wr-jiwa" class="form-control" min="0"
 placeholder="Contoh: 168" type="number"><br>
-<br>
 <br>
 </td>
 </tr>
@@ -2470,13 +2458,11 @@ class="form-control"
 placeholder="Contoh: Pria: 82, Wanita: 86, OMK: 34, BIAK: 28"
 type="text"><br>
 <br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jadwal
 Ibadah &amp; Kontak WA:</label><input id="in-wr-jadwal"
 class="form-control"
 placeholder="Contoh: Kamis 18.30 WITA | WA: 0812..." type="text"><br>
-<br>
 <br>
 </td>
 </tr>
@@ -2495,29 +2481,26 @@ Simpan Wilayah Rohani &amp; GitHub</button>
 </div>
 </div>
 <table class="data-table">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 24%;">Wilayah Rohani<br>
-<br>
 <br>
 </th>
 <th style="width: 22%;">Ketua WR<br>
 <br>
-<br>
 </th>
 <th style="width: 16%;">Zona<br>
-<br>
 <br>
 </th>
 <th style="width: 16%;">Statistik (KK/Jiwa)<br>
 <br>
-<br>
 </th>
 <th style="width: 22%;">Aksi<br>
 <br>
-<br>
 </th>
 </tr>
-</thead> <tbody id="admin-list-wr">
+</thead>
+<tbody id="admin-list-wr">
 </tbody>
 </table>
 </div>
@@ -2539,10 +2522,9 @@ style="border-style: solid; border-color: rgb(223, 216, 204) rgb(223, 216, 204) 
 Kelompok Kategorial:</label><input id="in-kat-nama" class="form-control"
 placeholder="Contoh: Orang Muda Katolik (OMK)" type="text"><br>
 <br>
-<br>
 </td>
-<td class="col"> <label
-style="font-size: 12px; font-weight: bold;">Bidang
+<td class="col">
+<label style="font-size: 12px; font-weight: bold;">Bidang
 Pelayanan:</label>
 <select id="in-kat-bidang" class="form-control">
 <option value="Liturgi &amp; Peribadatan">Liturgi &amp; Peribadatan</option>
@@ -2554,7 +2536,6 @@ Kemasyarakatan</option>
 </select>
 <br>
 <br>
-<br>
 </td>
 </tr>
 <tr>
@@ -2562,13 +2543,11 @@ Kemasyarakatan</option>
 / Koordinator:</label><input id="in-kat-ketua" class="form-control"
 placeholder="Nama Ketua / Koordinator" type="text"><br>
 <br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Pengurus
 Inti &amp; Pendamping:</label><input id="in-kat-pengurus"
 class="form-control" placeholder="Sekretaris: ... | Pendamping: ..."
 type="text"><br>
-<br>
 <br>
 </td>
 </tr>
@@ -2577,13 +2556,11 @@ type="text"><br>
 Anggota Aktif:</label><input id="in-kat-anggota" class="form-control"
 min="0" placeholder="Contoh: 120" type="number"><br>
 <br>
-<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jadwal
 Kegiatan &amp; Kontak WA:</label><input id="in-kat-jadwal"
 class="form-control"
 placeholder="Contoh: Setiap Sabtu 19.00 WITA | WA: 0812..." type="text"><br>
-<br>
 <br>
 </td>
 </tr>
@@ -2602,29 +2579,26 @@ Simpan Kelompok Kategorial &amp; GitHub</button>
 </div>
 </div>
 <table class="data-table">
-<thead> <tr>
+<thead>
+<tr>
 <th style="width: 26%;">Kelompok Kategorial<br>
-<br>
 <br>
 </th>
 <th style="width: 20%;">Bidang<br>
 <br>
-<br>
 </th>
 <th style="width: 20%;">Koordinator<br>
-<br>
 <br>
 </th>
 <th style="width: 12%;">Anggota<br>
 <br>
-<br>
 </th>
 <th style="width: 22%;">Aksi<br>
 <br>
-<br>
 </th>
 </tr>
-</thead> <tbody id="admin-list-kat">
+</thead>
+<tbody id="admin-list-kat">
 </tbody>
 </table>
 </div>
@@ -3691,16 +3665,12 @@ keterangan: colsK[2].innerText.trim()
 }
 }
 
-// =====================================================================
-// BAGIAN A: BACA DATA WARTA DARI HTML AWAL (Di dalam bacaDataDariDomHtml)
-// =====================================================================
 var warta = [];
 var itemsWarta = document.querySelectorAll("#daftar-warta-paroki .news-item");
 for (var w = 0; w < itemsWarta.length; w++) {
 var metaEl = itemsWarta[w].querySelector(".news-meta");
 var h3El = itemsWarta[w].querySelector("h3");
 var pEl = itemsWarta[w].querySelector("p");
-var linkEl = itemsWarta[w].querySelector("a.news-link");
 
 var metaTeks = metaEl ? metaEl.innerText.trim() : "WARTA PAROKI • Terbaru";
 var bagianMeta = metaTeks.split("•");
@@ -3708,9 +3678,7 @@ warta.push({
 kategori: bagianMeta[0] ? bagianMeta[0].trim() : "WARTA PAROKI",
 tanggal: bagianMeta[1] ? bagianMeta[1].trim() : "Terbaru",
 judul: h3El ? h3El.innerText.trim().replace(/^\d+\.\s*/, "") : "",
-isi: pEl ? pEl.innerText.trim() : "",
-link: linkEl ? (linkEl.getAttribute("href") || "") : "",
-linkTeks: linkEl ? linkEl.innerText.replace(/^🔗\s*/, "").trim() : ""
+isi: pEl ? pEl.innerText.trim() : ""
 });
 }
 
@@ -3841,23 +3809,12 @@ htmlK += "<tr><td><strong>" + escapeHtml(kh.kegiatan) + "</strong></td><td>" + e
 tbodyKhusus.innerHTML = htmlK;
 }
 
-// =====================================================================
-// BAGIAN B: RENDER WARTA KE HALAMAN PUBLIK (Di dalam renderHalamanPublik)
-// =====================================================================
 var wadahWarta = document.getElementById("daftar-warta-paroki");
 if (wadahWarta) {
 var htmlW = "";
 for (var w = 0; w < dataAktif.warta.length; w++) {
 var wt = dataAktif.warta[w];
-var tombolLinkHtml = "";
-if (wt.link && wt.link.trim() !== "") {
-var urlBersih = wt.link.trim();
-var isAnchorInternal = urlBersih.charAt(0) === "#";
-var targetAttr = isAnchorInternal ? "" : ' target="_blank" rel="noopener noreferrer"';
-var labelTombol = (wt.linkTeks && wt.linkTeks.trim() !== "") ? wt.linkTeks.trim() : "Buka Tautan";
-tombolLinkHtml = '<div style="margin-top: 10px;"><a class="btn-win-nav news-link" style="margin-left: 0;" href="' + escapeHtml(urlBersih) + '"' + targetAttr + '>🔗 ' + escapeHtml(labelTombol) + '</a></div>';
-}
-htmlW += '<div class="news-item"><span class="news-meta sans">' + escapeHtml(wt.kategori) + ' &bull; ' + escapeHtml(wt.tanggal) + '</span><h3>' + (w + 1) + '. ' + escapeHtml(wt.judul) + '</h3><p>' + escapeHtml(wt.isi) + '</p>' + tombolLinkHtml + '</div>\n';
+htmlW += '<div class="news-item"><span class="news-meta sans">' + escapeHtml(wt.kategori) + ' &bull; ' + escapeHtml(wt.tanggal) + '</span><h3>' + (w + 1) + '. ' + escapeHtml(wt.judul) + '</h3><p>' + escapeHtml(wt.isi) + '</p></div>\n';
 }
 wadahWarta.innerHTML = htmlW;
 }
@@ -3916,25 +3873,30 @@ sK += "<tr><td>" + escapeHtml(kh.kegiatan) + "</td><td>" + escapeHtml(kh.jadwal)
 listK.innerHTML = sK;
 }
 
-// =====================================================================
-// BAGIAN C: RENDER DAFTAR WARTA DI PANEL ADMIN (Di dalam renderDaftarAdmin)
-// =====================================================================
 var listW = document.getElementById("admin-list-warta");
 if (listW) {
 var sW = "";
 for (var w = 0; w < dataAktif.warta.length; w++) {
 var wt = dataAktif.warta[w];
-var infoLinkAdmin = "";
-if (wt.link && wt.link.trim() !== "") {
-var teksLinkAdmin = (wt.linkTeks && wt.linkTeks.trim() !== "") ? wt.linkTeks.trim() : "Buka Tautan";
-infoLinkAdmin = '<div style="font-size: 12px; margin-bottom: 8px; color: #8B1E24;"><strong>🔗 Link Tersemat:</strong> <a href="' + escapeHtml(wt.link) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(teksLinkAdmin) + '</a> <span style="color: #555;">(' + escapeHtml(wt.link) + ')</span></div>';
-}
-sW += '<div class="news-item" style="margin-bottom: 10px;"><span class="news-meta sans">' + escapeHtml(wt.kategori) + ' &bull; ' + escapeHtml(wt.tanggal) + '</span><h3 style="font-size: 16px;">' + (w + 1) + '. ' + escapeHtml(wt.judul) + '</h3><p style="margin-bottom: 8px;">' + escapeHtml(wt.isi) + '</p>' + infoLinkAdmin +
+sW += '<div class="news-item" style="margin-bottom: 10px;"><span class="news-meta sans">' + escapeHtml(wt.kategori) + ' &bull; ' + escapeHtml(wt.tanggal) + '</span><h3 style="font-size: 16px;">' + (w + 1) + '. ' + escapeHtml(wt.judul) + '</h3><p style="margin-bottom: 8px;">' + escapeHtml(wt.isi) + '</p>' +
 '<button type="button" class="btn-small btn-edit" onclick="editWartaParoki(' + w + ')">Edit Warta</button>' +
 '<button type="button" class="btn-small btn-delete" onclick="hapusItem(\'warta\', ' + w + ')">Hapus Warta</button></div>';
 }
 listW.innerHTML = sW;
 }
+
+var listG = document.getElementById("admin-list-galeri");
+if (listG && dataAktif.galeri) {
+var sG = "";
+for (var g = 0; g < dataAktif.galeri.length; g++) {
+var gl = dataAktif.galeri[g];
+sG += "<tr><td style='word-break: break-all; font-size: 11px;'><img src='" + escapeHtml(gl.src) + "' alt='' class='galeri-thumb' onerror=\"this.style.display='none'\">" + escapeHtml(gl.src) + "</td><td>" + escapeHtml(gl.judul) + "</td><td>" + escapeHtml(gl.keterangan) + "</td><td>" +
+'<button type="button" class="btn-small btn-edit" onclick="editSlideGaleri(' + g + ')">Edit</button>' +
+'<button type="button" class="btn-small btn-delete" onclick="hapusItem(\'galeri\', ' + g + ')">Hapus</button></td></tr>';
+}
+listG.innerHTML = sG;
+}
+
 // Daftar Admin Wilayah Rohani
 var listWR = document.getElementById("admin-list-wr");
 if (listWR && dataAktif.wilayahRohani) {
@@ -4347,38 +4309,16 @@ document.getElementById("in-khusus-ket").value = "";
 }
 }
 
-// =====================================================================
-// BAGIAN D: FUNGSI SIMPAN, EDIT & BATAL WARTA PAROKI
-// =====================================================================
-function normalisasiUrlWarta(urlInput) {
-var u = (urlInput || "").trim();
-if (!u) return "";
-if (/^(https?:\/\/|mailto:|tel:|#|\/)/i.test(u)) {
-return u;
-}
-return "https://" + u;
-}
-
 function simpanWartaParoki() {
 var kategori = document.getElementById("in-warta-kategori").value.trim() || "WARTA PAROKI";
 var tanggal = document.getElementById("in-warta-tanggal").value.trim() || "Terbaru";
 var judul = document.getElementById("in-warta-judul").value.trim();
 var isi = document.getElementById("in-warta-isi").value.trim();
-var link = normalisasiUrlWarta(document.getElementById("in-warta-link").value);
-var linkTeks = document.getElementById("in-warta-link-teks").value.trim();
 var idx = parseInt(document.getElementById("edit-idx-warta").value, 10);
 
 if (!judul || !isi) { tampilkanStatusAdmin("Mohon isi Judul dan Isi Warta Paroki."); return; }
 
-var wartaBaru = {
-kategori: kategori.toUpperCase(),
-tanggal: tanggal,
-judul: judul,
-isi: isi,
-link: link,
-linkTeks: linkTeks
-};
-
+var wartaBaru = { kategori: kategori.toUpperCase(), tanggal: tanggal, judul: judul, isi: isi };
 if (idx >= 0 && idx < dataAktif.warta.length) {
 dataAktif.warta[idx] = wartaBaru;
 simpanKeStorageRenderDanGithub("Warta Paroki berhasil diperbarui.", "Edit Warta Paroki");
@@ -4392,14 +4332,10 @@ batalEditWarta();
 function editWartaParoki(idx) {
 var wt = dataAktif.warta[idx];
 document.getElementById("edit-idx-warta").value = idx;
-document.getElementById("in-warta-kategori").value = wt.kategori || "";
-document.getElementById("in-warta-tanggal").value = wt.tanggal || "";
-document.getElementById("in-warta-judul").value = wt.judul || "";
-document.getElementById("in-warta-isi").value = wt.isi || "";
-document.getElementById("in-warta-link").value = wt.link || "";
-document.getElementById("in-warta-link-teks").value = wt.linkTeks || "";
-var panel = document.getElementById("tab-panel-warta");
-if (panel) panel.scrollIntoView({ behavior: "smooth" });
+document.getElementById("in-warta-kategori").value = wt.kategori;
+document.getElementById("in-warta-tanggal").value = wt.tanggal;
+document.getElementById("in-warta-judul").value = wt.judul;
+document.getElementById("in-warta-isi").value = wt.isi;
 }
 
 function batalEditWarta() {
@@ -4408,9 +4344,8 @@ document.getElementById("in-warta-kategori").value = "";
 document.getElementById("in-warta-tanggal").value = "";
 document.getElementById("in-warta-judul").value = "";
 document.getElementById("in-warta-isi").value = "";
-document.getElementById("in-warta-link").value = "";
-document.getElementById("in-warta-link-teks").value = "";
 }
+
 function simpanSlideGaleri() {
 var src = document.getElementById("in-galeri-src").value.trim();
 var judul = document.getElementById("in-galeri-judul").value.trim();
