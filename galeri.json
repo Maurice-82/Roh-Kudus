@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:46:04.978Z",
+  "updatedAt": "2026-12-09T15:54:38.531Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -112,30 +112,6 @@
       "demografi": "Pria: 95, Wanita: 99, OMK: 40, BIAK: 30",
       "jadwal": "Kamis, 18.30 WITA | WA: 0812-4401-0103",
       "profil": "Wilayah Rohani St. Yohanes Penginjil dikenal dengan pembinaan kitab suci keluarga dan partisipasi aktif OMK dalam liturgi paroki."
-    },
-    {
-      "id": "wr-4",
-      "nama": "WR 4 - St. Andreas",
-      "zona": "Matani II",
-      "ketua": "Bpk. Andreas Pondaag",
-      "pengurus": "Sekretaris: Bpk. Stefanus Rorong | Bendahara: Ibu Veronika Lasut",
-      "kk": 39,
-      "jiwa": 145,
-      "demografi": "Pria: 71, Wanita: 74, OMK: 27, BIAK: 21",
-      "jadwal": "Selasa, 18.30 WITA | WA: 0812-4401-0104",
-      "profil": "Komunitas umat di Matani Dua bagian selatan yang menjunjung tinggi gotong royong dan devosi kepada Bunda Maria."
-    },
-    {
-      "id": "wr-5",
-      "nama": "WR 5 - St. Yakobus",
-      "zona": "Matani III",
-      "ketua": "Bpk. Yakobus Tendean",
-      "pengurus": "Sekretaris: Ibu Elisabeth Mandagi | Bendahara: Ibu Christina Wowor",
-      "kk": 46,
-      "jiwa": 171,
-      "demografi": "Pria: 84, Wanita: 87, OMK: 32, BIAK: 25",
-      "jadwal": "Kamis, 18.30 WITA | WA: 0812-4401-0105",
-      "profil": "Wilayah Rohani St. Yakobus di Matani Tiga aktif menyelenggarakan doa rosario bergilir dan kunjungan kasih bagi lansia."
     },
     {
       "id": "wr-6",
