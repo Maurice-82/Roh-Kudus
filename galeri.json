@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T15:57:04.248Z",
+  "updatedAt": "2026-12-09T16:02:22.124Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -100,7 +100,20 @@
       "keterangan": "Pleno Proker dan Budgeting Tingkat Kevikepan Tomohon"
     }
   ],
-  "wilayahRohani": [],
+  "wilayahRohani": [
+    {
+      "id": "wr-1",
+      "nama": "WR. St. Albertus Magnus",
+      "zona": "Paslaten II",
+      "ketua": "-",
+      "pengurus": "Sekretaris: Sdri. Gabriella Rotinsulu | Bendahara: Ibu Imelda Kumaat",
+      "kk": 48,
+      "jiwa": 50,
+      "demografi": "-",
+      "jadwal": "Rabu, 18.30 WITA",
+      "profil": "-"
+    }
+  ],
   "kategorial": [
     {
       "id": "kat-1",
