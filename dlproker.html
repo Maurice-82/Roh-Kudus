@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html class="scroll-smooth" lang="id"><head>
+
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>PROKER WR/KK — Unduh Dokumen Program Kerja &amp; Anggaran 2027 | Paroki Roh Kudus Tomohon</title><!-- Tailwind CSS via CDN -->
+  
+  
+  <script src="https://cdn.tailwindcss.com"></script><!-- Google Fonts: Inter -->
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            paroki: {
+              50: '#eff6ff',
+              100: '#dbeafe',
+              200: '#bfdbfe',
+              600: '#2563eb',
+              700: '#1d4ed8',
+              800: '#1e40af',
+              900: '#0f172a',
+            }
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    /* Custom scrollbar ringan */
+    ::-webkit-scrollbar {
+      width: 8px;
+      height: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style></head><body class="bg-slate-50 text-slate-800 font-sans antialiased selection:bg-blue-600 selection:text-white flex flex-col min-h-screen">
+
+  <!-- Top Navigation Bar -->
+  <nav class="sticky top-0 z-30 bg-white/90 backdrop-blur-md border-b border-slate-200/80 shadow-sm">
+    </nav><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 flex items-center justify-between gap-4">
+      <div class="flex items-center gap-3 min-w-0">
+        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-blue-700 to-slate-900 text-white flex items-center justify-center shadow-md shrink-0">
+          <!-- Ikon Dokumen / Gereja -->
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253">
+          </path>
+        </svg></div>
+        <div class="truncate">
+          <span class="block text-sm sm:text-base font-bold text-slate-900 truncate">PROKER WR/KK 2027</span>
+          <span class="block text-xs text-slate-500 truncate">Paroki Roh Kudus Tomohon</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-3 shrink-0">
+        <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold bg-blue-50 text-blue-700 border border-blue-200/70">
+          <span class="w-2 h-2 rounded-full bg-blue-600 animate-pulse"></span>
+          52 Dokumen PDF
+        </span>
+      </div>
+    </div>
+  
+
+  <!-- Hero Section -->
+  <header class="relative overflow-hidden bg-gradient-to-br from-slate-900 via-blue-950 to-slate-900 text-white border-b border-slate-800">
+    </header><div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4"><br>
+
+        <div class="relative flex-1">
+          <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-slate-400">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-4.35-4.35m0 0A7.5 7.5 0 103.5 10.5a7.5 7.5 0 0013.15 6.15z">
+            </path>
+          </svg></div>
+          <input id="searchInput" placeholder="Cari nama file... (misal: Bonifasius, WKRI, DPP, KBK, OMK)" class="w-full pl-11 pr-10 py-3 rounded-xl bg-slate-50 border border-slate-200 text-sm text-slate-900 placeholder-slate-400 focus:outline-none focus:bg-white focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 transition-all" type="text">
+          <button type="button" id="clearSearchBtn" title="Hapus pencarian" class="hidden absolute inset-y-0 right-0 flex items-center pr-3 text-slate-400 hover:text-slate-600">
+            <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12">
+            </path>
+          </svg></button>
+        </div>
+
+        <!-- Sort Dropdown & Counter -->
+        <div class="flex items-center justify-between sm:justify-end gap-3 shrink-0">
+          <div class="text-xs sm:text-sm text-slate-500 font-medium">
+            Menampilkan <span id="visibleCount" class="font-bold text-slate-900">52</span> dari <span class="font-semibold text-slate-700">52</span> file
+          </div>
+
+          <div class="relative">
+            <select id="sortSelect" aria-label="Urutkan file" class="appearance-none pl-3.5 pr-9 py-2.5 rounded-xl bg-slate-50 border border-slate-200 text-xs sm:text-sm font-semibold text-slate-700 hover:border-slate-300 focus:outline-none focus:border-blue-600 focus:ring-2 focus:ring-blue-600/20 cursor-pointer transition-all">
+              <option value="asc">Urutkan: A → Z</option>
+              <option value="desc">Urutkan: Z → A</option>
+            </select>
+            <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center pr-3 text-slate-500">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7">
+              </path>
+            </svg></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Category Filter Pills -->
+      <div class="mt-4 pt-4 border-t border-slate-100 flex items-center gap-2 overflow-x-auto pb-1" id="categoryFilters">
+        <!-- Tombol kategori dirender melalui JavaScript agar count selalu akurat -->
+      </div>
+    
+
+    <!-- Toast Notifikasi Unduhan -->
+    <div id="downloadToast" class="fixed bottom-5 right-5 z-50 hidden transform transition-all duration-300 translate-y-4 opacity-0">
+      <div class="flex items-center gap-3 bg-slate-900 text-white px-4 py-3.5 rounded-2xl shadow-xl border border-slate-700/80 max-w-sm">
+        <div class="w-8 h-8 rounded-xl bg-blue-600/30 text-blue-400 flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4">
+          </path>
+        </svg></div>
+        <div class="min-w-0">
+          <p class="text-xs font-semibold text-blue-300">Memulai Unduhan PDF</p>
+          <p id="toastFileName" class="text-xs sm:text-sm font-medium text-white truncate">Nama File.pdf</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Grid Daftar File / Tombol Download -->
+    <section aria-label="Daftar File Unduhan">
+      </section><div id="filesGrid" class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-3.5 sm:gap-4">
+        <!-- Kartu tombol unduh dirender otomatis di sini -->
+      </div>
+
+      <!-- Empty State saat pencarian tidak ditemukan -->
+      <div id="emptyState" class="hidden bg-white rounded-2xl border border-slate-200 p-10 text-center my-4">
+        <div class="w-14 h-14 rounded-2xl bg-slate-100 text-slate-400 flex items-center justify-center mx-auto mb-4">
+          <svg class="w-7 h-7" fill="none" stroke="currentColor" stroke-width="2" viewbox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9.172 16.172a4 4 0 015.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
+          </path>
+        </svg></div>
+        <h3 class="text-base font-bold text-slate-900">Dokumen tidak ditemukan</h3>
+        <p class="text-sm text-slate-500 mt-1 max-w-md mx-auto">
+          Tidak ada nama file yang cocok dengan kata kunci atau filter kategori yang dipilih.
+        </p>
+        <button type="button" id="resetFilterBtn" class="mt-4 inline-flex items-center gap-2 px-4 py-2.5 rounded-xl bg-blue-600 hover:bg-blue-700 text-white text-sm font-semibold transition-colors">
+          Reset Pencarian &amp; Filter
+        </button>
+      </div>
+    
+
+  
+
+  <!-- Footer -->
+  <footer class="bg-white border-t border-slate-200 mt-12">
+    </footer><div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs sm:text-sm text-slate-500">
+      <div class="text-center sm:text-left">
+        <span class="font-semibold text-slate-700">PROKER WR/KK 2027</span> — Paroki Roh Kudus Tomohon
+      </div>
+      <div class="text-center sm:text-right text-slate-400">
+        Portal Unduhan Dokumen Program Kerja &amp; Anggaran
+      </div>
+    </div>
+  
+
+  <!-- Application Script -->
+  <script>
+    /**
+     * Daftar lengkap dan akurat 52 file PDF dari folder Google Drive PROKER WR/KK
+     */
+    const driveFiles = [
+      { title: "DPP Bid. 2.pdf", id: "13_cT7RqWzjNo5h2IHZv5MNfDJnyO4vlr" },
+      { title: "DPP BID. 5.pdf", id: "1We1SQ3P3JhCUGKojVIBikskBKEkAPhqX" },
+      { title: "DPP Bid. 3.pdf", id: "1BHK_t0dSrI3tpT2yTC89rjShJ66Avavw" },
+      { title: "DPP.pdf", id: "1Ecbreyo1FtndcdZpGfZznPxfLcJaROXl" },
+      { title: "SEKAMI-Remaja.pdf", id: "1ztGiwK3KQ94hMf0rc2pOWz-btlPt_pmF" },
+      { title: "KBK STASI.pdf", id: "1-GVGdD3z-G8eT820n9Llsm_x8KBW4cA6" },
+      { title: "WR. St. Bonifasius.pdf", id: "1p5ZtHclfT1wvlwP1x3C3rE8iBexemQKc" },
+      { title: "WKRI Ranting Sta. Maria Bunda Fatima.pdf", id: "1GOs9Qoo_bhuJRX40h8RSDob1mT_m6kXc" },
+      { title: "WR. St. Aloysius Gonzaga.pdf", id: "1RmX1jjsfzxnS8nOxyfX8UbdaArcnzn3q" },
+      { title: "WR. St. Albertus Magnus.pdf", id: "1eCMmrIfipXpVB9MNyYFIW_qU-7NarKmP" },
+      { title: "WR. St. Karolus Boromeus.pdf", id: "1Un4O0rN1bQ82JY4N5uWF415VJFYO6S0V" },
+      { title: "WR. Sta. Theresa dari Kalkuta.pdf", id: "1eL7Kd2cXwr2NHoWelxvtqCTHYBQcKrEs" },
+      { title: "OMK.pdf", id: "1DvJldqPmEHhohHZfHdSWFjqQS4n85ZBc" },
+      { title: "KBK UNIT 5.pdf", id: "15rZH1zhisKi2lBiBJxbHeRdHHzOsLIRI" },
+      { title: "KBK UNIT 4.pdf", id: "1cymghI75hFB9y8pSizDtT3Tf8LC0ILu_" },
+      { title: "WR. Sta. Caecilia.pdf", id: "1ASlzTDzEav062EI67giM61xYHllRB2us" },
+      { title: "DPP Bid. 4.pdf", id: "1x7VMtY08NY_mMKtQV6qPj-a8gBIXEQsS" },
+      { title: "WR. Sta. Maria.pdf", id: "1LfW5g74vqsYWRU-CMSm3rK_l1EEw-Z2G" },
+      { title: "WR. Sta. Alena.pdf", id: "1XWqOwTqTdyJwA97xl95s_RUre51BNq9K" },
+      { title: "LANSIA PAROKI.pdf", id: "1aRyB0vH4Z4aWVD97I7QNcspJLHykVllo" },
+      { title: "WR. Sta. Faustina.pdf", id: "19jdODvYGhbrcRjVJ1fb7TYYd9-sqk2lY" },
+      { title: "WR. Sta. Rosa De Lima.pdf", id: "1gh-Tw_h8R1QwoTWjVzYgzbB7g7JU_NOt" },
+      { title: "WR. Sta. Agnes.pdf", id: "1IJ-KGOUyqevHKiLzxgddGuaJzf07hS-h" },
+      { title: "WKRI Ranting Sta. Skolastika.pdf", id: "1-RaqA8wgNbSVjHPIR9Dq2poUfKn7bC6T" },
+      { title: "WR. St. Markus.pdf", id: "1u12ImuuMS-DrrwXe_JE5RXOqee4qBTQg" },
+      { title: "WR. Sta. Bernadeth.pdf", id: "1M7SVM-B1KzkRo4tkcLmBDSR78Aplx9y0" },
+      { title: "KBK UNIT 1.pdf", id: "1coooXSsfSv0aNpJ-OOI4ntp2KJXojqkZ" },
+      { title: "WR. Sta. Veronika.pdf", id: "1N08P1QtyVDAZ9Od19coS-SSwYwhhxZLX" },
+      { title: "KBK UNIT 3.pdf", id: "17o7CF8MWq-TyIckp5bMgzJ8LiU_650Dm" },
+      { title: "WKRI Ranting Sta. Angela.pdf", id: "1wEm3pDNX1cO2f7KE377xCe8qraOolRR1" },
+      { title: "WR. Sta. Ursula.pdf", id: "1Hj_BDMAwincUdU3hZoooxgCh8rAU6CIE" },
+      { title: "DPP Bid. I.pdf", id: "11_InhincxOcPbXL0Re14nTE1Z9u7DCIj" },
+      { title: "DPS.pdf", id: "12Qdi71TriVCQjpVmiMpLUN9P9P7OzWKV" },
+      { title: "KBK PAROKI.pdf", id: "1ehrFvLaQ7bkikPUxbb47vhoqYJwA-ORq" },
+      { title: "KBK UNIT 2.pdf", id: "1G2i86X0eYuWRQnZHetHYvaeIIZrylQrI" },
+      { title: "KIK PAROKI.pdf", id: "1oNzxfKySJhJ4GtZ91pdMPlYhnFLyDMXu" },
+      { title: "LC PAROKI.pdf", id: "1K9abUVaQcCnh9l0CvPPGHPWUdgzxtTpO" },
+      { title: "WKRI Ranting Sta. Agatha.pdf", id: "1CZQyC8bQlZrN2QIJ3ljRJ8_s7aZcl5wF" },
+      { title: "WKRI Ranting Sta. Regina.pdf", id: "1Tc-DHoKJSXihrPWldZIb6mtTJime3s0z" },
+      { title: "WKRI Ranting Sta. Elisabeth.pdf", id: "1gECKtcsu8CWsGnB3ZO-1-8_2IXGNm6LT" },
+      { title: "WKRI Ranting Sta. Magdalena.pdf", id: "1kU3DQFiYGndFOrXmKjKm-hWFuU5zR5Zb" },
+      { title: "WKRI Ranting Sta. Florentina.pdf", id: "1wmX-xfJx9DuqQgOw4kwBlIMftt4C2goZ" },
+      { title: "WKRI Ranting Sta. Margaretha.pdf", id: "13AAtCsHM-fRf7rYpPjuJEVnWqWD51lJm" },
+      { title: "WKRI Ranting Sta. Katarina dari Siena.pdf", id: "1qC7lXTDq8zC0bf1GT1HNOLFE5iFsrV0h" },
+      { title: "WR. St. Bartolomeus Rasul.pdf", id: "1GTTdoTV1aqZxL-YP2v1yqNIk8HmQ1WXa" },
+      { title: "WR. St. Fransiskus Asisi.pdf", id: "1v4802cVmMOhWoDJJMjY0c5VJPeMqLXyH" },
+      { title: "WKRI Cabang.pdf", id: "1qNZ8GTYdYsoAl2YeG1f84SEultUIrfIc" },
+      { title: "WR. St. Yohanes Pembabtis.pdf", id: "1FbfQ5XuUAta8vgFTI4KePldYPYtc7PfY" },
+      { title: "WR. St. Yosep.pdf", id: "1THztUBScKnAkXBlg2W9MK-cHFcKJpYXT" },
+      { title: "WR. St. Gregorius Agung.pdf", id: "1YZPEnEEdV_220wPLINehODuXU1FkcMyi" },
+      { title: "WR. St. Ignatius De Loyola.pdf", id: "1YOIgq0II4NdP3jgI5sYOwPyMTReJ2TqJ" },
+      { title: "WR. St. Mikael.pdf", id: "1ZdxjGMQk1DLnWjVmWiaoI_qlB-YcKZEz" }
+    ];
+
+    /**
+     * Menentukan kategori otomatis berdasarkan awalan nama file
+     */
+    function detectCategory(title) {
+      const upper = title.toUpperCase().trim();
+      if (upper.startsWith("WR.")) return "WR";
+      if (upper.startsWith("WKRI")) return "WKRI";
+      if (upper.startsWith("DPP") || upper.startsWith("DPS")) return "DPP_DPS";
+      if (upper.startsWith("KBK")) return "KBK";
+      return "LAINNYA";
+    }
+
+    /**
+     * Metadata tampilan badge per kategori
+     */
+    const categoryMeta = {
+      ALL: {
+        label: "Semua",
+        badgeText: "Semua",
+        badgeClass: "bg-slate-100 text-slate-700 border-slate-200"
+      },
+      WR: {
+        label: "WR / Wilayah Rohani",
+        badgeText: "Wilayah Rohani",
+        badgeClass: "bg-blue-50 text-blue-700 border-blue-200/80"
+      },
+      WKRI: {
+        label: "WKRI",
+        badgeText: "WKRI",
+        badgeClass: "bg-indigo-50 text-indigo-700 border-indigo-200/80"
+      },
+      DPP_DPS: {
+        label: "DPP / DPS",
+        badgeText: "DPP / DPS",
+        badgeClass: "bg-sky-50 text-sky-700 border-sky-200/80"
+      },
+      KBK: {
+        label: "KBK",
+        badgeText: "KBK",
+        badgeClass: "bg-teal-50 text-teal-700 border-teal-200/80"
+      },
+      LAINNYA: {
+        label: "Lainnya",
+        badgeText: "Kategorial / Lainnya",
+        badgeClass: "bg-slate-100 text-slate-700 border-slate-200"
+      }
+    };
+
+    // Enrich data dengan kategori dan URL unduhan/pratinjau
+    // Enrich data dengan kategori dan URL unduhan langsung
+    const enrichedFiles = driveFiles.map((file) => {
+      const category = detectCategory(file.title);
+      return {
+        ...file,
+        category,
+        downloadUrl: `https://drive.google.com/uc?export=download&id=${file.id}`
+      };
+    });
+
+    // State Aplikasi
+    let state = {
+      searchQuery: "",
+      activeCategory: "ALL",
+      sortOrder: "asc" // 'asc' (A-Z) default atau 'desc' (Z-A)
+    };
+
+    // Elemen DOM
+    const searchInput = document.getElementById("searchInput");
+    const clearSearchBtn = document.getElementById("clearSearchBtn");
+    const sortSelect = document.getElementById("sortSelect");
+    const categoryFiltersEl = document.getElementById("categoryFilters");
+    const filesGridEl = document.getElementById("filesGrid");
+    const visibleCountEl = document.getElementById("visibleCount");
+    const emptyStateEl = document.getElementById("emptyState");
+    const resetFilterBtn = document.getElementById("resetFilterBtn");
+    const downloadToast = document.getElementById("downloadToast");
+    const toastFileName = document.getElementById("toastFileName");
+    let toastTimeout = null;
+
+    /**
+     * Menampilkan notifikasi toast ringan saat user menekan tombol unduh
+     */
+    function showDownloadToast(fileName) {
+      toastFileName.textContent = fileName;
+      downloadToast.classList.remove("hidden");
+      // Trigger reflow agar animasi berjalan halus
+      void downloadToast.offsetWidth;
+      downloadToast.classList.remove("translate-y-4", "opacity-0");
+      downloadToast.classList.add("translate-y-0", "opacity-100");
+
+      if (toastTimeout) clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        downloadToast.classList.remove("translate-y-0", "opacity-100");
+        downloadToast.classList.add("translate-y-4", "opacity-0");
+        setTimeout(() => {
+          downloadToast.classList.add("hidden");
+        }, 300);
+      }, 3200);
+    }
+
+    /**
+     * Render tombol-tombol filter kategori beserta jumlah dokumen masing-masing
+     */
+    function renderCategoryFilters() {
+      const counts = {
+        ALL: enrichedFiles.length,
+        WR: enrichedFiles.filter((f) => f.category === "WR").length,
+        WKRI: enrichedFiles.filter((f) => f.category === "WKRI").length,
+        DPP_DPS: enrichedFiles.filter((f) => f.category === "DPP_DPS").length,
+        KBK: enrichedFiles.filter((f) => f.category === "KBK").length,
+        LAINNYA: enrichedFiles.filter((f) => f.category === "LAINNYA").length
+      };
+
+      const keys = ["ALL", "WR", "WKRI", "DPP_DPS", "KBK", "LAINNYA"];
+
+      categoryFiltersEl.innerHTML = keys
+        .map((key) => {
+          const isActive = state.activeCategory === key;
+          const activeClasses = isActive
+            ? "bg-blue-700 text-white border-blue-700 shadow-sm"
+            : "bg-slate-50 text-slate-600 border-slate-200 hover:bg-slate-100 hover:text-slate-900";
+          const countClasses = isActive
+            ? "bg-blue-600 text-blue-100"
+            : "bg-slate-200/80 text-slate-600";
+
+          return `
+            <button
+              type="button"
+              data-category="${key}"
+              class="category-pill shrink-0 inline-flex items-center gap-2 px-3.5 py-2 rounded-xl border text-xs sm:text-sm font-semibold transition-all duration-150 ${activeClasses}">
+              <span>${categoryMeta[key].label}</span>
+              <span class="px-1.5 py-0.5 rounded-md text-[11px] font-bold ${countClasses}">${counts[key]}</span>
+            </button>
+          `;
+        })
+        .join("");
+
+      // Pasang event listener untuk setiap tombol kategori
+      document.querySelectorAll(".category-pill").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          state.activeCategory = btn.getAttribute("data-category");
+          renderCategoryFilters();
+          renderFiles();
+        });
+      });
+    }
+
+    /**
+     * Render grid kartu tombol download sesuai filter, pencarian, dan urutan
+     */
+    function renderFiles() {
+      const query = state.searchQuery.toLowerCase().trim();
+
+      // 1. Filter berdasarkan kategori & pencarian teks
+      let filtered = enrichedFiles.filter((file) => {
+        const matchCategory =
+          state.activeCategory === "ALL" || file.category === state.activeCategory;
+        const matchSearch = file.title.toLowerCase().includes(query);
+        return matchCategory && matchSearch;
+      });
+
+      // 2. Urutkan secara alfabetis (A-Z atau Z-A)
+      filtered.sort((a, b) => {
+        const cmp = a.title.localeCompare(b.title, "id", { sensitivity: "base" });
+        return state.sortOrder === "asc" ? cmp : -cmp;
+      });
+
+      // Perbarui angka jumlah file tampil
+      visibleCountEl.textContent = filtered.length;
+
+      // Tampilkan empty state jika hasil 0
+      if (filtered.length === 0) {
+        filesGridEl.innerHTML = "";
+        emptyStateEl.classList.remove("hidden");
+        return;
+      }
+
+      emptyStateEl.classList.add("hidden");
+
+      // Render setiap item sebagai kartu dengan satu tombol utama bernama lengkap file
+      filesGridEl.innerHTML = filtered
+        .map((file) => {
+          const meta = categoryMeta[file.category];
+          return `
+            <div class="group bg-white rounded-2xl border border-slate-200/90 hover:border-blue-400/80 shadow-sm hover:shadow-md transition-all duration-200 p-3.5 flex flex-col justify-between gap-3">
+              <!-- Baris Atas: Badge Kategori -->
+              <div class="flex items-center justify-between gap-2">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-lg border text-[11px] font-semibold ${meta.badgeClass}">
+                  <span class="w-1.5 h-1.5 rounded-full bg-current opacity-75"></span>
+                  ${meta.badgeText}
+                </span>
+                <span class="text-[11px] font-medium text-slate-400 uppercase tracking-wider">PDF</span>
+              </div>
+
+              <!-- Tombol Utama Direct Download dengan Label Nama File Lengkap -->
+              <a href="${file.downloadUrl}"
+                 target="_blank"
+                 rel="noopener noreferrer"
+                 data-filename="${file.title}"
+                 class="download-btn w-full flex items-center justify-between gap-3 px-4 py-3.5 rounded-xl bg-slate-900 group-hover:bg-blue-700 active:bg-blue-800 text-white transition-colors duration-200 shadow-sm">
+                <div class="flex items-center gap-3 min-w-0">
+                  <!-- Ikon PDF / Dokumen -->
+                  <div class="w-9 h-9 rounded-lg bg-white/10 flex items-center justify-center shrink-0 text-blue-200 group-hover:text-white transition-colors">
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="M7 21h10a2 2 0 002-2V9.414a1 1 0 00-.293-.707l-5.414-5.414A1 1 0 0012.586 3H7a2 2 0 00-2 2v14a2 2 0 002 2z" />
+                    </svg>
+                  </div>
+                  <!-- Nama File Lengkap -->
+                  <span class="text-sm font-semibold text-left leading-snug break-words">
+                    ${file.title}
+                  </span>
+                </div>
+
+                <!-- Ikon Download -->
+                <div class="w-8 h-8 rounded-lg bg-blue-600/40 group-hover:bg-white/20 flex items-center justify-center shrink-0 transition-transform duration-200 group-hover:translate-y-0.5">
+                  <svg class="w-4 h-4 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M4 16v1a3 3 0 003 3h10a3 3 0 003-3v-1m-4-4l-4 4m0 0l-4-4m4 4V4" />
+                  </svg>
+                </div>
+              </a>
+            </div>
+          `;
+        })
+        .join("");
+
+      // Tambahkan listener notifikasi toast saat tombol unduh diklik
+      document.querySelectorAll(".download-btn").forEach((link) => {
+        link.addEventListener("click", () => {
+          const name = link.getAttribute("data-filename");
+          showDownloadToast(name);
+        });
+      });
+    }
+
+    // Event Listeners untuk Kontrol Pencarian & Urutan
+    searchInput.addEventListener("input", (e) => {
+      state.searchQuery = e.target.value;
+      if (state.searchQuery.length > 0) {
+        clearSearchBtn.classList.remove("hidden");
+      } else {
+        clearSearchBtn.classList.add("hidden");
+      }
+      renderFiles();
+    });
+
+    clearSearchBtn.addEventListener("click", () => {
+      state.searchQuery = "";
+      searchInput.value = "";
+      clearSearchBtn.classList.add("hidden");
+      searchInput.focus();
+      renderFiles();
+    });
+
+    sortSelect.addEventListener("change", (e) => {
+      state.sortOrder = e.target.value;
+      renderFiles();
+    });
+
+    resetFilterBtn.addEventListener("click", () => {
+      state.searchQuery = "";
+      state.activeCategory = "ALL";
+      searchInput.value = "";
+      clearSearchBtn.classList.add("hidden");
+      renderCategoryFilters();
+      renderFiles();
+    });
+
+    // Inisialisasi awal saat halaman dimuat
+    document.addEventListener("DOMContentLoaded", () => {
+      renderCategoryFilters();
+      renderFiles();
+    });
+  </script>
+</body></html>
