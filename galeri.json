@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:06:57.853Z",
+  "updatedAt": "2026-12-09T16:07:58.588Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -284,6 +284,66 @@
     {
       "id": "wr-16",
       "nama": "Wr. Sta. Bernadeth",
+      "zona": "Tomohon",
+      "ketua": "-",
+      "pengurus": "-",
+      "kk": 0,
+      "jiwa": 0,
+      "demografi": "-",
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "wr-17",
+      "nama": "WR. Sta. Caecilia",
+      "zona": "Tomohon",
+      "ketua": "-",
+      "pengurus": "-",
+      "kk": 0,
+      "jiwa": 0,
+      "demografi": "-",
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "wr-18",
+      "nama": "Wr. Sta. Faustina",
+      "zona": "Tomohon",
+      "ketua": "-",
+      "pengurus": "-",
+      "kk": 0,
+      "jiwa": 0,
+      "demografi": "-",
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "wr-19",
+      "nama": "WR. Sta. Maria",
+      "zona": "Tomohon",
+      "ketua": "-",
+      "pengurus": "-",
+      "kk": 0,
+      "jiwa": 0,
+      "demografi": "-",
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "wr-20",
+      "nama": "WR. Sta. Teresa Kalkuta",
+      "zona": "Tomohon",
+      "ketua": "-",
+      "pengurus": "-",
+      "kk": 0,
+      "jiwa": 0,
+      "demografi": "-",
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "wr-21",
+      "nama": "WR. Sta. Ursula",
       "zona": "Tomohon",
       "ketua": "-",
       "pengurus": "-",
