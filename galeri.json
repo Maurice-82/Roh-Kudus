@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T16:05:58.626Z",
+  "updatedAt": "2026-12-09T16:06:57.853Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -200,6 +200,90 @@
     {
       "id": "wr-9",
       "nama": "WR. St. Markus",
+      "zona": "Tomohon",
+      "ketua": "-",
+      "pengurus": "-",
+      "kk": 0,
+      "jiwa": 0,
+      "demografi": "-",
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "wr-10",
+      "nama": "WR. St. Mikael",
+      "zona": "Tomohon",
+      "ketua": "-",
+      "pengurus": "-",
+      "kk": 0,
+      "jiwa": 0,
+      "demografi": "-",
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "wr-11",
+      "nama": "WR. St. Rosa de Lima",
+      "zona": "Tomohon",
+      "ketua": "-",
+      "pengurus": "-",
+      "kk": 0,
+      "jiwa": 0,
+      "demografi": "-",
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "wr-12",
+      "nama": "WR. St. Yohanes Pembaptis",
+      "zona": "Tomohon",
+      "ketua": "-",
+      "pengurus": "-",
+      "kk": 0,
+      "jiwa": 0,
+      "demografi": "-",
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "wr-13",
+      "nama": "WR. St. Yosep",
+      "zona": "Tomohon",
+      "ketua": "-",
+      "pengurus": "-",
+      "kk": 0,
+      "jiwa": 0,
+      "demografi": "-",
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "wr-14",
+      "nama": "WR. Sta. Agnes",
+      "zona": "Tomohon",
+      "ketua": "-",
+      "pengurus": "-",
+      "kk": 0,
+      "jiwa": 0,
+      "demografi": "-",
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "wr-15",
+      "nama": "WR. Sta. Alena",
+      "zona": "Tomohon",
+      "ketua": "-",
+      "pengurus": "-",
+      "kk": 0,
+      "jiwa": 0,
+      "demografi": "-",
+      "jadwal": "-",
+      "profil": "-"
+    },
+    {
+      "id": "wr-16",
+      "nama": "Wr. Sta. Bernadeth",
       "zona": "Tomohon",
       "ketua": "-",
       "pengurus": "-",
