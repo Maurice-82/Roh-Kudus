@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T14:04:12.116Z",
+  "updatedAt": "2026-12-09T14:07:20.029Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -70,22 +70,10 @@
   ],
   "warta": [
     {
-      "kategori": "SAKRAMEN",
+      "kategori": "PENGUMUMAN",
       "tanggal": "Desember 2026",
-      "judul": "Pendaftaran Kelas Katekumen Komuni Pertama & Krisma 2027",
-      "isi": "Diberitahukan kepada seluruh umat bahwa pendaftaran peserta persiapan penerimaan Sakramen Komuni Pertama (minimal usia 10 tahun / kelas 4 SD) dan Sakramen Krisma (minimal usia 14 tahun / kelas 2 SMP) telah dibuka di Sekretariat Paroki atau melalui Ketua Wilayah Rohani masing-masing dengan melampirkan fotokopi Surat Baptis."
-    },
-    {
-      "kategori": "LITURGI",
-      "tanggal": "Minggu Ini",
-      "judul": "Jadwal Petugas Liturgi, Lektor & Koor Akhir Pekan",
-      "isi": "Petugas pelayanan Perayaan Ekaristi akhir pekan ini: Sabtu Sore (18.00 WITA) oleh Koor WR St. Petrus; Minggu Pagi I (06.00 WITA) oleh Koor WR St. Paulus; Minggu Pagi II (08.30 WITA) oleh Koor Gabungan WKRI Paroki; dan Minggu Sore (17.30 WITA) oleh Koor Orang Muda Katolik (OMK). Petugas dimohon hadir 30 menit sebelum misa."
-    },
-    {
-      "kategori": "WILAYAH ROHANI",
-      "tanggal": "Sabtu Mendatang",
-      "judul": "Kerja Bakti & Penataan Taman Bunga Lingkungan Gereja",
-      "isi": "Dewan Pastoral Paroki (DPP) mengundang seluruh umat Wilayah Rohani I sampai VII untuk ambil bagian dalam kerja bakti kebersihan halaman gereja dan penataan taman Gua Maria pada hari Sabtu mendatang pukul 07.00 WITA. Mohon membawa peralatan kebersihan secukupnya."
+      "judul": "Link Download File PROKER DAN BUDGETING PAROKI ROH KUDUS TOMOHON TAHUN 2027",
+      "isi": "Klik Link Berikut untuk mengunduh File PROKER masing-masing Bidang, Wilayah Rohani dan Kelompok Kategorial : https://drive.google.com/drive/folders/10DJ-MmQjKMudLGUEg8Fo0lNR56pVGRzs?usp=drive_link"
     }
   ],
   "galeri": [
