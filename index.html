@@ -1080,8 +1080,7 @@ onmouseenter="jedaAutoSlide(true)" onmouseleave="jedaAutoSlide(false)">
 <div class="slider-image-wrap"><img id="slide-gambar-aktif"
 src="Picture1.jpg"
 alt="Gedung Gereja Katolik Paroki Roh Kudus Matani, Tomohon"
-onerror="this.onerror=null; this.src='Picture1.jpg';">
-</div>
+onerror="this.onerror=null; this.src='Picture1.jpg';"></div>
 <div class="slider-caption-bar sans">
 <strong id="slide-judul-aktif"
 style="font-size: 16px; color: rgb(243, 211, 122);">1. Gedung Gereja
@@ -1101,9 +1100,9 @@ class="btn-slide" onclick="gantiSlide(-1)">◀ Foto Sebelumnya</button></td>
 id="slide-dots-container">
 <span class="slide-dot active" onclick="pilihSlide(0)"
 title="Foto 1"></span><span class="slide-dot" onclick="pilihSlide(1)"
-title="Foto 2"></span>
-<span class="slide-dot" onclick="pilihSlide(2)" title="Foto 3"></span><span
-class="slide-dot" onclick="pilihSlide(3)" title="Foto 4"></span>
+title="Foto 2"></span><span class="slide-dot" onclick="pilihSlide(2)"
+title="Foto 3"></span><span class="slide-dot" onclick="pilihSlide(3)"
+title="Foto 4"></span>
 </td>
 <td style="width: 30%; text-align: right;"><button type="button"
 class="btn-slide" onclick="gantiSlide(1)">Foto Berikutnya ▶</button></td>
@@ -1399,8 +1398,8 @@ onclick="pilihSubtabWR('tabel')">📋 Tabel Rekapitulasi WR</button>
 <div class="filter-bar sans"><input id="cari-wr-input"
 class="form-control" style="max-width: 340px;"
 placeholder="🔍 Cari nama WR, pelindung, ketua, atau lingkungan..."
-oninput="renderHalamanWilayahRohani()" type="text">
-<span id="wr-filter-count"
+oninput="renderHalamanWilayahRohani()" type="text"><span
+id="wr-filter-count"
 style="font-size: 12.5px; font-weight: bold; color: rgb(139, 30, 36);"></span></div>
 <div id="wr-cards-grid" class="unit-grid sans"></div>
 </div>
@@ -1414,18 +1413,25 @@ style="font-size: 12.5px; font-weight: bold; color: rgb(139, 30, 36);"></span></
 <thead>
 <tr>
 <th style="width: 8%;">No<br>
+<br>
 </th>
 <th style="width: 24%;">Nama Wilayah Rohani<br>
+<br>
 </th>
 <th style="width: 20%;">Ketua WR<br>
+<br>
 </th>
 <th style="width: 16%;">Zona / Lingkungan<br>
+<br>
 </th>
 <th style="width: 10%;">KK<br>
+<br>
 </th>
 <th style="width: 10%;">Jiwa<br>
+<br>
 </th>
 <th style="width: 12%;">Profil<br>
+<br>
 </th>
 </tr>
 </thead>
@@ -1478,8 +1484,7 @@ class="form-control" style="max-width: 340px;"
 placeholder="🔍 Cari nama kelompok, koordinator, atau bidang..."
 oninput="renderHalamanKategorial()" type="text"> <span
 id="kat-filter-count"
-style="font-size: 12.5px; font-weight: bold; color: rgb(139, 30, 36);"></span>
-</div>
+style="font-size: 12.5px; font-weight: bold; color: rgb(139, 30, 36);"></span></div>
 <div id="kat-cards-grid" class="unit-grid sans"></div>
 </div>
 <!-- SUB-PANEL 2: GRAFIK & STATISTIK KATEGORIAL -->
@@ -1492,16 +1497,22 @@ style="font-size: 12.5px; font-weight: bold; color: rgb(139, 30, 36);"></span>
 <thead>
 <tr>
 <th style="width: 7%;">No<br>
+<br>
 </th>
 <th style="width: 26%;">Nama Kelompok Kategorial<br>
+<br>
 </th>
 <th style="width: 19%;">Bidang<br>
+<br>
 </th>
 <th style="width: 20%;">Ketua / Koordinator<br>
+<br>
 </th>
 <th style="width: 14%;">Anggota Aktif<br>
+<br>
 </th>
 <th style="width: 14%;">Profil<br>
+<br>
 </th>
 </tr>
 </thead>
@@ -1836,11 +1847,13 @@ Unit</h3>
 <span id="modal-unit-sub"
 style="font-size: 12.5px; color: rgb(243, 211, 122);">Keterangan Unit</span>
 <br>
+<br>
 </td>
 <td style="text-align: right; vertical-align: top;">
 <button type="button" class="btn-small"
 style="background-color: rgb(255, 255, 255); color: rgb(139, 30, 36);"
 onclick="tutupProfilUnit()">✕ Tutup</button>
+<br>
 <br>
 </td>
 </tr>
@@ -1856,8 +1869,7 @@ onclick="tutupProfilUnit()">✕ Tutup</button>
 <div style="margin-bottom: 10px;">
 <div class="parish-logo-wrap" style="width: 54px; height: 54px;"><img
 src="1.png" alt="Logo Paroki Roh Kudus Tomohon" class="parish-logo-img"
-onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 115%22><path d=%22M50 4 L94 18 L94 58 C94 84 74 102 50 111 C26 102 6 84 6 58 L6 18 Z%22 fill=%22%237A181E%22 stroke=%22%23E2BE57%22 stroke-width=%224%22/><rect x=%2246%22 y=%2222%22 width=%228%22 height=%2226%22 fill=%22%23E2BE57%22/><rect x=%2239%22 y=%2229%22 width=%2222%22 height=%227%22 fill=%22%23E2BE57%22/><path d=%22M26 56 C38 48 45 55 50 61 C55 55 62 48 74 56 C65 65 57 67 50 68 C43 67 35 65 26 56 Z%22 fill=%22%23FFFFFF%22/><path d=%22M50 70 L32 94 M50 70 L42 98 M50 70 L50 101 M50 70 L58 98 M50 70 L68 94%22 stroke=%22%23E2BE57%22 stroke-width=%222.5%22/></svg>';">
-</div>
+onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 115%22><path d=%22M50 4 L94 18 L94 58 C94 84 74 102 50 111 C26 102 6 84 6 58 L6 18 Z%22 fill=%22%237A181E%22 stroke=%22%23E2BE57%22 stroke-width=%224%22/><rect x=%2246%22 y=%2222%22 width=%228%22 height=%2226%22 fill=%22%23E2BE57%22/><rect x=%2239%22 y=%2229%22 width=%2222%22 height=%227%22 fill=%22%23E2BE57%22/><path d=%22M26 56 C38 48 45 55 50 61 C55 55 62 48 74 56 C65 65 57 67 50 68 C43 67 35 65 26 56 Z%22 fill=%22%23FFFFFF%22/><path d=%22M50 70 L32 94 M50 70 L42 98 M50 70 L50 101 M50 70 L58 98 M50 70 L68 94%22 stroke=%22%23E2BE57%22 stroke-width=%222.5%22/></svg>';"></div>
 </div>
 <p
 style="margin: 0pt 0pt 6px; font-size: 15px; color: rgb(255, 255, 255);"><strong>Gereja
@@ -1889,11 +1901,13 @@ Tomohon</strong><br>
 Perubahan (Beranda, Misa, Warta, 24 WR, 24 Kategorial, Galeri &amp;
 PIN) Tersimpan Otomatis ke GitHub</span>
 <br>
+<br>
 </td>
 <td style="text-align: right; vertical-align: top;">
 <button type="button" class="btn-small"
 style="background-color: rgb(255, 255, 255); color: rgb(139, 30, 36);"
 onclick="tutupPanelAdmin()">✕ Tutup</button>
+<br>
 <br>
 </td>
 </tr>
@@ -1927,10 +1941,12 @@ style="margin: 4px 0pt 10px; color: rgb(183, 28, 28); font-size: 13px; font-weig
 <tr>
 <td><strong style="font-size: 14px; color: rgb(36, 41, 46);">☁
 Koneksi Penyimpanan Otomatis ke GitHub</strong><br>
+<br>
 </td>
 <td style="text-align: right;"><button type="button"
 class="btn-small btn-secondary" onclick="toggleFormGithubGlobal()">⚙
 Tampilkan / Sembunyikan Pengaturan GitHub</button><br>
+<br>
 </td>
 </tr>
 </tbody>
@@ -1947,20 +1963,24 @@ ke file <code>data-paroki.json</code> di GitHub.</p>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Username
 / Organisasi GitHub:</label><input id="gh-owner" class="form-control"
 placeholder="Contoh: parokirohkudustomohon" type="text"><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Nama
 Repositori:</label><input id="gh-repo" class="form-control"
 placeholder="Contoh: website-paroki" type="text"><br>
+<br>
 </td>
 </tr>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Branch
 (Cabang):</label><input id="gh-branch" class="form-control" value="main"
 placeholder="main" type="text"><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Folder
 Foto Galeri:</label><input id="gh-folder" class="form-control"
 value="galeri" placeholder="galeri" type="text"><br>
+<br>
 </td>
 </tr>
 <tr>
@@ -1968,11 +1988,13 @@ value="galeri" placeholder="galeri" type="text"><br>
 Database JSON di GitHub:</label><input id="gh-json-path"
 class="form-control" value="data-paroki.json"
 placeholder="data-paroki.json" type="text"><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">GitHub
 Personal Access Token (PAT):</label><input id="gh-token"
 class="form-control"
 placeholder="ghp_xxxxxxxxxxxx (izin repo / contents)" type="password"><br>
+<br>
 </td>
 </tr>
 </tbody>
@@ -2044,10 +2066,12 @@ class="form-control"></textarea></div>
 <td class="col"><label style="font-size: 12px; font-weight: bold;"
 for="in-beranda-quote-ref">Sumber Ayat:</label><input
 id="in-beranda-quote-ref" class="form-control" type="text"><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;"
 for="in-beranda-bg-src">Gambar Latar Belakang Banner:</label><input
 id="in-beranda-bg-src" class="form-control" type="text"><br>
+<br>
 </td>
 </tr>
 </tbody>
@@ -2064,20 +2088,24 @@ id="in-beranda-desc" rows="2" class="form-control"></textarea></div>
 <td class="col"><label style="font-size: 12px; font-weight: bold;"
 for="in-beranda-galeri-title">Judul Seksi Galeri:</label><input
 id="in-beranda-galeri-title" class="form-control" type="text"><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;"
 for="in-beranda-akses-title">Judul Seksi Akses Cepat:</label><input
 id="in-beranda-akses-title" class="form-control" type="text"><br>
+<br>
 </td>
 </tr>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;"
 for="in-beranda-galeri-desc">Keterangan Seksi Galeri:</label><textarea
 id="in-beranda-galeri-desc" rows="2" class="form-control"></textarea><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;"
 for="in-beranda-akses-desc">Keterangan Seksi Akses Cepat:</label><textarea
 id="in-beranda-akses-desc" rows="2" class="form-control"></textarea><br>
+<br>
 </td>
 </tr>
 </tbody>
@@ -2094,6 +2122,7 @@ class="form-control" type="text"><label
 style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 1 -
 Deskripsi:</label><textarea id="in-beranda-card1-desc" rows="2"
 class="form-control"></textarea><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Kartu
 2 - Judul:</label><input id="in-beranda-card2-title"
@@ -2101,6 +2130,7 @@ class="form-control" type="text"><label
 style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 2 -
 Deskripsi:</label><textarea id="in-beranda-card2-desc" rows="2"
 class="form-control"></textarea><br>
+<br>
 </td>
 </tr>
 <tr>
@@ -2110,6 +2140,7 @@ class="form-control" type="text"><label
 style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 3 -
 Deskripsi:</label><textarea id="in-beranda-card3-desc" rows="2"
 class="form-control"></textarea><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Kartu
 4 - Judul:</label><input id="in-beranda-card4-title"
@@ -2117,6 +2148,7 @@ class="form-control" type="text"><label
 style="font-size: 12px; font-weight: bold; margin-top: 6px;">Kartu 4 -
 Deskripsi:</label><textarea id="in-beranda-card4-desc" rows="2"
 class="form-control"></textarea><br>
+<br>
 </td>
 </tr>
 </tbody>
@@ -2140,21 +2172,25 @@ Jadwal Misa Mingguan</h3>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Hari
 / Waktu:</label><input id="in-mingguan-hari" class="form-control"
 placeholder="Contoh: Minggu Pagi II" type="text"><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jam
 (WITA):</label><input id="in-mingguan-jam" class="form-control"
 placeholder="Contoh: 08.30 WITA" type="text"><br>
+<br>
 </td>
 </tr>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jenis
 Perayaan:</label><input id="in-mingguan-jenis" class="form-control"
 placeholder="Contoh: Misa Utama Paroki &amp; BIAK" type="text"><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Tempat
 &amp; Keterangan:</label><input id="in-mingguan-ket"
 class="form-control" placeholder="Contoh: Gereja Pusat (Koor OMK)"
 type="text"><br>
+<br>
 </td>
 </tr>
 </tbody>
@@ -2168,14 +2204,19 @@ onclick="batalEditMisa('mingguan')">Batal / Bersihkan Form</button>
 <table class="data-table">
 <thead><tr>
 <th>Hari<br>
+<br>
 </th>
 <th>Jam<br>
+<br>
 </th>
 <th>Perayaan<br>
+<br>
 </th>
 <th>Keterangan<br>
+<br>
 </th>
 <th style="width: 125px;">Aksi<br>
+<br>
 </th>
 </tr>
 </thead><tbody id="admin-list-mingguan">
@@ -2193,21 +2234,25 @@ Jadwal Misa Harian</h3>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Hari:</label><input
 id="in-harian-hari" class="form-control"
 placeholder="Contoh: Senin – Sabtu" type="text"><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jam
 (WITA):</label><input id="in-harian-jam" class="form-control"
 placeholder="Contoh: 05.30 WITA" type="text"><br>
+<br>
 </td>
 </tr>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jenis
 Perayaan:</label><input id="in-harian-jenis" class="form-control"
 placeholder="Contoh: Misa Harian Pagi" type="text"><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Kapel
 / Gereja &amp; Keterangan:</label><input id="in-harian-ket"
 class="form-control" placeholder="Contoh: Kapel Pusat Paroki"
 type="text"><br>
+<br>
 </td>
 </tr>
 </tbody>
@@ -2221,14 +2266,19 @@ onclick="batalEditMisa('harian')">Batal / Bersihkan Form</button>
 <table class="data-table">
 <thead><tr>
 <th>Hari<br>
+<br>
 </th>
 <th>Jam<br>
+<br>
 </th>
 <th>Perayaan<br>
+<br>
 </th>
 <th>Kapel / Gereja<br>
+<br>
 </th>
 <th style="width: 125px;">Aksi<br>
+<br>
 </th>
 </tr>
 </thead><tbody id="admin-list-harian">
@@ -2255,12 +2305,16 @@ onclick="batalEditMisa('khusus')">Batal / Bersihkan Form</button>
 <table class="data-table">
 <thead><tr>
 <th>Kegiatan Liturgi<br>
+<br>
 </th>
 <th>Jadwal Pelaksanaan<br>
+<br>
 </th>
 <th>Keterangan<br>
+<br>
 </th>
 <th style="width: 125px;">Aksi<br>
+<br>
 </th>
 </tr>
 </thead><tbody id="admin-list-khusus">
@@ -2277,19 +2331,43 @@ Paroki &amp; Pengumuman</h3>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Kategori
 Warta:</label><input id="in-warta-kategori" class="form-control"
-type="text"><br>
+placeholder="Contoh: LITURGI / SAKRAMEN / OMK" type="text"><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Tanggal
 / Waktu:</label><input id="in-warta-tanggal" class="form-control"
-type="text"><br>
+placeholder="Contoh: Minggu Ini / Desember 2026" type="text"><br>
+<br>
 </td>
 </tr>
 </tbody>
 </table>
 <div class="form-group"><label>Judul Warta / Pengumuman:</label><input
-id="in-warta-judul" class="form-control" type="text"></div>
+id="in-warta-judul" class="form-control"
+placeholder="Contoh: Pendaftaran Sakramen / Jadwal Petugas Liturgi"
+type="text"></div>
 <div class="form-group"><label>Ringkasan / Isi Warta Paroki:</label><textarea
-id="in-warta-isi" rows="3" class="form-control"></textarea></div>
+id="in-warta-isi" rows="3" class="form-control"
+placeholder="Tuliskan isi pengumuman (tautan https://... di dalam teks juga otomatis dapat diklik)..."></textarea></div>
+<table class="two-col">
+<tbody>
+<tr>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">🔗
+Sematkan URL Link (Opsional):</label><input id="in-warta-link-url"
+class="form-control"
+placeholder="Contoh: https://forms.gle/... atau https://drive.google.com/..."
+type="url"><br>
+<br>
+</td>
+<td class="col"><label style="font-size: 12px; font-weight: bold;">🏷
+Teks Tombol Link (Opsional):</label><input id="in-warta-link-label"
+class="form-control"
+placeholder="Contoh: Buka Formulir / Unduh Dokumen" type="text"><br>
+<br>
+</td>
+</tr>
+</tbody>
+</table>
 <div style="margin: 8px 0pt 14px;">
 <button type="button" class="btn-submit" onclick="simpanWartaParoki()">✔
 Simpan Warta Paroki &amp; GitHub</button>
@@ -2328,12 +2406,16 @@ Simpan Slide Galeri &amp; GitHub</button>
 <table class="data-table">
 <thead><tr>
 <th style="width: 24%;">Pratinjau &amp; URL<br>
+<br>
 </th>
 <th style="width: 28%;">Judul Slide<br>
+<br>
 </th>
 <th style="width: 33%;">Keterangan<br>
+<br>
 </th>
 <th style="width: 15%;">Aksi<br>
+<br>
 </th>
 </tr>
 </thead><tbody id="admin-list-galeri">
@@ -2359,30 +2441,36 @@ style="border-style: solid; border-color: rgb(223, 216, 204) rgb(223, 216, 204) 
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Nama
 Wilayah Rohani:</label><input id="in-wr-nama" class="form-control"
 placeholder="Contoh: WR 1 - St. Petrus" type="text"><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Zona
 / Kelurahan:</label><input id="in-wr-zona" class="form-control"
 placeholder="Contoh: Matani I" type="text"><br>
+<br>
 </td>
 </tr>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Ketua
 Wilayah Rohani:</label><input id="in-wr-ketua" class="form-control"
 placeholder="Nama Ketua WR" type="text"><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Sekretaris
 &amp; Bendahara:</label><input id="in-wr-pengurus" class="form-control"
 placeholder="Sekretaris: ... | Bendahara: ..." type="text"><br>
+<br>
 </td>
 </tr>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jumlah
 Kepala Keluarga (KK):</label><input id="in-wr-kk" class="form-control"
 min="0" placeholder="Contoh: 45" type="number"><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jumlah
 Jiwa (Umat):</label><input id="in-wr-jiwa" class="form-control" min="0"
 placeholder="Contoh: 168" type="number"><br>
+<br>
 </td>
 </tr>
 <tr>
@@ -2391,11 +2479,13 @@ placeholder="Contoh: 168" type="number"><br>
 class="form-control"
 placeholder="Contoh: Pria: 82, Wanita: 86, OMK: 34, BIAK: 28"
 type="text"><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jadwal
 Ibadah &amp; Kontak WA:</label><input id="in-wr-jadwal"
 class="form-control"
 placeholder="Contoh: Kamis 18.30 WITA | WA: 0812..." type="text"><br>
+<br>
 </td>
 </tr>
 </tbody>
@@ -2416,14 +2506,19 @@ Simpan Wilayah Rohani &amp; GitHub</button>
 <thead>
 <tr>
 <th style="width: 24%;">Wilayah Rohani<br>
+<br>
 </th>
 <th style="width: 22%;">Ketua WR<br>
+<br>
 </th>
 <th style="width: 16%;">Zona<br>
+<br>
 </th>
 <th style="width: 16%;">Statistik (KK/Jiwa)<br>
+<br>
 </th>
 <th style="width: 22%;">Aksi<br>
+<br>
 </th>
 </tr>
 </thead>
@@ -2448,6 +2543,7 @@ style="border-style: solid; border-color: rgb(223, 216, 204) rgb(223, 216, 204) 
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Nama
 Kelompok Kategorial:</label><input id="in-kat-nama" class="form-control"
 placeholder="Contoh: Orang Muda Katolik (OMK)" type="text"><br>
+<br>
 </td>
 <td class="col">
 <label style="font-size: 12px; font-weight: bold;">Bidang
@@ -2461,28 +2557,33 @@ Keluarga</option>
 Kemasyarakatan</option>
 </select>
 <br>
+<br>
 </td>
 </tr>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Ketua
 / Koordinator:</label><input id="in-kat-ketua" class="form-control"
 placeholder="Nama Ketua / Koordinator" type="text"><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Pengurus
 Inti &amp; Pendamping:</label><input id="in-kat-pengurus"
 class="form-control" placeholder="Sekretaris: ... | Pendamping: ..."
 type="text"><br>
+<br>
 </td>
 </tr>
 <tr>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jumlah
 Anggota Aktif:</label><input id="in-kat-anggota" class="form-control"
 min="0" placeholder="Contoh: 120" type="number"><br>
+<br>
 </td>
 <td class="col"><label style="font-size: 12px; font-weight: bold;">Jadwal
 Kegiatan &amp; Kontak WA:</label><input id="in-kat-jadwal"
 class="form-control"
 placeholder="Contoh: Setiap Sabtu 19.00 WITA | WA: 0812..." type="text"><br>
+<br>
 </td>
 </tr>
 </tbody>
@@ -2503,14 +2604,19 @@ Simpan Kelompok Kategorial &amp; GitHub</button>
 <thead>
 <tr>
 <th style="width: 26%;">Kelompok Kategorial<br>
+<br>
 </th>
 <th style="width: 20%;">Bidang<br>
+<br>
 </th>
 <th style="width: 20%;">Koordinator<br>
+<br>
 </th>
 <th style="width: 12%;">Anggota<br>
+<br>
 </th>
 <th style="width: 22%;">Aksi<br>
+<br>
 </th>
 </tr>
 </thead>
@@ -2565,6 +2671,31 @@ return String(teks)
 .replace(/</g, "&lt;")
 .replace(/>/g, "&gt;")
 .replace(/"/g, "&quot;");
+}
+
+function normalisasiUrlWarta(urlTeks) {
+var u = String(urlTeks || "").trim();
+if (!u) return "";
+if (/^(javascript|data|vbscript):/i.test(u)) return "";
+if (!/^(https?:\/\/|mailto:|tel:|#)/i.test(u)) {
+u = "https://" + u;
+}
+return u;
+}
+
+function formatIsiWartaDenganLink(teks) {
+var aman = escapeHtml(teks || "");
+aman = aman.replace(/(https?:\/\/[^\s<>"']+)/gi, function(match) {
+var tandaAkhir = "";
+var urlBersih = match;
+while (/[.,;:!?)]$/.test(urlBersih)) {
+tandaAkhir = urlBersih.slice(-1) + tandaAkhir;
+urlBersih = urlBersih.slice(0, -1);
+}
+return '<a href="' + urlBersih + '" target="_blank" rel="noopener noreferrer" style="font-weight: bold; text-decoration: underline;">' + urlBersih + '</a>' + tandaAkhir;
+});
+return aman.replace(/
+/g, "<br>");
 }
 
 function utf8ToBase64(str) {
@@ -3587,6 +3718,7 @@ for (var w = 0; w < itemsWarta.length; w++) {
 var metaEl = itemsWarta[w].querySelector(".news-meta");
 var h3El = itemsWarta[w].querySelector("h3");
 var pEl = itemsWarta[w].querySelector("p");
+var linkEl = itemsWarta[w].querySelector("a.warta-link-btn");
 
 var metaTeks = metaEl ? metaEl.innerText.trim() : "WARTA PAROKI • Terbaru";
 var bagianMeta = metaTeks.split("•");
@@ -3594,7 +3726,9 @@ warta.push({
 kategori: bagianMeta[0] ? bagianMeta[0].trim() : "WARTA PAROKI",
 tanggal: bagianMeta[1] ? bagianMeta[1].trim() : "Terbaru",
 judul: h3El ? h3El.innerText.trim().replace(/^\d+\.\s*/, "") : "",
-isi: pEl ? pEl.innerText.trim() : ""
+isi: pEl ? pEl.innerText.trim() : "",
+linkUrl: itemsWarta[w].getAttribute("data-link-url") || (linkEl ? (linkEl.getAttribute("href") || "") : ""),
+linkLabel: itemsWarta[w].getAttribute("data-link-label") || (linkEl ? linkEl.innerText.replace(/^🔗\s*|\s*↗$/g, "").trim() : "")
 });
 }
 
@@ -3730,7 +3864,12 @@ if (wadahWarta) {
 var htmlW = "";
 for (var w = 0; w < dataAktif.warta.length; w++) {
 var wt = dataAktif.warta[w];
-htmlW += '<div class="news-item"><span class="news-meta sans">' + escapeHtml(wt.kategori) + ' &bull; ' + escapeHtml(wt.tanggal) + '</span><h3>' + (w + 1) + '. ' + escapeHtml(wt.judul) + '</h3><p>' + escapeHtml(wt.isi) + '</p></div>\n';
+var urlAman = normalisasiUrlWarta(wt.linkUrl);
+var labelTautan = (wt.linkLabel && wt.linkLabel.trim()) ? wt.linkLabel.trim() : "Buka Tautan / Info Lengkap";
+var tombolLinkHtml = urlAman
+? '<div style="margin-top: 10px;"><a href="' + escapeHtml(urlAman) + '" target="_blank" rel="noopener noreferrer" class="btn-win-nav warta-link-btn" style="margin-left: 0;">🔗 ' + escapeHtml(labelTautan) + ' ↗</a></div>'
+: '';
+htmlW += '<div class="news-item" data-link-url="' + escapeHtml(urlAman) + '" data-link-label="' + escapeHtml(wt.linkLabel || "") + '"><span class="news-meta sans">' + escapeHtml(wt.kategori) + ' &bull; ' + escapeHtml(wt.tanggal) + '</span><h3>' + (w + 1) + '. ' + escapeHtml(wt.judul) + '</h3><p>' + formatIsiWartaDenganLink(wt.isi) + '</p>' + tombolLinkHtml + '</div>\n';
 }
 wadahWarta.innerHTML = htmlW;
 }
@@ -3794,7 +3933,12 @@ if (listW) {
 var sW = "";
 for (var w = 0; w < dataAktif.warta.length; w++) {
 var wt = dataAktif.warta[w];
-sW += '<div class="news-item" style="margin-bottom: 10px;"><span class="news-meta sans">' + escapeHtml(wt.kategori) + ' &bull; ' + escapeHtml(wt.tanggal) + '</span><h3 style="font-size: 16px;">' + (w + 1) + '. ' + escapeHtml(wt.judul) + '</h3><p style="margin-bottom: 8px;">' + escapeHtml(wt.isi) + '</p>' +
+var urlAdmin = normalisasiUrlWarta(wt.linkUrl);
+var labelAdmin = (wt.linkLabel && wt.linkLabel.trim()) ? wt.linkLabel.trim() : urlAdmin;
+var infoLinkAdmin = urlAdmin
+? '<div style="margin-bottom: 8px; font-size: 12.5px;"><strong>🔗 Link Tersemat:</strong> <a href="' + escapeHtml(urlAdmin) + '" target="_blank" rel="noopener noreferrer">' + escapeHtml(labelAdmin) + ' ↗</a> <span style="color: #666;">(' + escapeHtml(urlAdmin) + ')</span></div>'
+: '';
+sW += '<div class="news-item" style="margin-bottom: 10px;"><span class="news-meta sans">' + escapeHtml(wt.kategori) + ' &bull; ' + escapeHtml(wt.tanggal) + '</span><h3 style="font-size: 16px;">' + (w + 1) + '. ' + escapeHtml(wt.judul) + '</h3><p style="margin-bottom: 8px;">' + formatIsiWartaDenganLink(wt.isi) + '</p>' + infoLinkAdmin +
 '<button type="button" class="btn-small btn-edit" onclick="editWartaParoki(' + w + ')">Edit Warta</button>' +
 '<button type="button" class="btn-small btn-delete" onclick="hapusItem(\'warta\', ' + w + ')">Hapus Warta</button></div>';
 }
@@ -4230,11 +4374,26 @@ var kategori = document.getElementById("in-warta-kategori").value.trim() || "WAR
 var tanggal = document.getElementById("in-warta-tanggal").value.trim() || "Terbaru";
 var judul = document.getElementById("in-warta-judul").value.trim();
 var isi = document.getElementById("in-warta-isi").value.trim();
+var linkUrlRaw = document.getElementById("in-warta-link-url").value.trim();
+var linkLabel = document.getElementById("in-warta-link-label").value.trim();
 var idx = parseInt(document.getElementById("edit-idx-warta").value, 10);
 
 if (!judul || !isi) { tampilkanStatusAdmin("Mohon isi Judul dan Isi Warta Paroki."); return; }
 
-var wartaBaru = { kategori: kategori.toUpperCase(), tanggal: tanggal, judul: judul, isi: isi };
+var linkUrl = normalisasiUrlWarta(linkUrlRaw);
+if (linkUrlRaw && !linkUrl) {
+tampilkanStatusAdmin("URL Link tidak valid. Gunakan awalan http:// atau https://");
+return;
+}
+
+var wartaBaru = {
+kategori: kategori.toUpperCase(),
+tanggal: tanggal,
+judul: judul,
+isi: isi,
+linkUrl: linkUrl,
+linkLabel: linkLabel
+};
 if (idx >= 0 && idx < dataAktif.warta.length) {
 dataAktif.warta[idx] = wartaBaru;
 simpanKeStorageRenderDanGithub("Warta Paroki berhasil diperbarui.", "Edit Warta Paroki");
@@ -4248,10 +4407,14 @@ batalEditWarta();
 function editWartaParoki(idx) {
 var wt = dataAktif.warta[idx];
 document.getElementById("edit-idx-warta").value = idx;
-document.getElementById("in-warta-kategori").value = wt.kategori;
-document.getElementById("in-warta-tanggal").value = wt.tanggal;
-document.getElementById("in-warta-judul").value = wt.judul;
-document.getElementById("in-warta-isi").value = wt.isi;
+document.getElementById("in-warta-kategori").value = wt.kategori || "";
+document.getElementById("in-warta-tanggal").value = wt.tanggal || "";
+document.getElementById("in-warta-judul").value = wt.judul || "";
+document.getElementById("in-warta-isi").value = wt.isi || "";
+document.getElementById("in-warta-link-url").value = wt.linkUrl || "";
+document.getElementById("in-warta-link-label").value = wt.linkLabel || "";
+var panel = document.getElementById("tab-panel-warta");
+if (panel) panel.scrollIntoView({ behavior: "smooth" });
 }
 
 function batalEditWarta() {
@@ -4260,6 +4423,8 @@ document.getElementById("in-warta-kategori").value = "";
 document.getElementById("in-warta-tanggal").value = "";
 document.getElementById("in-warta-judul").value = "";
 document.getElementById("in-warta-isi").value = "";
+document.getElementById("in-warta-link-url").value = "";
+document.getElementById("in-warta-link-label").value = "";
 }
 
 function simpanSlideGaleri() {
