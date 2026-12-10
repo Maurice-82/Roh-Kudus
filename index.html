@@ -1987,6 +1987,8 @@ Semua Perubahan ke GitHub Sekarang</button>
 <button type="button" class="btn-secondary"
 onclick="muatSemuaDataDariGithub(true)">⬇ Ambil Data Terbaru dari
 GitHub</button>
+<button type="button" class="btn-github"
+onclick="deployIndexHtmlKeGithub()">🚀 Perbarui File index.html di GitHub</button>
 </div>
 <p id="github-status-msg"
 style="margin: 8px 0pt 0pt; font-size: 12px; font-weight: bold; color: rgb(27, 94, 32);"></p>
@@ -2698,10 +2700,29 @@ return "";
 // =====================================================================
 // KONFIGURASI GITHUB (BACA / SIMPAN)
 // =====================================================================
+function deteksiOtomatisGithubPages() {
+var hasil = { owner: "", repo: "" };
+try {
+var host = (window.location.hostname || "").toLowerCase();
+var path = (window.location.pathname || "").replace(/^\/+|\/+$/g, "");
+if (host.endsWith(".github.io")) {
+hasil.owner = host.replace(".github.io", "");
+var segmen = path.split("/");
+if (segmen.length > 0 && segmen[0] && !segmen[0].endsWith(".html")) {
+hasil.repo = segmen[0];
+} else {
+hasil.repo = host;
+}
+}
+} catch (e) {}
+return hasil;
+}
+
 function ambilKonfigurasiGithub() {
+var autoGh = deteksiOtomatisGithubPages();
 var cfg = {
-owner: "",
-repo: "",
+owner: autoGh.owner,
+repo: autoGh.repo,
 branch: "main",
 folder: "galeri",
 jsonPath: "data-paroki.json",
@@ -2795,7 +2816,7 @@ tampilkanStatusAdmin("Pengaturan koneksi GitHub berhasil disimpan.");
 // =====================================================================
 // SINKRONISASI BACA & TULIS SELURUH DATA PAROKI KE GITHUB
 // =====================================================================
-function muatSemuaDataDariGithub(dariAdmin) {
+function muatSemuaDataDariGithub(dariAdmin, modeSilent) {
 var cfg = ambilKonfigurasiGithub();
 var badge = document.getElementById("galeri-sync-badge");
 
@@ -2806,7 +2827,7 @@ setStatusGithub("⚠ Mohon isi Username/Organisasi dan Nama Repositori GitHub te
 return;
 }
 
-if (badge) badge.innerHTML = "Memuat data terbaru dari GitHub...";
+if (badge && !modeSilent) badge.innerHTML = "Memuat data terbaru dari GitHub...";
 if (dariAdmin) setStatusGithub("⏳ Mengambil seluruh data paroki (Beranda, Misa, Warta, 24 WR, 24 Kategorial, Galeri & PIN) dari GitHub...", false);
 
 var rawUrl = "https://raw.githubusercontent.com/" +
@@ -2815,14 +2836,21 @@ encodeURIComponent(cfg.repo) + "/" +
 encodeURIComponent(cfg.branch) + "/" +
 cfg.jsonPath + "?t=" + new Date().getTime();
 
-fetch(rawUrl)
+fetch(rawUrl, { cache: "no-store" })
 .then(function(response) {
 if (!response.ok) {
 throw new Error("File " + cfg.jsonPath + " belum ada di GitHub (HTTP " + response.status + ")");
 }
-return response.json();
+return response.text();
 })
-.then(function(jsonData) {
+.then(function(rawText) {
+if (modeSilent && terakhirSyncHashJson && rawText === terakhirSyncHashJson) {
+if (badge) badge.innerHTML = "☁ Tersinkron Otomatis (" + escapeHtml(cfg.owner) + "/" + escapeHtml(cfg.repo) + ")";
+return;
+}
+terakhirSyncHashJson = rawText;
+var jsonData = JSON.parse(rawText);
+
 if (Array.isArray(jsonData) && jsonData.length > 0) {
 dataAktif.galeri = jsonData;
 } else if (jsonData && typeof jsonData === "object") {
@@ -2849,13 +2877,14 @@ if (sudahLoginAdmin) {
 isiFormKontenBeranda();
 renderDaftarAdmin();
 }
-if (badge) badge.innerHTML = "☁ Tersinkron dengan GitHub";
+var waktuSync = new Date().toLocaleTimeString("id-ID", { hour: "2-digit", minute: "2-digit" });
+if (badge) badge.innerHTML = "☁ Tersinkron Otomatis (" + escapeHtml(cfg.owner) + "/" + escapeHtml(cfg.repo) + " • " + waktuSync + ")";
 if (dariAdmin) {
-setStatusGithub("✔ Berhasil memuat seluruh data terbaru dari GitHub.", false);
+setStatusGithub("✔ Berhasil memuat seluruh data terbaru dari GitHub (" + escapeHtml(cfg.owner) + "/" + escapeHtml(cfg.repo) + ").", false);
 }
 })
 .catch(function(err) {
-if (badge) badge.innerHTML = "";
+if (badge && !modeSilent) badge.innerHTML = "";
 if (dariAdmin) {
 setStatusGithub("⚠ Info GitHub: " + escapeHtml(err.message), true);
 }
@@ -2934,6 +2963,62 @@ if (badge) badge.innerHTML = "☁ Tersinkron dengan GitHub";
 })
 .catch(function(err) {
 setStatusGithub("✖ Gagal menyimpan ke GitHub: " + escapeHtml(err.message), true);
+});
+}
+
+function deployIndexHtmlKeGithub() {
+var cfg = ambilKonfigurasiGithub();
+if (!cfg.owner || !cfg.repo || !cfg.token) {
+setStatusGithub("⚠ Lengkapi Username, Nama Repositori, dan Token (PAT) GitHub terlebih dahulu.", true);
+return;
+}
+setStatusGithub("⏳ Mengunggah & memperbarui file index.html langsung ke repositori GitHub...", false);
+var apiUrl = "https://api.github.com/repos/" +
+encodeURIComponent(cfg.owner) + "/" +
+encodeURIComponent(cfg.repo) + "/contents/index.html";
+
+fetch(apiUrl + "?ref=" + encodeURIComponent(cfg.branch), {
+headers: {
+"Authorization": "Bearer " + cfg.token,
+"Accept": "application/vnd.github+json"
+}
+})
+.then(function(res) {
+if (res.status === 404) return null;
+if (!res.ok) throw new Error("Gagal memeriksa index.html di GitHub (HTTP " + res.status + ")");
+return res.json();
+})
+.then(function(existingFile) {
+var kodeHtml = hasilkanKodeHtmlLengkap();
+var payload = {
+message: "Perbarui otomatis website Paroki Roh Kudus Tomohon (index.html)",
+content: utf8ToBase64(kodeHtml),
+branch: cfg.branch
+};
+if (existingFile && existingFile.sha) {
+payload.sha = existingFile.sha;
+}
+return fetch(apiUrl, {
+method: "PUT",
+headers: {
+"Authorization": "Bearer " + cfg.token,
+"Accept": "application/vnd.github+json",
+"Content-Type": "application/json"
+},
+body: JSON.stringify(payload)
+});
+})
+.then(function(res) {
+return res.json().then(function(data) {
+if (!res.ok) throw new Error(data.message || "Gagal memperbarui index.html di GitHub");
+return data;
+});
+})
+.then(function() {
+setStatusGithub("✔ File index.html berhasil diperbarui otomatis di GitHub (" + escapeHtml(cfg.owner) + "/" + escapeHtml(cfg.repo) + ")!", false);
+})
+.catch(function(err) {
+setStatusGithub("✖ Gagal memperbarui index.html di GitHub: " + escapeHtml(err.message), true);
 });
 }
 
@@ -4408,6 +4493,15 @@ var ghStatusKlon = klonDoc.querySelector("#github-status-msg");
 if (ghStatusKlon) ghStatusKlon.innerHTML = "";
 var ghTokenKlon = klonDoc.querySelector("#gh-token");
 if (ghTokenKlon) ghTokenKlon.setAttribute("value", "");
+var cfgKlon = ambilKonfigurasiGithub();
+var elCfgKlon = klonDoc.querySelector("#konfigurasi-github-galeri");
+if (elCfgKlon) {
+elCfgKlon.setAttribute("data-owner", cfgKlon.owner || "");
+elCfgKlon.setAttribute("data-repo", cfgKlon.repo || "");
+elCfgKlon.setAttribute("data-branch", cfgKlon.branch || "main");
+elCfgKlon.setAttribute("data-folder", cfgKlon.folder || "galeri");
+elCfgKlon.setAttribute("data-json-path", cfgKlon.jsonPath || "data-paroki.json");
+}
 var semuaWin = klonDoc.querySelectorAll(".page-window");
 for (var i = 0; i < semuaWin.length; i++) semuaWin[i].style.display = "";
 return "<!DOCTYPE html>\n" + klonDoc.outerHTML;
@@ -4470,9 +4564,31 @@ return;
 }
 }
 
+var intervalAutoSyncGithub = null;
+var terakhirSyncHashJson = "";
+
+function mulaiAutoSyncGithub() {
+if (intervalAutoSyncGithub) clearInterval(intervalAutoSyncGithub);
+intervalAutoSyncGithub = setInterval(function() {
+var cfg = ambilKonfigurasiGithub();
+if (cfg.owner && cfg.repo && !document.hidden) {
+muatSemuaDataDariGithub(false, true);
+}
+}, 30000);
+document.addEventListener("visibilitychange", function() {
+if (!document.hidden) {
+var cfg = ambilKonfigurasiGithub();
+if (cfg.owner && cfg.repo) {
+muatSemuaDataDariGithub(false, true);
+}
+}
+});
+}
+
 window.onload = function() {
 inisialisasiData();
 mulaiAutoSlide();
+mulaiAutoSyncGithub();
 
 var hashAwal = window.location.hash ? window.location.hash.replace("#", "") : "beranda";
 bukaWindowHalaman(hashAwal);
