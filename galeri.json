@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:44:15.313Z",
+  "updatedAt": "2026-12-10T03:45:19.641Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -449,9 +449,9 @@
       "id": "kat-20",
       "nama": "Tim Komsos (Komunikasi Sosial & Multimedia Paroki)",
       "bidang": "Sosial & Kemasyarakatan",
-      "ketua": "Sdr. Fransiskus Runtuwene",
-      "pengurus": "Editor: Sdri. Gabriella Rotinsulu | Dokumentasi: Sdr. Valentinus",
-      "anggota": 24,
+      "ketua": "-",
+      "pengurus": "-",
+      "anggota": 0,
       "jadwal": "Minggu, 08.00 WITA | Ruang Kontrol",
       "profil": "Mengelola siaran langsung (live streaming) Misa, dokumentasi fotografi, desain warta paroki, dan pengelolaan website resmi."
     },
@@ -459,9 +459,9 @@
       "id": "kat-23",
       "nama": "Kerukunan Mahasiswa Katolik (KMK) FIPP UNIMA",
       "bidang": "Kategorial Usia & Keluarga",
-      "ketua": "Sdr. Kevin Wuntu",
-      "pengurus": "Sekretaris: Sdri. Anastasia Kojongian | Kajian: Sdr. Mikhael",
-      "anggota": 85,
+      "ketua": "-",
+      "pengurus": "-",
+      "anggota": 0,
       "jadwal": "Jumat, 19.30 WITA | Wisma Mahasiswa",
       "profil": "Wadah kaderisasi intelektual, kepemimpinan, dan pengabdian sosial mahasiswa Katolik yang berdomisili di Kota Tomohon."
     },
