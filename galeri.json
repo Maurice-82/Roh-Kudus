@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:41:42.476Z",
+  "updatedAt": "2026-12-10T03:43:14.659Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -369,9 +369,9 @@
       "id": "kat-3",
       "nama": "Serikat Kepausan Anak & Remaja Misioner (SEKAMI)",
       "bidang": "Kategorial Usia & Keluarga",
-      "ketua": "Ibu Theresia Mandagi",
-      "pengurus": "Sekretaris: Sdri. Febiola Mongdong | Bendahara: Ibu Lucia Supit",
-      "anggota": 148,
+      "ketua": "-",
+      "pengurus": "-",
+      "anggota": 0,
       "jadwal": "Minggu, 10.30 WITA | Aula Paroki",
       "profil": "Menumbuhkan semangat misioner anak dan remaja dengan semboyan Children Helping Children (2D2K)."
     },
