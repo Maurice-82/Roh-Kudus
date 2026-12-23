@@ -2033,12 +2033,11 @@ Warta:</label><input id="in-warta-kategori" class="form-control" type="text"><br
 <div class="form-group"><label>Ringkasan / Isi Warta Paroki:</label><textarea id="in-warta-isi" rows="3" class="form-control"></textarea></div>
 <!-- UPLOAD & URL FOTO WARTA PAROKI -->
 <div class="form-group" style="border: 1px dashed rgb(197, 155, 39); padding: 10px; background-color: rgb(251, 247, 236); border-radius: 6px;">
-<label for="in-warta-file">Pilih Foto Warta dari Komputer/HP (Otomatis Unggah ke GitHub):</label>
-<input id="in-warta-file" accept="image/*" style="font-size: 13px; margin-bottom: 6px;" type="file">
-<button type="button" class="btn-github" onclick="unggahFotoWartaKeGithub()">☁ Unggah Foto Warta ke GitHub</button>
-<span id="upload-warta-status" style="display: block; font-size: 12px; color: rgb(27, 94, 32); margin-top: 4px;"></span>
+<div class="form-group"><label for="in-warta-foto">URL Foto / Path File Warta (Opsional):</label><input id="in-warta-foto" class="form-control" placeholder="Otomatis terisi saat unggah, atau tempel URL gambar..." type="text" oninput="perbaruiPratinjauFotoWarta(this.value)"></div>
+<div id="preview-warta-foto-wrap" style="display: none; margin-bottom: 12px; padding: 8px; background-color: #FAF8F5; border: 1px solid #DFD8CC; border-radius: 6px;">
+<span style="display: block; font-size: 11px; font-weight: bold; color: #8B1E24; margin-bottom: 4px;">Pratinjau Foto Warta:</span>
+<img id="preview-warta-foto-img" src="" alt="Pratinjau Foto Warta" class="galeri-thumb" style="width: 140px; height: 86px;" onerror="this.style.display='none';">
 </div>
-<div class="form-group"><label for="in-warta-foto">URL Foto / Path File Warta (Opsional):</label><input id="in-warta-foto" class="form-control" placeholder="Otomatis terisi saat unggah, atau tempel URL gambar..." type="text"></div>
 <table class="two-col">
 <tbody>
 <tr>
@@ -2054,6 +2053,7 @@ Warta:</label><input id="in-warta-kategori" class="form-control" type="text"><br
 Simpan Warta Paroki &amp; GitHub</button>
 <button type="button" class="btn-secondary" onclick="batalEditWarta()">Batal
 / Bersihkan Form</button>
+<span id="status-simpan-warta" style="display: inline-block; margin-left: 10px; font-size: 13px; font-weight: bold;"></span>
 </div>
 <div id="admin-list-warta"></div>
 </div>
@@ -2882,6 +2882,9 @@ encodeURIComponent(cfg.repo) + "/" +
 encodeURIComponent(cfg.branch) + "/" + pathGithub;
 
 document.getElementById("in-warta-foto").value = rawImageUrl;
+if (typeof perbaruiPratinjauFotoWarta === "function") {
+perbaruiPratinjauFotoWarta(rawImageUrl);
+}
 if (statusUpload) {
 statusUpload.style.color = "#1B5E20";
 statusUpload.innerHTML = "✔ Foto warta berhasil diunggah ke GitHub! Klik 'Simpan Warta Paroki & GitHub' di bawah.";
@@ -2899,16 +2902,154 @@ reader.readAsDataURL(file);
 }
 
 // =====================================================================
-// NAVIGASI WINDOW PER TAB & DEEP-LINK PROFIL WR / KATEGORIAL
+// CRUD WARTA PAROKI (DENGAN FOTO & LINK + DEFENSIVE CHECK)
+// =====================================================================
+function perbaruiPratinjauFotoWarta(url) {
+var wrap = document.getElementById("preview-warta-foto-wrap");
+var img = document.getElementById("preview-warta-foto-img");
+var bersih = (url || "").trim();
+if (wrap && img) {
+if (bersih) {
+img.style.display = "block";
+img.src = bersih;
+wrap.style.display = "block";
+} else {
+img.src = "";
+wrap.style.display = "none";
+}
+}
+}
+
+function setStatusSimpanWarta(pesan, isError) {
+var el = document.getElementById("status-simpan-warta");
+if (el) {
+el.style.color = isError ? "#B71C1C" : "#1B5E20";
+el.innerHTML = pesan;
+}
+}
+
+function batalEditWarta() {
+var elIdx = document.getElementById("edit-idx-warta");
+var elKat = document.getElementById("in-warta-kategori");
+var elTgl = document.getElementById("in-warta-tanggal");
+var elJudul = document.getElementById("in-warta-judul");
+var elIsi = document.getElementById("in-warta-isi");
+var elFoto = document.getElementById("in-warta-foto");
+var elFile = document.getElementById("in-warta-file");
+var elSt = document.getElementById("upload-warta-status");
+var elLink = document.getElementById("in-warta-link");
+var elLinkLabel = document.getElementById("in-warta-link-label");
+
+if (elIdx) elIdx.value = "-1";
+if (elKat) elKat.value = "";
+if (elTgl) elTgl.value = "";
+if (elJudul) elJudul.value = "";
+if (elIsi) elIsi.value = "";
+if (elFoto) elFoto.value = "";
+if (elFile) elFile.value = "";
+if (elSt) elSt.innerHTML = "";
+if (elLink) elLink.value = "";
+if (elLinkLabel) elLinkLabel.value = "";
+perbaruiPratinjauFotoWarta("");
+setStatusSimpanWarta("", false);
+}
+
+function simpanWartaParoki() {
+var elIdx = document.getElementById("edit-idx-warta");
+var elKat = document.getElementById("in-warta-kategori");
+var elTgl = document.getElementById("in-warta-tanggal");
+var elJudul = document.getElementById("in-warta-judul");
+var elIsi = document.getElementById("in-warta-isi");
+var elFoto = document.getElementById("in-warta-foto");
+var elLink = document.getElementById("in-warta-link");
+var elLinkLabel = document.getElementById("in-warta-link-label");
+
+var idx = elIdx ? parseInt(elIdx.value, 10) : -1;
+if (isNaN(idx)) idx = -1;
+var kategori = (elKat && elKat.value) ? elKat.value.trim() : "PENGUMUMAN";
+if (!kategori) kategori = "PENGUMUMAN";
+var tanggal = (elTgl && elTgl.value) ? elTgl.value.trim() : "";
+var judul = (elJudul && elJudul.value) ? elJudul.value.trim() : "";
+var isi = (elIsi && elIsi.value) ? elIsi.value.trim() : "";
+var foto = (elFoto && elFoto.value) ? elFoto.value.trim() : "";
+var link = (elLink && elLink.value) ? normalisasiUrlWarta(elLink.value) : "";
+var linkLabel = (elLinkLabel && elLinkLabel.value) ? elLinkLabel.value.trim() : "";
+
+if (!judul || !isi) {
+setStatusSimpanWarta("⚠ Judul dan Isi Warta Paroki wajib diisi!", true);
+tampilkanStatusAdmin("Judul dan Isi Warta wajib diisi.");
+return;
+}
+
+if (!dataAktif) dataAktif = {};
+if (!Array.isArray(dataAktif.warta)) dataAktif.warta = [];
+
+var item = {
+kategori: kategori.toUpperCase(),
+tanggal: tanggal,
+judul: judul,
+isi: isi,
+foto: foto,
+link: link,
+linkLabel: linkLabel
+};
+
+if (idx >= 0 && idx < dataAktif.warta.length) {
+dataAktif.warta[idx] = item;
+} else {
+dataAktif.warta.unshift(item);
+}
+
+simpanKeLocalStorage("Warta Paroki");
+renderHalamanPublik();
+renderDaftarAdmin();
+batalEditWarta();
+setStatusSimpanWarta("✔ Warta Paroki berhasil disimpan!", false);
+tampilkanStatusAdmin("Warta Paroki berhasil disimpan.");
+}
+
+function editWartaParoki(idx) {
+if (!dataAktif || !Array.isArray(dataAktif.warta) || !dataAktif.warta[idx]) return;
+var wr = dataAktif.warta[idx];
+var elIdx = document.getElementById("edit-idx-warta");
+var elKat = document.getElementById("in-warta-kategori");
+var elTgl = document.getElementById("in-warta-tanggal");
+var elJudul = document.getElementById("in-warta-judul");
+var elIsi = document.getElementById("in-warta-isi");
+var elFoto = document.getElementById("in-warta-foto");
+var elLink = document.getElementById("in-warta-link");
+var elLinkLabel = document.getElementById("in-warta-link-label");
+
+if (elIdx) elIdx.value = idx;
+if (elKat) elKat.value = wr.kategori || "";
+if (elTgl) elTgl.value = wr.tanggal || "";
+if (elJudul) elJudul.value = wr.judul || "";
+if (elIsi) elIsi.value = wr.isi || "";
+if (elFoto) elFoto.value = wr.foto || "";
+if (elLink) elLink.value = wr.link || "";
+if (elLinkLabel) elLinkLabel.value = wr.linkLabel || "";
+perbaruiPratinjauFotoWarta(wr.foto || "");
+setStatusSimpanWarta("Mode Edit: silakan ubah lalu klik Simpan.", false);
+if (elJudul) elJudul.scrollIntoView({ behavior: "smooth", block: "center" });
+}
+
+function hapusWartaParoki(idx) {
+if (!dataAktif || !Array.isArray(dataAktif.warta)) return;
+dataAktif.warta.splice(idx, 1);
+simpanKeLocalStorage("Hapus Warta Paroki");
+renderHalamanPublik();
+renderDaftarAdmin();
+setStatusSimpanWarta("✔ Warta Paroki berhasil dihapus.", false);
+}
+
+// =====================================================================
+// NAVIGASI WINDOW / HALAMAN
 // =====================================================================
 function bukaWindowHalaman(idHalaman, event) {
-if (event) event.preventDefault();
-
-var bersihId = idHalaman.split("?")[0];
+if (event && event.preventDefault) event.preventDefault();
 var daftarHalaman = ["beranda", "jadwal-misa", "warta-paroki", "wilayah-rohani", "kategorial", "profil-paroki", "sakramen", "kontak"];
-if (daftarHalaman.indexOf(bersihId) === -1) {
-bersihId = "beranda";
-}
+var bersihId = String(idHalaman || "beranda").split("?")[0];
+if (daftarHalaman.indexOf(bersihId) === -1) bersihId = "beranda";
 
 for (var i = 0; i < daftarHalaman.length; i++) {
 var id = daftarHalaman[i];
@@ -3952,58 +4093,6 @@ tampilkanStatusAdmin("Data jadwal Misa Khusus telah disalin ke form (Mode Tambah
 function hapusMisaKhusus(idx) {
 dataAktif.khusus.splice(idx, 1);
 simpanKeLocalStorage("Hapus Misa Khusus");
-renderHalamanPublik(); renderDaftarAdmin();
-}
-
-// =====================================================================
-// CRUD WARTA PAROKI (DENGAN FOTO & LINK)
-// =====================================================================
-function batalEditWarta() {
-document.getElementById("edit-idx-warta").value = "-1";
-document.getElementById("in-warta-kategori").value = "";
-document.getElementById("in-warta-tanggal").value = "";
-document.getElementById("in-warta-judul").value = "";
-document.getElementById("in-warta-isi").value = "";
-var elFoto = document.getElementById("in-warta-foto");
-if (elFoto) elFoto.value = "";
-var elFile = document.getElementById("in-warta-file");
-if (elFile) elFile.value = "";
-var elSt = document.getElementById("upload-warta-status");
-if (elSt) elSt.innerHTML = "";
-document.getElementById("in-warta-link").value = "";
-document.getElementById("in-warta-link-label").value = "";
-}
-function simpanWartaParoki() {
-var idx = parseInt(document.getElementById("edit-idx-warta").value, 10);
-var kategori = document.getElementById("in-warta-kategori").value.trim() || "PENGUMUMAN";
-var tanggal = document.getElementById("in-warta-tanggal").value.trim();
-var judul = document.getElementById("in-warta-judul").value.trim();
-var isi = document.getElementById("in-warta-isi").value.trim();
-var foto = (document.getElementById("in-warta-foto") ? document.getElementById("in-warta-foto").value.trim() : "");
-var link = normalisasiUrlWarta(document.getElementById("in-warta-link").value);
-var linkLabel = document.getElementById("in-warta-link-label").value.trim();
-if (!judul || !isi) { tampilkanStatusAdmin("Judul dan Isi Warta wajib diisi."); return; }
-var item = { kategori: kategori.toUpperCase(), tanggal: tanggal, judul: judul, isi: isi, foto: foto, link: link, linkLabel: linkLabel };
-if (idx >= 0) dataAktif.warta[idx] = item; else dataAktif.warta.unshift(item);
-simpanKeLocalStorage("Warta Paroki");
-renderHalamanPublik(); renderDaftarAdmin(); batalEditWarta();
-tampilkanStatusAdmin("Warta Paroki berhasil disimpan.");
-}
-function editWartaParoki(idx) {
-var wr = dataAktif.warta[idx];
-document.getElementById("edit-idx-warta").value = idx;
-document.getElementById("in-warta-kategori").value = wr.kategori;
-document.getElementById("in-warta-tanggal").value = wr.tanggal;
-document.getElementById("in-warta-judul").value = wr.judul;
-document.getElementById("in-warta-isi").value = wr.isi;
-var elFoto = document.getElementById("in-warta-foto");
-if (elFoto) elFoto.value = wr.foto || "";
-document.getElementById("in-warta-link").value = wr.link || "";
-document.getElementById("in-warta-link-label").value = wr.linkLabel || "";
-}
-function hapusWartaParoki(idx) {
-dataAktif.warta.splice(idx, 1);
-simpanKeLocalStorage("Hapus Warta Paroki");
 renderHalamanPublik(); renderDaftarAdmin();
 }
 
