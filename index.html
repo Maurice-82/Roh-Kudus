@@ -236,6 +236,7 @@ margin-top: 12px;
 }
 
 .slider-image-wrap {
+position: relative;
 width: 100%;
 height: 390px;
 background-color: #1A1614;
@@ -246,7 +247,24 @@ overflow: hidden;
 cursor: zoom-in;
 }
 
+.slider-bg-blur {
+position: absolute;
+top: -10px;
+left: -10px;
+right: -10px;
+bottom: -10px;
+background-size: cover;
+background-position: center center;
+background-repeat: no-repeat;
+opacity: 0.25;
+filter: blur(4px);
+z-index: 1;
+pointer-events: none;
+}
+
 .slider-image-wrap img {
+position: relative;
+z-index: 2;
 max-width: 100%;
 max-height: 100%;
 width: auto;
@@ -1119,7 +1137,7 @@ Profil Kategorial</button>
 <div style="border-bottom: 2px solid rgb(197, 155, 39); margin-bottom: 8px;"></div>
 <p id="beranda-galeri-desc" class="section-desc">Dokumentasi gedung gereja, perayaan liturgi, dan kebersamaan umat Paroki Roh Kudus Tomohon. Klik tombol di bawah foto untuk mengganti slide.</p>
 <div class="slider-frame" id="galeri-slider-frame" onmouseenter="jedaAutoSlide(true)" onmouseleave="jedaAutoSlide(false)">
-<div class="slider-image-wrap" onclick="bukaLightboxAktif()" title="Klik untuk melihat ukuran asli"><img id="slide-gambar-aktif" src="gallery/4.jpeg" alt="Dokumentasi Pleno Proker dan Budgeting Tingkat Kevikepan Tomohon" onerror="this.onerror=null; this.src='Picture1.jpg';">
+<div class="slider-image-wrap" onclick="bukaLightboxAktif()" title="Klik untuk melihat ukuran asli"><div id="slide-bg-aktif" class="slider-bg-blur" style="background-image: url('gallery/4.jpeg');"></div><img id="slide-gambar-aktif" src="gallery/4.jpeg" alt="Dokumentasi Pleno Proker dan Budgeting Tingkat Kevikepan Tomohon" onerror="this.onerror=null; this.src='Picture1.jpg'; var bg=document.getElementById('slide-bg-aktif'); if(bg) bg.style.backgroundImage=&quot;url('Picture1.jpg')&quot;;">
 </div>
 <div class="slider-caption-bar sans">
 <strong id="slide-judul-aktif" style="font-size: 16px; color: rgb(243, 211, 122);">3. Dokumentasi Pleno Proker dan Budgeting Tingkat Kevikepan Tomohon</strong><br>
@@ -3440,12 +3458,16 @@ if (indeksSlideAktif < 0) indeksSlideAktif = dataAktif.galeri.length - 1;
 
 var item = dataAktif.galeri[indeksSlideAktif];
 var imgEl = document.getElementById("slide-gambar-aktif");
+var bgEl = document.getElementById("slide-bg-aktif");
 var judulEl = document.getElementById("slide-judul-aktif");
 var ketEl = document.getElementById("slide-ket-aktif");
 
 if (imgEl) {
 imgEl.src = item.src;
 imgEl.alt = item.judul;
+}
+if (bgEl) {
+bgEl.style.backgroundImage = "url('" + String(item.src).replace(/'/g, "\'") + "')";
 }
 if (judulEl) judulEl.innerHTML = (indeksSlideAktif + 1) + ". " + escapeHtml(item.judul);
 if (ketEl) ketEl.innerHTML = escapeHtml(item.keterangan);
