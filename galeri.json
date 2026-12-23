@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T07:35:28.594Z",
+  "updatedAt": "2026-12-23T07:36:54.708Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -102,7 +102,7 @@
       "tanggal": "Terbaru",
       "judul": "Jadwal Misa Natal",
       "isi": "Jadwal Misa Natal",
-      "foto": "https://raw.githubusercontent.com/Maurice-82/Roh-Kudus/main/gallery/warta_20261223073502_Gemini_Generated_Image_5c22fb1754322f97.jpeg",
+      "foto": "https://raw.githubusercontent.com/Maurice-82/Roh-Kudus/main/gallery/20261223072947_Gemini_Generated_Image_5c22fb1754322f97.jpeg",
       "link": "",
       "linkLabel": ""
     }
@@ -129,9 +129,9 @@
       "keterangan": "Pleno Proker dan Budgeting Tingkat Kevikepan Tomohon"
     },
     {
-      "src": "https://raw.githubusercontent.com/Maurice-82/Roh-Kudus/main/gallery/20261223073408_Gemini_Generated_Image_5c22fb1754322f97.jpeg",
+      "src": "https://raw.githubusercontent.com/Maurice-82/Roh-Kudus/main/gallery/20261223072947_Gemini_Generated_Image_5c22fb1754322f97.jpeg",
       "judul": "Jadwal Misa Natal",
-      "keterangan": "Jadwal Misa Natal"
+      "keterangan": ""
     }
   ],
   "wilayahRohani": [
