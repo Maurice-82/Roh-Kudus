@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T14:19:18.637Z",
+  "updatedAt": "2026-12-23T06:20:20.174Z",
   "adminPinHash": "sha256:ce24696b4b852a64c9cb7edab584e61d732c03dd1f5571b569b3dd74b5547693",
   "beranda": {
     "heroBadge": "Selamat Datang di Rumah Tuhan",
@@ -34,6 +34,13 @@
       "jam": "09.00 WITA",
       "jenis": "Misa Utama Paroki",
       "keterangan": "Gereja Kerahiman Ilahi",
+      "highlight": false
+    },
+    {
+      "hari": "Kamis, 24 Desember 2026",
+      "jam": "19.00",
+      "jenis": "Misa Malam Natal dan Pemberkatan kandang Natal",
+      "keterangan": "Gereja Roh Kudus",
       "highlight": false
     }
   ],
